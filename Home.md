@@ -6,4 +6,6 @@
 - loscon24 Lessons Learned und Empfehlungen: 
 
 # Orga-Calls 
-tbd.
+Die Orga-Calls findet ab dem 21.02. wöchentlich von hh:mm-hh:mm per MS Teams statt:
+
+- 21.02.
