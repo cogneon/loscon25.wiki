@@ -1,0 +1,23 @@
+Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [lernOS Convention 2024](https://cogneon.github.io/loscon24/) mitzumachen. Wir sprechen über den Ablauf und die Möglichkeiten mitzumachen.
+
+- **Willkommen!** 🤩
+- **Warum mitmachen?** Coole Truppe! Man lernt viel! Was für die eigene Organisation/Arbeit lernen! Guter Weg Anschluss an die Community zu bekommen! $DeinEigenerGrund
+- **Geschichte:** [KnowTech](https://wiki.cogneon.de/KnowTech) - [KnowTouch](https://wiki.cogneon.de/KnowTouch) - [lernOS](https://lernos.org) - [loscamp/loscon](https://wiki.cogneon.de/loscon)
+- **Modus der Zusammenarbeit im Orga-Team:** Orga-Call Freitag , Chat auf Discord ([Einladungslink](https://discord.gg/deQzp9ZNaR)), Aufgabenplanung hier auf Github ([Issues](https://github.com/cogneon/loscon24/issues))
+- **Thema 2025 "Mind the Knowledge Gap"**
+- **Arbeitspakete** (arbeiten an einzelnen "Gewerken" der loscon)
+  - Projektleitung (Vertragliches, Bestellungen, Haftung, Versicherung, Ticketing, Catering)
+  - Veranstaltungsdesign und Flächenplanung
+  - Content-Team (Programm-Planung)
+  - Abendprogramm (Prompt Battle? SuperTuxKart Turnier mit eigenem Maskottchen?)
+  - Community Management/Discord
+  - Welcome Team (Infodesk, Einlass)
+  - Moderation
+  - Deko und Merch
+  - Auf-/Abbau (1.7. und 3.7. jeweils Nachmittags)
+  - Video-/Livestream Team (Bühne/Plenum)
+  - Podcast-Team (Podcast-Tisch(e), ersetzt Vernetzungsinseln)
+  - Hybrid Team (Hybride Technik in Breakout Räumen, Room Buddies)
+  - Infoseiten
+  - Evaluation
+- **Eure Fragen?**
