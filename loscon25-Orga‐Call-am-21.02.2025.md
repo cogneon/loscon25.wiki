@@ -13,5 +13,5 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
   - Abendprogramm-Team (Tetris Battle? ELIZA Battle?)
   - Technik-Team (Video-/Livestream Team Bühne/Plenum) -> Benedikt, ...
   - Podcast-Team (Podcast-Tisch)
-  - Kommunikation und Infoseiten (Promo, Social Media (Sandra‹
+  - Kommunikation und Infoseiten (Promo, Social Media (Sandra) -> Christian
 - **Eure Fragen?**
