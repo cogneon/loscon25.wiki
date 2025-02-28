@@ -11,4 +11,6 @@ Simon
    - Hardware/DIY-Ecke (Frank?)
    - Learning Circle nach Themen PKE bilden lassen (Ellen?)
    - loscon Everywhere mit dezentralen Standorten ausbauen (Brigitte?)
+   - Hybrid - wie halten wir Verbindung zwischen online und Burg - online ist was eigenes, inhaltlichen und geselligen Teil -> Perfectly Hybrid NextGen (Hans, Nicole, Brigitte)
+   - Podcast-Tisch, auch für Einwahl von Online (Susann)
 - Zuordnung Menschen - Teams, wer will was machen?
