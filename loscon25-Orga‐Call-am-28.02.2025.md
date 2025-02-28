@@ -1,5 +1,5 @@
 # Teilnehmende
--
+Simon
 
 # Themen
 - Alle in Discord (nein 😉) und alle in Github (nein 😉)
