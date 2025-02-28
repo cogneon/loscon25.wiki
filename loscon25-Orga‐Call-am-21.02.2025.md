@@ -1,7 +1,7 @@
 Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [lernOS Convention 2024](https://cogneon.github.io/loscon24/) mitzumachen. Wir sprechen über den Ablauf und die Möglichkeiten mitzumachen.
 
 # Teilnehmende
-Benedikt, Christian, Frank, Hans, Magnus, Nicole, Sabrine, Marcel, Anke, Doris, Thomas
+Benedikt, Christian, Frank, Hans, Magnus, Nicole, Sabrine, Marcel, Anke, Doris, Thomas, Simon
 
 # Themen
 
