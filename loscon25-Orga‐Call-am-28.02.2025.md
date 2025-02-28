@@ -2,7 +2,7 @@
 Simon
 
 # Themen
-- Alle in Discord (nein 😉) und alle in Github (nein 😉)
+- Alle in Discord (nein, [Einladungslink](https://discord.gg/6FZAqX3Y) 😉) und alle in Github (nein 😉)
 - Durchsprache [Team Canvas](https://app.conceptboard.com/board/fede-032p-pxma-6nds-8rq5) (Frank)
 - [lernOS Skill-Check](https://forms.office.com/e/de2yvXkuPf)
 - Github Guided Tour [#1](https://github.com/cogneon/loscon25/issues/1#issue-2886403322) (für alle, die noch nicht fließend Github sprechen 😉)
