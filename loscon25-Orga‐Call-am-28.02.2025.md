@@ -5,7 +5,7 @@
 - Alle in Discord (nein 😉) und alle in Github (nein 😉)
 - Durchsprache [Team Canvas](https://app.conceptboard.com/board/fede-032p-pxma-6nds-8rq5) (Frank)
 - [lernOS Skill-Check](https://forms.office.com/e/de2yvXkuPf)
-- Github Guided Tour #1 (für alle, die noch nicht fließend Github sprechen 😉)
+- Github Guided Tour [#1](https://github.com/cogneon/loscon25/issues/1#issue-2886403322) (für alle, die noch nicht fließend Github sprechen 😉)
 - loscon25 vs. loscon24 Diff - was bleibt gleich, was wird anders? (erste Tendenz, Festlegung nächster Orga-Call)
    - Vorträge im Youtube Livestream
    - Hardware/DIY-Ecke (Frank?)
