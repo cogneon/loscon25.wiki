@@ -13,4 +13,5 @@ Simon
    - loscon Everywhere mit dezentralen Standorten ausbauen (Brigitte?)
    - Hybrid - wie halten wir Verbindung zwischen online und Burg - online ist was eigenes, inhaltlichen und geselligen Teil -> Perfectly Hybrid NextGen (Hans, Nicole, Brigitte)
    - Podcast-Tisch, auch für Einwahl von Online (Susann)
+   -Handy Führung für Online Teilnehmende wie zuletzt spontan von Hans 
 - Zuordnung Menschen - Teams, wer will was machen?
