@@ -7,7 +7,7 @@
 - Entscheidung offener Punkte (wenn möglich gleich Zuordnung "Kümmerer")
    - Kommunikation & Promo, Kanäle: Linkedin, Mastodon, Youtube? (Christian, ...)
    - Programm-Struktur, Pausen, Modus kuratiert/nicht-kuratiert (Simon, ...)
-   - loscon Everywhere mit dezentralen Standorten ausbauen, Hybrid-NextGen-Konzept (online/offline UND zentral/dezentral), gemeinsames Abendprogramm (Brigitte, Hans, Nicole)
+   - loscon Everywhere mit dezentralen Standorten ausbauen, Hybrid-NextGen-Konzept (online/offline UND zentral/dezentral), gemeinsames Abendprogramm (Brigitte, **Hans**, Nicole, Simon)
        - Ich bin motiviert, mich lokal zu vernetzen, interessiert an lokalem "Satelliten"
        - Ich kann einen lokalen Satelliten anbieten (von 2/3/handvoll zu Hause bis zu mittelgroße Lokation (Besprechungsraum, bis großer Lokation (Coworking Space, Akademie, Bibliothek)
        - Ein Meeting für Owner von dezentralen Lokationen
