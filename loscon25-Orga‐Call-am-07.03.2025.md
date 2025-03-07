@@ -8,6 +8,10 @@
    - Kommunikation & Promo, Kanäle: Linkedin, Mastodon, Youtube? (Christian, ...)
    - Programm-Struktur, Pausen, Modus kuratiert/nicht-kuratiert (Simon, ...)
    - loscon Everywhere mit dezentralen Standorten ausbauen, Hybrid-NextGen-Konzept (online/offline UND zentral/dezentral), gemeinsames Abendprogramm (Brigitte, Hans, Nicole)
+       - Ich bin motiviert, mich lokal zu vernetzen, interessiert an lokalem "Satelliten"
+       - Ich kann einen lokalen Satelliten anbieten (von 2/3/handvoll zu Hause bis zu mittelgroße Lokation (Besprechungsraum, bis großer Lokation (Coworking Space, Akademie, Bibliothek)
+       - Ein Meeting für Owner von dezentralen Lokationen
+       - Basispräsentation
    - Learning Circle nach Themen PKE (Wissenslücken? Modus? Nicht nur PKM)  bilden lassen (Ellen)
    - Technik, Livestream, bleibt wie 2024, ggf. mit Vorträge über YT (Benedikt)
    - Room Buddys vor Ort und dezentral (Kollegin von Manuel hat sich gemeldet)
