@@ -1,6 +1,7 @@
 # Themen
 - Alle angemeldet? Nein. (Angemeldet sind: Sabrina, Doris, Frank, Ellen, Hans, Christian, Simon)
 - Einladung an alle loscon-Alumni geht heute oder Montag raus
+- Beobachung Corporate Learning Camp: vergleichsweise sehr geringe Anmeldezahlen (gestern: 120/50) 
 - Durchsprache [Team Canvas](https://app.conceptboard.com/board/fede-032p-pxma-6nds-8rq5) (Frank)
 - Kommentare zum [Motto-Blog](https://cogneon.de/2025/03/02/mind-the-knowledge-gap-das-motto-der-lernos-convention-2025/)?
 - Entscheidung offener Punkte (wenn möglich gleich Zuordnung "Kümmerer")
