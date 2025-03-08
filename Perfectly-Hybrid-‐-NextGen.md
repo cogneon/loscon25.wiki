@@ -1,7 +1,7 @@
 
 # Work in Progress!
 
-Das hybride Format ist seit einigen Jahren fester Bestandteil der loscon. Die Feedbacks aus den Veranstaltungen haben gezeigt, dass uns die Verbindung zwischen den Teilgebenden Vor Ort in Nürnberg und den Online zugeschalteten immer sehr gut gelungen ist. Gemeinsames arbeiten, lernen und auch Spaß miteinander haben über räumliche Distanzen hinweg, ist ein tolles Erlebnis. Im letzten Jahr haben wir erstmals neben der Burg in Nürnberg einen zweiten Standort (Bern) dabei gehabt.
+Das hybride Format ist seit einigen Jahren fester Bestandteil der loscon. Die Feedbacks aus den Veranstaltungen haben gezeigt, dass uns die Verbindung zwischen den Teilgebenden vor Ort in Nürnberg und den Online-Zugeschalteten immer sehr gut gelungen ist. Gemeinsames arbeiten, lernen und auch Spaß miteinander haben über räumliche Distanzen hinweg, ist ein tolles Erlebnis. Im letzten Jahr haben wir erstmals neben der Burg in Nürnberg einen zweiten Standort (Bern) dabei gehabt.
 
 Bei der loscon25 wollen wir wieder ein paar Schritte weitergehen. Es gibt neue Kommunikationswege und Technologien, die neue Formate möglich machen. Dazu braucht es dann neue Konzepte und Designs, die wir unter der Überschrift **„Next Generation Hybrid“** sammeln wollen, mit Euch im Vorfeld der Veranstaltung.
 
