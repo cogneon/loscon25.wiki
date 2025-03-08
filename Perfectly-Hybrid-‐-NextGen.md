@@ -12,9 +12,9 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 - Kommunikationswege: Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. Tik-Tok, YouTube Shorts, SnapChat.
 - Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren, 
 
-Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der Loscon 25 zu sammeln:
+Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der loscon25 zu sammeln:
 
-Wie können wir weitere dezentrale Veranstaltungsorte erschließen und passende Räume sowie engagierte Menschen finden?
+*Wie können wir weitere dezentrale Veranstaltungsorte erschließen und passende Räume sowie engagierte Menschen finden?*
 
 *Welche Tools, Plattformen und Medien eignen sich, um Loscon-Inhalte ansprechend zu bearbeiten, zu dokumentieren und zu kommunizieren – über alle Teilnahmemöglichkeiten hinweg?*
 
