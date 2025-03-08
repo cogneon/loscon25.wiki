@@ -9,8 +9,8 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 - Dezentrale Standorte: Neben der Burg in Nürnberg und Bern sollen weitere Orte entstehen, an denen Teilnehmende zusammenkommen.
 - Einsatz von KI-Tools: Vor allem Open Source soll kreatives Arbeiten, Lernen vor und während der Veranstaltung unterstützen.
-- Kommunikationswege: Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. tik-tok, you-tube, snap-chat.
-- Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der Loscon-Community vertreten waren.
+- Kommunikationswege: Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. Tik-Tok, YouTube Shorts, SnapChat.
+- Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren, 
 
 Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der Loscon 25 zu sammeln:
 
