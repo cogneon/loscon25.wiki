@@ -20,14 +20,10 @@ Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu 
 
 *Welche Veranstaltungs- und Gestaltungselemente sind besonders geeignet, um eine enge Verbindung zwischen den Präsenz-Veranstaltungsorten und den Online Teilnehmenden sicherzustellen, gemeinsames Arbeiten und Lernen zu ermöglichen?*
 
-*Wie können wir die Werte einer offenen, toleranten Lerngemeinschaft stärker verfolgen: Einbeziehung weiterer europäischer Länder über den DACH Bereich hinaus, Sprachenverständigung sicherstellen*
+*Wie können wir die Werte einer offenen, toleranten Lerngemeinschaft stärker verfolgen: Einbeziehung weiterer europäischer Länder über den DACH Bereich hinaus, Sprachenverständigung sicherstellen?*
 
 
-
-
-
-
-
+Hier sind einige Links zu Webseiten und Materialien, die Anregungen zu den Fragen geben und konkrete Hinweise auf Organisationsangebote enthalten:
 
 Lerngruppen-Präsentation aus dem Management 2.0 MOOC (2013): https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706
 
