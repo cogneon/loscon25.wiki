@@ -1,5 +1,26 @@
 
-Work in Progress!
+# Work in Progress!
+
+Das hybride Format ist seit einigen Jahren fester Bestandteil der loscon. Die Feedbacks aus den Veranstaltungen haben gezeigt, dass uns die Verbindung zwischen den Teilgebenden Vor Ort in Nürnberg und den Online zugeschalteten immer sehr gut gelungen ist. Gemeinsames arbeiten, lernen und auch Spaß miteinander haben über räumliche Distanzen hinweg, ist ein tolles Erlebnis. Im letzten Jahr haben wir erstmals neben der Burg in Nürnberg einen zweiten Standort (Bern) dabei gehabt.
+
+Bei der loscon25 wollen wir wieder ein paar Schritte weitergehen. Es gibt neue Kommunikationswege und Technologien, die neue Formate möglich machen. Dazu braucht es dann neue Konzepte und Designs, die wir unter der Überschrift **„Next Generation Hybrid“** sammeln wollen, mit Euch im Vorfeld der Veranstaltung.
+
+Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
+
+- Dezentrale Standorte: Neben der Burg in Nürnberg und Bern sollen weitere Orte entstehen, an denen Teilnehmende zusammenkommen.
+- Einsatz von KI-Tools: Vor allem Open Source soll kreatives Arbeiten, Lernen vor und während der Veranstaltung unterstützen.
+- Kommunikationswege: Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. tik-tok, you-tube, snap-chat.
+- Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der Loscon-Community vertreten waren.
+
+Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der Loscon 25 zu sammeln:
+
+Wie können wir weitere dezentrale Veranstaltungsorte erschließen und passende Räume sowie engagierte Menschen finden?
+
+*Welche Tools, Plattformen und Medien eignen sich, um Loscon-Inhalte ansprechend zu bearbeiten, zu dokumentieren und zu kommunizieren – über alle Teilnahmemöglichkeiten hinweg?*
+
+*Welche Veranstaltungs- und Gestaltungselemente sind besonders geeignet, um eine enge Verbindung zwischen den Präsenz-Veranstaltungsorten und den Online Teilnehmenden sicherzustellen, gemeinsames Arbeiten und Lernen zu ermöglichen?*
+
+*Wie können wir die Werte einer offenen, toleranten Lerngemeinschaft stärker verfolgen: Einbeziehung weiterer europäischer Länder über den DACH Bereich hinaus, Sprachenverständigung sicherstellen*
 
 
 
