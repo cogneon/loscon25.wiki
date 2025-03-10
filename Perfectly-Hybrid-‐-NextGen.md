@@ -33,10 +33,10 @@ graph LR
 
 Eckpunkte:
 
-1. Das zentrale Programm von der Burg in Nürnberg wird mit Youtube (Stream) und Teams (Interaktion) übertragen. Neben den vier Breakout-Räumen auf der Burg kann es weitere reine Online-Räume geben.
-1. Es gibt dezentrale Satelliten, die von Teilnehmenden in Selbstorganisation betrieben werden. Für die Teilnahme an einem Satellit ist ein Online-Ticket notwendig.
-1. Discord ist die zentrale Chat-Plattform. Der Kanal "ankündigungen" dient für alle zentralen Ankündigungen. Alle dezentralen Lokationen erhalten einen eigenen Kanal für die Selbstorganisation
-1. Remo ist der gemeinsame virtuelle Raum für die Zusammenkunft (Raum-Metapher: wer nahe beeinander ist, kann miteinander reden). Wir gehen davon aus, dass Remo hauptsächlich von Online-Teilnehmenden genutzt wird.
+1. Das **zentrale Programm** von der Burg in Nürnberg wird mit **Youtube** (Stream) und **Teams** (Interaktion) übertragen. Neben den vier Breakout-Räumen auf der Burg kann es weitere reine Online-Räume (Teams) geben.
+1. Es gibt **dezentrale Satelliten**, die von Teilnehmenden in Selbstorganisation betrieben werden. Für die Teilnahme an einem Satellit ist ein Online-Ticket notwendig.
+1. **Discord** ist die zentrale Chat-Plattform. Der Kanal "ankündigungen" dient für alle zentralen Ankündigungen. Alle dezentralen Lokationen erhalten einen eigenen Kanal für die Selbstorganisation
+1. **Remo** ist der gemeinsame virtuelle Raum für die Zusammenkunft (Raum-Metapher: wer nahe beeinander ist, kann miteinander reden). Wir gehen davon aus, dass Remo hauptsächlich von Online-Teilnehmenden genutzt wird.
 1. Die Programmplanung muss notwendige Programmpunkte an den physischen Lokationen und die sich daraus ergebende Pausen für Online-Tln berücksichtigen.
 
 # Call for Ideas
