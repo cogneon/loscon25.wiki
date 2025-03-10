@@ -23,12 +23,16 @@ graph LR
     E[TlnZentral]
     F[TlnDezentral]
     G[TlnOnline]
+    H[Mastowall]
     D -- vernetzt --> E
     D -- vernetzt --> F
     D -- vernetzt --> G
     E -- nimmt teil in --> A
     F -- nimmt teil in --> B
     G -- nimmt teil in --> C
+    A --> H
+    B --> H
+    C --> H
 ```
 
 Eckpunkte:
