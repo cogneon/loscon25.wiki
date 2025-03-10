@@ -17,6 +17,7 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 ```mermaid
 graph LR
+    Z[OnlinePlattform]
     A[BurgNuernberg]
     B[Satellit1]
     C[Satellit2]
@@ -26,6 +27,11 @@ graph LR
     C --> A
     D --> A
     E --> A
+    A --> Z
+    B --> Z
+    C --> Z
+    D --> Z
+    E --> Z
 ```
 
 # Call for Ideas
