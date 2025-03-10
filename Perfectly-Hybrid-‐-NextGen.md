@@ -18,7 +18,6 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 ```mermaid
 graph LR
     A[BurgNuernberg]
-    A --> C[ZentraleLokation]
     B[Satellit1]
     C[Satellit1]
     D[Satellit1]
@@ -28,6 +27,7 @@ graph LR
     H[Satellit1]
     I[Satellit1]
     J[Satellit1]
+    B --> A
 ```
 
 # Call for Ideas
