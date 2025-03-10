@@ -7,33 +7,30 @@ Bei der loscon25 wollen wir wieder ein paar Schritte weitergehen. Es gibt neue K
 
 Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
-- Dezentrale Standorte: Neben der Burg in Nürnberg und Bern sollen weitere Orte entstehen, an denen Teilnehmende zusammenkommen.
-- Einsatz von KI-Tools: Vor allem Open Source soll kreatives Arbeiten, Lernen vor und während der Veranstaltung unterstützen.
-- Kommunikationswege: Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. Tik-Tok, YouTube Shorts, SnapChat.
-- Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren, 
+- **Dezentrale Standorte:** Neben der Burg in Nürnberg und Bern sollen weitere Orte entstehen, an denen Teilnehmende zusammenkommen.
+- **Einsatz von KI-Tools:** Vor allem Open Source soll kreatives Arbeiten, Lernen vor und während der Veranstaltung unterstützen.
+- **Kommunikationswege:** Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. TikTok, YouTube Shorts, Loops.Video.
+- Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren
+   - Simon: Zielgruppe gehört IMHO nicht zu "Perfectly Hybrid" (Hybrid = Mischung auch auf "Altersmischung" zu beziehen ist vermutlich etwas weit hergeholt?)
 
+# Call for Ideas
 Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der loscon25 zu sammeln:
 
-*Wie können wir weitere dezentrale Veranstaltungsorte erschließen und passende Räume sowie engagierte Menschen finden?*
+- Wie können wir weitere dezentrale Veranstaltungsorte erschließen und passende Räume sowie engagierte Menschen finden?*
+- Welche Tools, Plattformen und Medien eignen sich, um Loscon-Inhalte ansprechend zu bearbeiten, zu dokumentieren und zu kommunizieren – über alle Teilnahmemöglichkeiten hinweg?*
+- Welche Veranstaltungs- und Gestaltungselemente sind besonders geeignet, um eine enge Verbindung zwischen den Präsenz-Veranstaltungsorten und den Online Teilnehmenden sicherzustellen, gemeinsames Arbeiten und Lernen zu ermöglichen?*
+- Wie können wir die Werte einer offenen, toleranten Lerngemeinschaft stärker verfolgen: Einbeziehung weiterer europäischer Länder über den DACH Bereich hinaus, Sprachenverständigung sicherstellen?*
 
-*Welche Tools, Plattformen und Medien eignen sich, um Loscon-Inhalte ansprechend zu bearbeiten, zu dokumentieren und zu kommunizieren – über alle Teilnahmemöglichkeiten hinweg?*
 
-*Welche Veranstaltungs- und Gestaltungselemente sind besonders geeignet, um eine enge Verbindung zwischen den Präsenz-Veranstaltungsorten und den Online Teilnehmenden sicherzustellen, gemeinsames Arbeiten und Lernen zu ermöglichen?*
-
-*Wie können wir die Werte einer offenen, toleranten Lerngemeinschaft stärker verfolgen: Einbeziehung weiterer europäischer Länder über den DACH Bereich hinaus, Sprachenverständigung sicherstellen?*
-
+# Links
 
 Hier sind einige Links zu Webseiten und Materialien, die Anregungen zu den Fragen geben und konkrete Hinweise auf Organisationsangebote enthalten:
 
-Lerngruppen-Präsentation aus dem Management 2.0 MOOC (2013): https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706
-
-P2PU Learning Circle Teams: https://www.p2pu.org/assets/documents/P2PUTeams.pdf
-
-Bib Köln/P2PU Lernteams Moderatoren-Handbuch: https://www.stadt-koeln.de/mediaasset/content/pdf43/moderatorenleitfaden_-_deutsche_kurzversion_p2pu-handbuch.pdf
-
-Bib Köln/P2PU Flyer Gemeinsam online lernen: https://opus4.kobv.de/opus4-bib-info/files/16089/BuB_2018_01_014_015.pdf
+- Lerngruppen-Präsentation aus dem Management 2.0 MOOC (2013): https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706
+- P2PU Learning Circle Teams: https://www.p2pu.org/assets/documents/P2PUTeams.pdf
+- Bib Köln/P2PU Lernteams Moderatoren-Handbuch: https://www.stadt-koeln.de/mediaasset/content/pdf43/moderatorenleitfaden_-_deutsche_kurzversion_p2pu-handbuch.pdf
+- Bib Köln/P2PU Flyer Gemeinsam online lernen: https://opus4.kobv.de/opus4-bib-info/files/16089/BuB_2018_01_014_015.pdf
 SlideShare
-
-[Management 2.0 MOOC - Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706)
+- [Management 2.0 MOOC - Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706)
 Management 2.0 MOOC - Organisation von Lerngruppen - Als PDF herunterladen oder kostenlos online ansehen
 Bild
