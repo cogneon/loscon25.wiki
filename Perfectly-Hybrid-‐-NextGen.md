@@ -19,9 +19,15 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 graph LR
     A[BurgNuernberg]
     A --> C[ZentraleLokation]
-    B --> D{Rhombus}
-    C --> D
-    A[OnlinePlatform] -- Link text --> B((Circle))
+    B[Sattelit1]
+    C[]
+    D[]
+    E[]
+    F[]
+    G[]
+    H[]
+    I[]
+    J[]
 ```
 
 # Call for Ideas
