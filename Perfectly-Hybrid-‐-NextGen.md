@@ -19,14 +19,16 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 graph LR
     A[BurgNuernberg]
     B[Satelliten]
-    C[OnlineWorld]
-    D[Chat]
+    C[RemoAndDiscord]
     E[ParticipantCentral]
     F[ParticipantDecentral]
     G[ParticipantOnline]
     E --> A
     F --> B
     B --> A
+    E --> C
+    F --> C
+    G --> C
 ```
 
 # Call for Ideas
