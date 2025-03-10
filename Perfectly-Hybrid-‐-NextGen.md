@@ -15,13 +15,13 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 # Zentral vs. Dezentral & Offline vs. Online
 
-´´´mermaid
+```mermaid
 graph LR
     A[Square Rect] -- Link text --> B((Circle))
     A --> C(Round Rect)
     B --> D{Rhombus}
     C --> D
-´´´
+```
 
 # Call for Ideas
 Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der loscon25 zu sammeln:
