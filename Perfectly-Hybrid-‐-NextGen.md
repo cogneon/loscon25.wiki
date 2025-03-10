@@ -15,7 +15,7 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 # Zentral vs. Dezentral & Offline vs. Online
 
 ```mermaid
-graph LR
+graph TD
     A[BurgNuernberg]
     B[Satelliten]
     C[AtHome]
@@ -23,9 +23,9 @@ graph LR
     E[ParticipantCentral]
     F[ParticipantDecentral]
     G[ParticipantOnline]
-    D --> E
-    D --> F
-    D --> G
+    E --> D
+    F --> D
+    G --> D
     E --> A
     F --> B
     G --> C
