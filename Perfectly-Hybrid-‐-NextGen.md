@@ -19,15 +19,15 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 graph LR
     A[BurgNuernberg]
     A --> C[ZentraleLokation]
-    B[Sattelit1]
-    C[]
-    D[]
-    E[]
-    F[]
-    G[]
-    H[]
-    I[]
-    J[]
+    B[Satellit1]
+    C[Satellit1]
+    D[Satellit1]
+    E[Satellit1]
+    F[Satellit1]
+    G[Satellit1]
+    H[Satellit1]
+    I[Satellit1]
+    J[Satellit1]
 ```
 
 # Call for Ideas
