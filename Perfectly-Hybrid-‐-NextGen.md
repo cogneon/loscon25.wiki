@@ -23,9 +23,9 @@ graph LR
     E[ParticipantCentral]
     F[ParticipantDecentral]
     G[ParticipantOnline]
-    E --> D
-    F --> D
-    G --> D
+    D --> E
+    D --> F
+    D --> G
     E --> A
     F --> B
     G --> C
