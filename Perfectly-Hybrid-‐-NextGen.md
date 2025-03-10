@@ -17,10 +17,11 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 ```mermaid
 graph LR
-    A[OnlinePlatform] -- Link text --> B((Circle))
-    A --> C(Round Rect)[ZentraleLokation]
+    A[BurgNuernberg]
+    A --> C[ZentraleLokation]
     B --> D{Rhombus}
     C --> D
+    A[OnlinePlatform] -- Link text --> B((Circle))
 ```
 
 # Call for Ideas
