@@ -1,4 +1,3 @@
-
 # Work in Progress!
 
 Das hybride Format ist seit einigen Jahren fester Bestandteil der loscon. Die Feedbacks aus den Veranstaltungen haben gezeigt, dass uns die Verbindung zwischen den Teilgebenden vor Ort in Nürnberg und den Online-Zugeschalteten immer sehr gut gelungen ist. Gemeinsames arbeiten, lernen und auch Spaß miteinander haben über räumliche Distanzen hinweg, ist ein tolles Erlebnis. Im letzten Jahr haben wir erstmals neben der Burg in Nürnberg einen zweiten Standort (Bern) dabei gehabt.
@@ -23,11 +22,11 @@ graph LR
     E[ParticipantCentral]
     F[ParticipantDecentral]
     G[ParticipantOnline]
+    C --> E
+    C --> F
+    C --> G
     E --> A
     F --> B
-    E --> C
-    F --> C
-    G --> C
 ```
 
 # Call for Ideas
