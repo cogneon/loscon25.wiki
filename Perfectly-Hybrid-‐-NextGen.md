@@ -17,8 +17,8 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 ```mermaid
 graph LR
-    A[Square Rect] -- Link text --> B((Circle))
-    A --> C(Round Rect)
+    A[OnlinePlatform] -- Link text --> B((Circle))
+    A --> C[ZentraleLokation](Round Rect)
     B --> D{Rhombus}
     C --> D
 ```
