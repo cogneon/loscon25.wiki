@@ -25,7 +25,6 @@ graph LR
     G[ParticipantOnline]
     E --> A
     F --> B
-    B --> A
     E --> C
     F --> C
     G --> C
