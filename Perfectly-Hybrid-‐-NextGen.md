@@ -17,16 +17,16 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 ```mermaid
 graph LR
     A[BurgNuernberg]
-    B[Satelliten]
-    C[AtHome]
-    D[RemoAndDiscord]
-    E[ParticipantCentral]
-    F[ParticipantDecentral]
-    G[ParticipantOnline]
+    B[Satellit]
+    C[ZuHause]
+    D[RemoUndDiscord]
+    E[TlnZentral]
+    F[TlnDezentral]
+    G[TlnOnline]
     D --> E
     D --> F
     D --> G
-    E --> A
+    E -- nimmt teil in --> A
     F --> B
     G --> C
 ```
