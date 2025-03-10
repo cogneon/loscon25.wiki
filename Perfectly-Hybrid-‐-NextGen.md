@@ -13,6 +13,16 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 - Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren
    - Simon: Zielgruppe gehört IMHO nicht zu "Perfectly Hybrid" (Hybrid = Mischung auch auf "Altersmischung" zu beziehen ist vermutlich etwas weit hergeholt?)
 
+# Zentral vs. Dezentral & Offline vs. Online
+
+´´´mermaid
+graph LR
+    A[Square Rect] -- Link text --> B((Circle))
+    A --> C(Round Rect)
+    B --> D{Rhombus}
+    C --> D
+´´´
+
 # Call for Ideas
 Wir würden Euch gerne  mit in unsere Planungen einbeziehen und Euch bitten, zu folgenden Fragen Ideen für unser hybrides Setting bei der loscon25 zu sammeln:
 
