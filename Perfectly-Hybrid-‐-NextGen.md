@@ -23,12 +23,12 @@ graph LR
     E[TlnZentral]
     F[TlnDezentral]
     G[TlnOnline]
-    D --> E
-    D --> F
-    D --> G
+    D -- vernetzt --> E
+    D -- vernetzt --> F
+    D -- vernetzt --> G
     E -- nimmt teil in --> A
-    F --> B
-    G --> C
+    F -- nimmt teil in --> B
+    G -- nimmt teil in --> C
 ```
 
 # Call for Ideas
