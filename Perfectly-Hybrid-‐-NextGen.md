@@ -18,15 +18,17 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 graph LR
     A[BurgNuernberg]
     B[Satelliten]
-    C[RemoAndDiscord]
+    C[AtHome]
+    D[RemoAndDiscord]
     E[ParticipantCentral]
     F[ParticipantDecentral]
     G[ParticipantOnline]
-    C --> E
-    C --> F
-    C --> G
+    D --> E
+    D --> F
+    D --> G
     E --> A
     F --> B
+    G --> C
 ```
 
 # Call for Ideas
