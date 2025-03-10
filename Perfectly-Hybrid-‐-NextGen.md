@@ -17,21 +17,16 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 ```mermaid
 graph LR
-    Z[OnlinePlattform]
     A[BurgNuernberg]
-    B[Satellit1]
-    C[Satellit2]
-    D[Satellit3]
-    E[SatellitN]
-    B --> A
-    C --> A
-    D --> A
+    B[Satelliten]
+    C[OnlineWorld]
+    D[Chat]
+    E[ParticipantCentral]
+    F[ParticipantDecentral]
+    G[ParticipantOnline]
     E --> A
-    A --> Z
-    B --> Z
-    C --> Z
-    D --> Z
-    E --> Z
+    F --> B
+    B --> A
 ```
 
 # Call for Ideas
