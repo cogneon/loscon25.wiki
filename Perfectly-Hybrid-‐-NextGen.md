@@ -8,7 +8,7 @@ Einige Kernpunkte für neue Formate haben wir bereits gesammelt:
 
 - **Dezentrale Standorte:** Neben der Burg in Nürnberg und Bern sollen weitere Orte entstehen, an denen Teilnehmende zusammenkommen.
 - **Einsatz von KI-Tools:** Vor allem Open Source soll kreatives Arbeiten, Lernen vor und während der Veranstaltung unterstützen.
-- **Kommunikationswege:** Neue Medien für Präsentationen, Dokumentationen und interaktive Formate sollen zum Einsatz kommen, z. B. TikTok, YouTube Shorts, Loops.Video.
+- **Kommunikationswege**: Wie gewohnt werden auch hier wieder neue Wege ausprobiert, damit wir alle auch beim lernen neue Tool-Kenntnisse erlangen können. Zum Beispiel wollen wir mit CapCut auch Video-Erstellung supporten, ferner wird es beim hybriden Abendevent einen Ausflug auf die Plattform Remo geben
 - Neue Zielgruppen: Menschen einbinden, die bisher noch nicht im inneren Kreis der loscon- oder Barcamp Community vertreten waren
    - Simon: Zielgruppe gehört IMHO nicht zu "Perfectly Hybrid" (Hybrid = Mischung auch auf "Altersmischung" zu beziehen ist vermutlich etwas weit hergeholt?)
 
