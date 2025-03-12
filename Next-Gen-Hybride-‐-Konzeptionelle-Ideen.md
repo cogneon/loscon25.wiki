@@ -13,3 +13,7 @@ Gespräch Ellen / Hans am 11.März, 10.00 Uhr
 * Förderung kollektiver Intuition und gegenseitiger Unterstützung zur Kompensation individueller Wissenslücken 
 * Einsatz mehrere hybrider Formate zur Erhöhung der Zugänglichkeit und Teilnehmerzahl und damit die Erhöhung der Chance, den GaP zu zu schließen, Förderung der Diversität durch Inklusive Zugänge (auch Sprachen....)
 * Nutzung metaphorischer Ansätze (z. B. das „Aufgefangen werden“) zur Veranschaulichung des Brückenschlags zwischen Wissensdefiziten 
+
+
+# ## Perfectly Hybrid NextGen  Experience and concept
+
