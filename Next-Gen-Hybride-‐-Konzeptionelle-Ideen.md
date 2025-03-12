@@ -33,7 +33,7 @@ Gespräch Ellen / Hans am 11.März, 10.00 Uhr
 
 
 
-| Dimension der Hybridität | Erklärung der Dimension | Beispiele für die Dimension im Rahmen einer Veranstaltung |
+| Dimension der Hybridität | Was es ist | Ausgestaltung im Rahmen einer Veranstaltung |
 |--------------------------|-------------------------|-------------------------------------------------------------|
 | **Ort**               | Kombination physischer Präsenz und virtueller Teilnahme. Hierbei wird der Veranstaltungsort durch digitale Räume ergänzt oder erweitert. | Präsenzveranstaltung in einer zentralen Location kombiniert mit Livestreaming, virtuellen Satellitenräumen oder Online-Plattformen (z. B. Remo, Work Adventure). |
 | **Zeit**               | Integration synchroner und asynchroner Formate, die es ermöglichen, Inhalte live und zeitversetzt anzubieten. | Live-Streams von Keynotes, aufgezeichnete Sessions, Chatverläufe und On-Demand-Zugänge zu Inhalten. |
