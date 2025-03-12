@@ -17,7 +17,6 @@ Gespräch Ellen / Hans am 11.März, 10.00 Uhr
 
 # Perfectly Hybrid - NextGen: Erfahrung und concept
 
-Hier ist eine tabellarische Darstellung mit den drei Spalten:
 
 | Dimension der Hybridität | Erklärung der Dimension | Beispiele für die Dimension im Rahmen einer Veranstaltung |
 |--------------------------|-------------------------|-------------------------------------------------------------|
@@ -25,6 +24,4 @@ Hier ist eine tabellarische Darstellung mit den drei Spalten:
 | **Zeit**               | Integration synchroner und asynchroner Formate, die es ermöglichen, Inhalte live und zeitversetzt anzubieten. | Live-Streams von Keynotes, aufgezeichnete Sessions, Chatverläufe und On-Demand-Zugänge zu Inhalten. |
 | **Organisation**       | Wechselwirkung zwischen zentral gesteuerten und selbstorganisierten Elementen der Veranstaltung, wodurch Flexibilität und Interaktion gewährleistet werden. | Moderierte Sessions, vorgeplante Programmpunkte kombiniert mit offenen Breakout-Räumen und interaktiven Diskussionsformaten (z. B. via Discord). |
 | **Mensch & KI**        | Synergie zwischen menschlicher Interaktion und KI-Unterstützung, um Prozesse zu optimieren und Dokumentationen zu automatisieren. | Einsatz von KI für Transkription, automatisierte Zusammenfassungen von Sessions, Chatbots zur Teilnehmerunterstützung und Analyse von Feedback. |
-
-Diese Tabelle fasst die vier Dimensionen der Hybridität prägnant zusammen und liefert jeweils eine Erklärung sowie konkrete Beispiele, wie diese Dimensionen in einer Veranstaltung umgesetzt werden können.
 
