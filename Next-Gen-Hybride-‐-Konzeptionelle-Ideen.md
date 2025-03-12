@@ -1,6 +1,6 @@
 Gespräch Ellen / Hans am 11.März, 10.00 Uhr
 
-**Ziel für das hybride Setting der „Losocon25": Hybrides Setting zur Förderung von Zugehörigkeit, aufgefangen fühlen, Zuversicht**
+# Hybrides Setting zur Förderung von Zugehörigkeit, aufgefangen fühlen, Zuversicht**
 
 * Dezentrale Teilnahmeformate ermöglichen, dass trotz räumlicher Trennung ein gemeinsames Erleben stattfindet  
 * Hybride Gestaltung als Basis für die Schaffung eines sicheren, geborgenen Raums (psychological safety, safe spaces) 
@@ -15,5 +15,5 @@ Gespräch Ellen / Hans am 11.März, 10.00 Uhr
 * Nutzung metaphorischer Ansätze (z. B. das „Aufgefangen werden“) zur Veranschaulichung des Brückenschlags zwischen Wissensdefiziten 
 
 
-# ## Perfectly Hybrid NextGen  Experience and concept
+# Perfectly Hybrid NextGen  Experience and concept
 
