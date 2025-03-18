@@ -4,10 +4,19 @@
 * Mehr Menschen und Organisationen ausserhalb von DACH (Deutschland-Österreich-Schweiz) als Teilgebende bei der loscon und auf lernOS
 
 ## Was wurde in den Vorjahren unternommen?
+* 2023 wurde eine Landing Page auf Englisch ([Internationals @ loscon23](https://cogneon.de/2023/05/10/internationals-loscon23-how-we-make-the-lernos-convention-more-accessible-for-non-german-speakers/)) angeboten. 2022 hatte Simon [den Begriff "Outernational"](https://community.cogneon.de/t/the-re-return-of-knowledge-management-2022-rrkm22/3546) vorgeschlagen.
+* Automatische Übersetzung in der lernOS Produktionskette ([2021 vorgedacht](https://community.cogneon.de/t/automatische-uebersetzung-in-der-lernos-produktionskette/3629))
+* Das Motto der loscon war meist? Englisch. Dieses Jahr "Mind the Knowledge Gap".
+* Der [Community Kalender](https://community.cogneon.de/t/community-kalender-2025/4039) enthält Events außerhalb von DACH.
 
 
 ## Wer könnte angesprochen werden?
-
+* Nicht-deutschsprachige Menschen aus DACH, die bisher auf Grund der Sprachbarriere sich nicht beteiligt haben.
+* (Praktische) Wissensmanagement-Organisationen in anderen Ländern
+* Wissensmanagement-Expert:innen
+** Dave Snowden
+* Organisationen, die Peer Learning nutzen
+** Moral Ambition
 
 ## Was folgt daraus für die loscon25?
 * Teile der Website und Anmeldeformular auch auf Englisch?
