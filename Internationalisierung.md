@@ -14,9 +14,9 @@
 * Nicht-deutschsprachige Menschen aus DACH, die bisher auf Grund der Sprachbarriere sich nicht beteiligt haben.
 * (Praktische) Wissensmanagement-Organisationen in anderen Ländern
 * Wissensmanagement-Expert:innen
-** Dave Snowden
+  * Dave Snowden
 * Organisationen, die Peer Learning nutzen
-** Moral Ambition
+  * Moral Ambition ([Circles](https://www.moralambition.org/circles))
 
 ## Was folgt daraus für die loscon25?
 * Teile der Website und Anmeldeformular auch auf Englisch?
