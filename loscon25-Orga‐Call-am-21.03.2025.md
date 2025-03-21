@@ -11,6 +11,7 @@
       - Die virtuelle Lokation öffnet gut 1 Woche vor der Loscon und schließt 1 Monat danach
       - Wir überführen Inhalte und Diskussionen an Orte, an denen sie nach der loscon "weiterleben" können (vom Event zum Community Management)
       - Wir etablieren wie geplant ab Mai ein monatliches Meetup, das als "kleine Heimat" der Themen und Menschen zwischen loscons dient
+      - Flashback "Zurück in die Zukunft" mit Session zu ähnlichem Thema aus vergangener loscon
    - **Zentralität:**
       - Impulsvorträge und 50% der Sessions/Workshops kuratieren wir zentral
       - Lightning Talks, 50% der Sessions/Workshops und Podcasts können von Teilnehmenden eingereicht und gevotet werden
