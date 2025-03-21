@@ -24,3 +24,4 @@
 
 
 Checken: haben wir Nutzungsrecht CC BY an allen Touchpoints.
+In den Pausen kurz zusammensetzen/stellen: Was hat mich inspiriert? Was sind meine Gedanken?
