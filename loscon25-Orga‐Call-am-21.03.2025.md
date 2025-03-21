@@ -21,3 +21,6 @@
 - Lokation für "Digitale Souveränität" (Burg und Online) (Kümmerperson: Frank?)
 - Podcast-Tisch, dieses Mal im Programm und durchgängig durch Podcast-Buddy betreut (Kümmerperson: NN)
 - Montag geht CfP online für Lightning Talks und Sessions/Workshops, Podcasts (45/90 Minuten)
+
+
+Checken: haben wir Nutzungsrecht CC BY an allen Touchpoints.
