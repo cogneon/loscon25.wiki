@@ -19,5 +19,5 @@
       - Für die nachhaltige Dokumetation setzen wir KI-Tools ein, der Automationsgrad muss hoch sein
       - Kette Titel+Beschreibung+Dokumente (pretalx) + kollaborative Doku (Etherpad) + Transkript+Zusammenfassung (Teams) -> automatisierte Dokumentation (Word)
 - Lokation für "Digitale Souveränität" (Burg und Online) (Kümmerperson: Frank?)
-- Podcast-Tisch (Kümmerperson: NN)
+- Podcast-Tisch, dieses Mal im Programm und durchgängig durch Podcast-Buddy betreut (Kümmerperson: NN)
 - Montag geht CfP online für Lightning Talks und Sessions/Workshops, Podcasts (45/90 Minuten)
