@@ -1,2 +1,23 @@
 # Themen
-- ...
+- Stand Anmeldungen
+   - Burg Nürnberg: 28
+   - Online: 15
+   - Anzahl Satelliten: 3
+   - Supporter: 5
+- [Issues](https://github.com/cogneon/loscon25/issues) durchgehen und als erledigt markieren
+- Andja hat für Info Desk zugesagt, Kerstin Müller als Ersatz für Manuel für Room Buddys
+- Stickerbestellung und Merchshop mache ich heute fertig
+- Erfahrungen Chatbot Suri? (Hybrid 4. Dimension: an welchen Stellen können wir KI in das Event integrieren?)
+- Termin für Modus Learning Circle (kommende Woche)
+- Termin für Satelliten machen (Brigitte?), Webpräsentation ähnlich [Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706) von 2013
+- Rollenverteilung
+   - PL: Simon
+   - MC: Hans?
+   - Moderation: Harald/Viktoria
+   - Moderation online: NN
+   - Kommunikation/Cmgmt: Christian
+   - Technik Bühne/Stream: Benedikt
+   - Hybrid/Room Buddies:
+   - Satelliten: Brigitte?
+   - Dokumentation:
+   - Abendprogramm:
