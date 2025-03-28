@@ -14,7 +14,7 @@
 - Internationalisierung (Felix), Diversität (Susann)
 - Rollenverteilung
    - PL: Simon
-   - MC: Hans?
+   - MC: Hans
    - Moderation: Harald/Viktoria
    - Moderation online: NN
    - Kommunikation/Cmgmt: Christian
