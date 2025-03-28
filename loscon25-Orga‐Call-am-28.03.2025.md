@@ -7,7 +7,7 @@
 - [Issues](https://github.com/cogneon/loscon25/issues) durchgehen und als erledigt markieren
 - Andja hat für Info Desk zugesagt, Kerstin Müller als Ersatz für Manuel für Room Buddys
 - Stickerbestellung und Merchshop mache ich heute fertig
-- Erfahrungen Chatbot Suri? (Hybrid 4. Dimension: an welchen Stellen können wir KI in das Event integrieren?)
+- Erfahrungen Chatbot Suri? (Hybrid 4. Dimension: an welchen Stellen können wir KI in das Event integrieren? Beispiel saptf25, Gruppen-Expert Debriefing Siemens PL)
 - Termin für Modus Learning Circle (kommende Woche)
 - Termin für Satelliten machen (Brigitte?), Webpräsentation ähnlich [Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706) von 2013
 - Rollenverteilung
