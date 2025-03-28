@@ -11,7 +11,7 @@
 - Erfahrungen Chatbot Suri? (Hybrid 4. Dimension: an welchen Stellen können wir KI in das Event integrieren? Beispiel saptf25, Gruppen-Expert Debriefing Siemens PL)
 - [Terminabstimmung](https://community.cogneon.de/t/loscon25-orga-thread/4139/32?u=simon.dueckert) für Modus Learning Circle (kommende Woche)
 - Termin für Satelliten machen (Brigitte?), Webpräsentation ähnlich [Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706) von 2013
-- Internationalisierung (Felix)
+- Internationalisierung (Felix), Diversität (Susann)
 - Rollenverteilung
    - PL: Simon
    - MC: Hans?
