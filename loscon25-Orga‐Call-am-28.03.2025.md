@@ -4,6 +4,7 @@
    - Online: 15
    - Anzahl Satelliten: 3
    - Supporter: 5
+- Kurzer Bericht #PeerLearningChallenge von Christian
 - [Issues](https://github.com/cogneon/loscon25/issues) durchgehen und als erledigt markieren
 - Andja hat für Info Desk zugesagt, Kerstin Müller als Ersatz für Manuel für Room Buddys
 - Stickerbestellung und Merchshop mache ich heute fertig
