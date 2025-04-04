@@ -17,3 +17,5 @@
    - Kanäle: Mastodon, Linkedin, Videos im Tiktok-Style (andere Begriffe, unsies aus selfies)?
    - Botschaften
    - Kommunikationsplan
+- **Offene Punkte**
+   - Rolle/Ersatz Sandra? (Kümmerer, Feedgood Manager, ...)
