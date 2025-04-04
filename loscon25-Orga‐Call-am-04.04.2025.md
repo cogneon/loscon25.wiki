@@ -19,3 +19,4 @@
    - Kommunikationsplan
 - **Offene Punkte**
    - Rolle/Ersatz Sandra? (Kümmerer, Feedgood Manager, ...)
+   - Bis nächstes Mal in Seite [Diversität](https://github.com/cogneon/loscon25/wiki/Diversit%C3%A4t) (nicht für Infoseiten)
