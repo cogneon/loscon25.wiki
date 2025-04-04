@@ -1,6 +1,7 @@
 # Themen
 - Stand loscon Circles
-- Stand loscon Satelliten
+   - ...
+- **Stand loscon Satelliten**
    - Diskussion, ob Räume in Satelliten auch ins Programm kommen
    - Prozess Sessions in Räumen in Satelliten zu pitchen muss genau geplant werden
    - Details werden in eigenem Termin festgelegt ([Abstimmung](https://community.cogneon.de/t/loscon25-orga-thread/4139/38?u=simon.dueckert))
@@ -8,5 +9,8 @@
    - Zusätzliche Räume, die rein Online sind? (1-2?)
    - 1 Termin zur Planung NACH dem Satelliten Termin
    - Satelliten-Verantwortliche(r): Brigitte
-- Kommunikation
+- **Kommunikation VOR der loscon**
    - Eigener Termin 1h?
+   - Kanäle: Mastodon, Linkedin, Videos im Tiktok-Style (andere Begriffe, unsies aus selfies)?
+   - Botschaften
+   - Kommunikationsplan
