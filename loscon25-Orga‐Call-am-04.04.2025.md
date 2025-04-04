@@ -1,6 +1,9 @@
 # Themen
-- Stand loscon Circles
-   - ...
+- **Stand loscon Circles**
+   - Für Vorstellungsrunde Hashtags aus pretix
+   - [Future Backwards](https://cynefin.io/wiki/Future_backwards) von Dave Snowden als Methode um persönliche Wissenslücken zu identifizieren (Ausgedruckt mitbringen und an Lanyard hängen)
+   - In Burg und Online Future Backwards Poster/Banner sichtbar machen
+   - Entlang der Wissenslücken bilden sich die Circle (Leute mit gleicher Lücke und/oder Leute mit Wissen + Leute mit Lücken)
 - **Stand loscon Satelliten**
    - Diskussion, ob Räume in Satelliten auch ins Programm kommen
    - Prozess Sessions in Räumen in Satelliten zu pitchen muss genau geplant werden
