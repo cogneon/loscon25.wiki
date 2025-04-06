@@ -1,0 +1,35 @@
+Seite zur Dokumentation des **loscon25 Kommunikationskonzepts**. Fonts, Farben, Grafiken etc. sind auf der [Infoseite Design](https://loscon.lernos.org/de/design/).
+
+Team: Christian, ...
+
+# Botschaften
+- loscon ist ein Community Event (gibt Halt und Orientierung in schwierigen Zeiten), keine reine Business-Konferenz
+- Motto "Mind the Knowledge Gap" kann in verschiedene Richtungen interpretiert werden (z.B. Knowing-Doing-Gap, Wissenslücke (unknown-unknowns), Digital Gap/Divide)
+- ...
+
+# Kanäle
+1. [Linkedin lernOS Seite](https://www.linkedin.com/showcase/lern-os/) ([loscon25 Event](https://www.linkedin.com/events/7304032810544123904/comments/))
+1. Mastodon [@lernos@colearn.social](https://colearn.social/@lernos)
+1. Optional weitere, persönliche Kanäle zum Teilen
+
+# Offene Punkte
+1. Nutzen wir Buffer für die Ausspielung oder nur manuell?
+1. Machen wir Social Cards für Speaker/Session Owner?
+1. Machen wir Social Cards für Orga-Team?
+1. Wie machen wir die 9:16 Videos und wie spielen wir sie aus? (Linkedin Video?)
+1. Wer ist alles in welchen Rollen im Kommunikationsteam dabei?
+
+# Kommunikationsplan
+**Hinweis:** [Wichtige loscon Termine](https://loscon.lernos.org/de/#wichtige-termine) und Hashtags anderer Events im [Community Kalender](https://community.cogneon.de/t/community-kalender-2025/4039) berücksichtigen
+
+## April
+...
+
+## Mai
+...
+
+## Juni
+...
+
+## Juli (inkl. Nachberichterstattung)
+...
