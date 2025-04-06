@@ -13,7 +13,7 @@ Team: Christian, ...
 1. Optional weitere, persönliche Kanäle zum Teilen
 
 # Offene Punkte
-1. Nutzen wir Buffer für die Ausspielung oder nur manuell?
+1. Nutzen wir Buffer für die Ausspielung [buffer.com](https://buffer.com/) (Konto vorhanden) oder nur manuell?
 1. Machen wir Social Cards für Speaker/Session Owner?
 1. Machen wir Social Cards für Orga-Team?
 1. Wie machen wir die 9:16 Videos und wie spielen wir sie aus? (Linkedin Video?)
