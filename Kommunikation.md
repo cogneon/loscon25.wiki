@@ -9,8 +9,9 @@ Team: Christian, ...
 
 # Kanäle
 1. [Linkedin lernOS Seite](https://www.linkedin.com/showcase/lern-os/) ([loscon25 Event](https://www.linkedin.com/events/7304032810544123904/comments/))
+1. Linkedin Newsletter [lernOS News](https://www.linkedin.com/newsletters/lernos-news-7305595387040456705/) (Abonnenten aufbauen)
 1. Mastodon [@lernos@colearn.social](https://colearn.social/@lernos)
-1. Optional weitere, persönliche Kanäle zum Teilen
+1. Optional weitere, persönliche Kanäle zum Teilen (z.B. Linkedin Newsletter 😉)
 
 # Offene Punkte
 1. Nutzen wir Buffer für die Ausspielung [buffer.com](https://buffer.com/) (Konto vorhanden) oder nur manuell?
