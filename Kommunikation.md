@@ -6,6 +6,10 @@ Team: Christian, ...
 - Verbindung zum Motto "Tech to the People" des [Nürnberg Digital Festivals](https://nuernberg.digital/de/)
 - loscon ist ein Community Event (gibt Halt und Orientierung in schwierigen Zeiten), keine reine Business-Konferenz
 - Motto "Mind the Knowledge Gap" kann in verschiedene Richtungen interpretiert werden (z.B. Knowing-Doing-Gap, Wissenslücke (unknown-unknowns), Digital Gap/Divide)
+- NEU: loscon Satelliten
+- NEU: Perfectly Hybrid in 4D (Präsenz-Online, Zentral-Dezentral, Fremd-/Selbstorganisiert, Mensch-KI)
+- NEU: KI-gestützte Event-Dokumentation
+- ÜBERARBEITET: loscon Circles
 - ...
 
 # Kanäle
