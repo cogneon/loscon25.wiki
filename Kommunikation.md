@@ -23,7 +23,7 @@ Team: Christian, Sabrina, Thomas
 # Offene Punkte
 1. Nutzen wir Buffer für die Ausspielung [buffer.com](https://buffer.com/) (Konto vorhanden) oder nur manuell?
 1. Machen wir Social Cards für Speaker/Session Owner und Orga-Team?
-1. Wie machen wir die 9:16 Videos und wie spielen wir sie aus? (Linkedin Video?)
+1. Wie machen wir die 9:16 Videos und wie spielen wir sie aus? (Linkedin Video? Peertube über DG?)
 1. Wer ist alles in welchen Rollen im Kommunikationsteam dabei?
 1. Entscheidung: nutzen wir Maskottchen Suri zur Personalisierung der Posts unter den lernOS Kanälen?
 
