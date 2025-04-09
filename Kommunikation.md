@@ -7,6 +7,7 @@ Team: Christian, Sabrina, Thomas
 - loscon ist ein Community Event (gibt Halt und Orientierung in schwierigen Zeiten), keine reine Business-Konferenz
 - Motto "Mind the Knowledge Gap" kann in verschiedene Richtungen interpretiert werden (z.B. Knowing-Doing-Gap, Wissenslücke (unknown-unknowns), Digital Gap/Divide)
 - NEU: loscon Satelliten
+   - Sabrina: ...
 - NEU: Perfectly Hybrid in 4D (Präsenz-Online, Zentral-Dezentral, Fremd-/Selbstorganisiert, Mensch-KI)
 - NEU: KI-gestützte Event-Dokumentation
 - ÜBERARBEITET: loscon Circles
