@@ -1,6 +1,6 @@
 Seite zur Dokumentation des **loscon25 Kommunikationskonzepts**. Fonts, Farben, Grafiken etc. sind auf der [Infoseite Design](https://loscon.lernos.org/de/design/).
 
-Team: Christian, ...
+Team: Christian, Sabrina, Thomas
 
 # Botschaften
 - Verbindung zum Motto "Tech to the People" des [Nürnberg Digital Festivals](https://nuernberg.digital/de/)
