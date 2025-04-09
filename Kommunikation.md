@@ -10,6 +10,7 @@ Team: Christian, Sabrina, Thomas
 - NEU: Perfectly Hybrid in 4D (Präsenz-Online, Zentral-Dezentral, Fremd-/Selbstorganisiert, Mensch-KI)
 - NEU: KI-gestützte Event-Dokumentation
 - ÜBERARBEITET: loscon Circles
+- Brücken zu Friends&Family Projekten/Communities (z.B. CLC Buchprojekt, COPETRI, ...)
 - ...
 
 # Kanäle
