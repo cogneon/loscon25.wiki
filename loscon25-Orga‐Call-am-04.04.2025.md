@@ -18,5 +18,5 @@
    - Botschaften
    - Kommunikationsplan
 - **Offene Punkte**
-   - Rolle/Ersatz Sandra? (Kümmerer, Feedgood Manager, ...)
+   - Rolle/Ersatz Sandra? (Kümmerer, Feedgood Manager, ...) -Sabrina: Habe gerade Susans sehr gute Seite zu Diversität gelesen und gedacht, vielleicht passen die zwei Punkte zusammen: ein vor Ort- und ein online-Buddy könnten sich zumindest für Tag eins als Begleiter für alle neuen oder aus anderen Gründen (unsicher, Einschränkung,…) interessierten Teilnehmenden anbieten. Quasi der/die mit dem bunten Regenschirm vor dem Colloseum, der/dem gefolgt werden kann.
    - Bis nächstes Mal in Seite [Diversität](https://github.com/cogneon/loscon25/wiki/Diversit%C3%A4t) (nicht für Infoseiten)
