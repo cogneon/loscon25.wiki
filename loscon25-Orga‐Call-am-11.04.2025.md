@@ -17,10 +17,10 @@
    - Abendprogramm:
    - Technik: Benedikt, ...
    - Discord: Simon, ...
-   - Room Buddys:
+   - Room Buddys: Hans
    - Podcast Tisch:
    - loscon Circles: Ellen
    - loscon Satelliten: Brigitte
-   - (KI-)Dokumentation:
+   - (KI-)Dokumentation: Hans
    - Empfang: Frank (Koordination?), Andja, ...
    - Fotografie: NN (Rainer kann nicht)
