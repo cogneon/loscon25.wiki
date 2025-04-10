@@ -1,0 +1,21 @@
+# Themen
+- Status Anmeldungen
+   - Vor Ort: 43
+   - Online: 20
+   - Supporter (über Ticketshop): 1
+   - Satelliten: 3 (München, Berlin, Hamburg/Bremen)
+- Kurzbericht vom Meeting zu KI-Dokumentation mit [Andreas Sexauer](https://www.linkedin.com/in/andreas-sexauer-b2332b3/) (Obsidian Canvas)
+- Kurzbericht vom Meeting zu [Kommunikation](https://github.com/cogneon/loscon25/wiki/Kommunikation)
+- Teams und Rollen:
+   - PL: Simon
+   - MC: Hans
+   - Moderation vor Ort: Harald, Viktoria
+   - Moderation Online: NN
+   - Kommunikation: Christian, Sabrina, Thomas
+   - Programm: Simon, ...
+   - Abendprogramm:
+   - Technik: Benedikt, ...
+   - Room Buddys:
+   - (KI-)Dokumentation:
+   - Empfang: Frank (Koordination?), Andja, ...
+   - Fotografie: NN (Rainer kann nicht)
