@@ -55,7 +55,9 @@ Bsp.: „Wir freuen uns besonders über Teilnehmende, deren Perspektiven bisher 
 
 * Planung und Umsetzung konkreter Maßnahmen für die loscon25 zur Förderung von Diversität.
 * Aufbau und Pflege von Kooperationen mit relevanten Organisationen.
-============================================================
+
+# Literatur & Links
+
 [Charta der Vielfalt - Publikation & Leitfaden](https://www.charta-der-vielfalt.de/publikation-leitfaden)
 * Handlungsempfehlung: Antidiskriminierung in der betrieblichen Praxis
 * Praxisleitfaden für Demokratie und Vielfalt am Arbeitsplatz
