@@ -38,6 +38,22 @@ Team: Christian, Sabrina, Thomas
 ### KW21
 - Veröffentlichung Episode zur lernOS Convention im [Podcast neues lernen](https://www.haufe.de/thema/podcast-neues-lernen/) von Haufe
 
+### Diversity Termine und Kommunikationsideen (von KI)
+5. Mai – Europäischer Protesttag zur Gleichstellung von Menschen mit Behinderung
+Themenfokus: Barrierefreiheit, digitale Teilhabe, Ableismus, Zugangsbarrieren
+* Post-Idee (Social Media / Blog): „Wusstest du, dass Barrierefreiheit mehr ist als Rampen? Auch digitale Veranstaltungen wie die loscon müssen für alle zugänglich sein. Am 5. Mai setzen wir ein Zeichen für mehr Teilhabe. #MindTheKnowledgeGap #WirSind10Millionen #loscon25“
+* Frage an die Community: „Was sind für dich unsichtbare Barrieren beim Lernen oder in digitalen Räumen?“ (→ Antworten als kleine Stories oder Zitate sammeln und weiterverarbeiten)
+
+21. Mai – Welttag der kulturellen Vielfalt
+Themenfokus: Sprachliche Vielfalt, kulturelle Perspektiven, Migration, interkulturelles Lernen
+* Post-Idee: „Kulturelle Vielfalt bedeutet auch: Unterschiedliche Zugänge zu Wissen und Lernen. Wie können wir Formate so gestalten, dass nicht nur eine Blase erreicht wird? #MindTheKnowledgeGap #loscon25 #VielfaltIstWissen“
+
+25. Mai – Deutscher Diversity Day
+Themenfokus: Gesamtblick auf Diversity – Gender, Neurodiversität, soziale Herkunft, Inklusion etc.
+* Post-Idee: „Diversität ist kein Zusatz – sie ist der Schlüssel, um Wissenslücken zu schließen. Gemeinsam wollen wir herausfinden: Wessen Wissen fehlt? Wer wird wie sichtbar? Und was braucht es, um Teilhabe zu ermöglichen?“
+* Lass Teilnehmende oder Orga-Mitglieder ihre persönliche „Wissenslücke“ teilen – öffentlich oder anonym. Z. B. „Ich weiß zu wenig über XY…“ 8→ tolle Möglichkeit für Selbstreflexion & Community-Input)
+* falls es Session zum lernOS Leitfaden Diversity & Inclusion gibt, könnte man sie hier ankündigen
+
 ## Juni
 ... - Sabrina: Bin Fan von kuriosen Feuertagen immer wenn sich kein sinnvollerer Aufhänger für den Plan an einem bestimmten Zeitpunkt findet. Im Juni fiele mir zu unseren Themen zum Beispiel einiges ein zu: 05.06. Tag der Haltung, 07.06. Tag des Videorecorders, 08.06. Hoppla-Tag, 17.06. internationaler Tag der Müllabfuhr, 21.06. Selfie Tag in USA (gleichzeitig T-Shirt-Tag aber für den March wahrscheinlich für loscon zu spät?), 28.06. internationaler Tag der Feststelltaste (ob Trump das weiß)
 
