@@ -64,3 +64,7 @@ SlideShare
 - [Management 2.0 MOOC - Organisation von Lerngruppen](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706)
 Management 2.0 MOOC - Organisation von Lerngruppen - Als PDF herunterladen oder kostenlos online ansehen
 Bild
+
+
+==================================================
+
