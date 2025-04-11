@@ -7,6 +7,7 @@
 - Kurzbericht vom Meeting zu KI-Dokumentation mit [Andreas Sexauer](https://www.linkedin.com/in/andreas-sexauer-b2332b3/) (Obsidian Canvas)
 - Kurzbericht vom Meeting zu [Kommunikation](https://github.com/cogneon/loscon25/wiki/Kommunikation)
 - Meeting zu den loscon Satelliten heute 11-12h ([Teams-Einwahl](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fmeetup-join%2F19%3AT3TMnO-EK16TCst-wchwMSA1TLUxRclE30znc4ldQsE1%40thread.tacv2%2F1744307489456%3Fcontext%3D%257b%2522Tid%2522%253a%25222a1bba67-9f00-42a7-89d0-ab6d3000342b%2522%252c%2522Oid%2522%253a%25228c291a0a-3b87-4c2c-acb5-43728b763668%2522%257d), [Folien](https://loscon.lernos.org/de-slides/))
+- Start CONNECT Meetup am 8. Mai (13-15 Uhr, ab dann monatlich 2. Donnerstag), Start mit Autor:innen Learning Circles Buch
 - Teams und Rollen:
    - PL: Simon
    - MC: Hans
