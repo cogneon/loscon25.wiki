@@ -51,6 +51,12 @@ Bsp.: „Wir freuen uns besonders über Teilnehmende, deren Perspektiven bisher 
 * Planung und Umsetzung konkreter Maßnahmen für die loscon25 zur Förderung von Diversität.
 * Aufbau und Pflege von Kooperationen mit relevanten Organisationen.
 ============================================================
+[Charta der Vielfalt - Publikation & Leitfaden](https://www.charta-der-vielfalt.de/publikation-leitfaden)
+* Handlungsempfehlung: Antidiskriminierung in der betrieblichen Praxis
+* Praxisleitfaden für Demokratie und Vielfalt am Arbeitsplatz
+* Vielfaltskalender 2025
+* Neue Studie: Generationendialog statt Generationenkonflikt
+* Factsheet 2024
 
 **Literatur zum Thema Inklusion bei Hybriden Events:**
 [Doran et al. - 2024 - Planning virtual and hybrid events steps to improve inclusion and accessibility.pdf](https://github.com/user-attachments/files/19634501/Doran.et.al.-.2024.-.Planning.virtual.and.hybrid.events.steps.to.improve.inclusion.and.accessibility.pdf)
