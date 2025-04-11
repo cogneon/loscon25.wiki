@@ -46,6 +46,11 @@ Bsp.: „Wir freuen uns besonders über Teilnehmende, deren Perspektiven bisher 
 * Aktive Diskussion darüber, wie Wissensbarrieren abgebaut werden können, um vielfältigere Teilnehmende einzubeziehen und ihnen das Teilen ihres Wissens zu ermöglichen.
 * Einbindung/Diskussion lernOS-Leitfaden „Diversity & Inclusion“ 
 
+# Diversity Termine
+* 5.5. (der Europäische Protesttag zur Gleichstellung von Menschen mit Behinderung)  #WirSind10Millionen
+* 21.5. Welttag der kulturellen Vielfalt für Dialog und Entwicklung
+* 25.5. Deutscher Diversity Day, #StimmeFürVielfalt
+
 # Nächste Schritte:
 
 * Planung und Umsetzung konkreter Maßnahmen für die loscon25 zur Förderung von Diversität.
