@@ -10,17 +10,16 @@
 - Teams und Rollen:
    - PL: Simon
    - MC: Hans
-   - Moderation vor Ort: Harald, Viktoria
-   - Moderation Online: NN
-   - Kommunikation: Christian, Sabrina, Thomas
-   - Programm: Simon, ...
-   - Abendprogramm:
-   - Technik: Benedikt, ...
-   - Discord: Simon, ...
-   - Room Buddys: Hans
-   - Podcast Tisch:
-   - loscon Circles: Ellen
-   - loscon Satelliten: Brigitte
-   - (KI-)Dokumentation: Hans
-   - Empfang: Frank (Koordination?), Andja, ...
    - Fotografie: NN (Rainer kann nicht)
+   - #13 Moderation vor Ort: Harald, Viktoria, Moderation Online: NN
+   - #12 Kommunikation: Christian, Sabrina, Thomas
+   - #9 Programm: Simon, ...
+   - #17 Abendprogramm:
+   - #14 Technik: Benedikt, ...
+   - #18 Discord: Simon, ...
+   - #15 Room Buddys: Hans
+   - #10 Podcast Tisch:
+   - #4 loscon Circles: Ellen
+   - #6 loscon Satelliten: Brigitte
+   - #8 (KI-)Dokumentation: Hans
+   - #16 Einlass und Infodesk: Frank (Koordination?), Andja, ...
