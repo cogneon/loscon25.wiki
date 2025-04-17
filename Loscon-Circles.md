@@ -808,3 +808,50 @@ Kleine   Gespräche ermöglichen |   | Eine sympathische   „Figur“ oder ein
 
 </html>
 
+# 3. Knowledge Gap verringern mit Loscon Circles
+* Daten zu Wissen und Knowledge Gap: Die Teilnehmenden geben bereits bei der Anmeldung ihre Hashtags zum Knowledge Gap an, als Ersatz für die Vorstellungsrunde. 
+* Sichtbarkeit der Daten zu Wissen und Knowledge Gap: Diese Angaben bei der Anmeldung werden sortiert und ähnlich wie in [Obsidian](https://obsidian.md/) als Themen-Satelliten mit Personen (und ggf. Linkedin-Profil) sichtbar gemacht. Damit kann Wissen von anderen gesehen und angefragt werden ([Unknown Knowns](https://de.wikipedia.org/wiki/There_are_known_knowns)), so dass ein niedrigschwelliger Lern-Zugang möglich ist. Gleichzeitig kann diese Sichtbarkeit ggf. jeden Teilnehmenden ermöglichen, sich seiner [Stufe der Kompetenz](https://de.wikipedia.org/wiki/Kompetenzstufenentwicklung) bewusst werden (unbewusste Inkompetenz, Bewusste Inkompetenz, Bewusste Kompetenz, Unbewusste Kompetenz).
+
+![image](https://github.com/user-attachments/assets/b0889fd8-4d9b-4274-ac6e-67e26df5bddd)
+ 
+![image](https://github.com/user-attachments/assets/61e941af-4fa8-44b8-a400-f69a1342a324)
+
+* Sozialer Austausch mit technischer Leichtigkeit am Kiosk „Knowledge. Snacks & Coffee“: Teilnehmende treffen sich analog incl. virtuellen Remo-Tisch zur Schließung des Knowledge Gaps. Das omnipräsente [LED-Licht „L“](https://www.ebay.de/itm/146438470197?_trkparms=amclksrc%3DITM%26aid%3D1110006%26algo%3DHOMESPLICE.SIM%26ao%3D1%26asc%3D284064%2C283842%2C284137%26meid%3De230c7ec8f0143bb97d5d0a5f2fa194b%26pid%3D101224%26rk%3D5%26rkt%3D5%26sd%3D235939371603%26itm%3D146438470197%26pmt%3D1%26noa%3D1%26pg%3D2332490%26algv%3DDefaultOrganicWebV9BertRefreshRankerWithCassiniEmbRecall%26brand%3DMarkenlos&_trksid=p2332490.c101224.m-1) oder „K“, sowie ggf. leise Durchsagen (ähnlich einer U-Bahn-Station „Mind the Knowledge Gap“ erinnert an die Onliner, Satelliten, Offliner.
+*  Integration der Future-Backwards-Methodik (Dave Snowden) zur Wissenslückenanalyse, zur Definition gemeinsamer Ziele, den Lernprozess effektiver zu gestalten und die Kraft der Gruppendynamik zu nutzen.
+![image](https://github.com/user-attachments/assets/ed4777c1-552e-4884-a48e-77ee0074d91a)
+https://www.infinit.cx/2015/03/wie-sie-mit-der-visionsarbeit-vorankommen-teil-2-zurueck-aus-der-zukunft/
+
+# Future-Backwards-Methodik
+## Individualebene
+* Ziel: Jeder stellt seine Wissenslücke dar auf einem sichtbar getragenen „Paper“ mit der Ansage „Reduce the Gap“ 
+* Material: Quadratisches Papier mit Anleitung zum Falten und Beschriften (Alternative: DIN-A-4-Blatt mit einer U-Bahn und 4 Waggons, das Blatt wird 4x gefaltet, so dass die 4 Waggons sichtbar sind)
+* Faltung: [Himmel & Hölle](https://www.youtube.com/watch?v=EM5xjv_y1Ys) (5 Minuten)
+* Beschriftung (jede Aussage, jede Frage 5 Minuten): Himmel: Wo stehe ich heute? Das hat dazu geführt, dass ich heute hier stehe! Das will ich erreichen! 
+* Hölle: Das will ich auf keinen Fall erreichen 
+
+## LosconCircle
+* Wo will jeder einzelne / wollen wir als Gruppe in …..(bestimmtes Zeitfenster) stehen“? – jeder notiert es auf dem Etherpad oder Conceptboard 
+Aktueller Status jedes Loscon-Circles: 
+
+* Historie mit Erfolgen, Lücken & Störungen
+Was haben wir bereits erreicht? Worauf können wir uns verlassen? Was bedeutet uns viel? Was motiviert uns? Über welche Zugkräfte und Fähigkeiten verfügen wir?
+Was liegt brach? Was oder wer fehlt? Was könnten wir uns neu erschließen? Wovon haben wir zu wenig? Was fällt uns schwer? Wo liegen unsere Fallen? Wer oder was verhindert eigentlich, dass wir es besser/anders machen? 
+* Utopia: Wer will was utopisch erreichen? Was ist das gemeinsame utopische Ziel (Zukunftsszenario)? 
+* Dystopia: Was kommt an dystopischen Schwierigkeiten auf uns zu? Was geschieht, wenn alles so weiterläuft wie bisher? Was sind die unmöglichsten Schreckbilder, was macht Panik? Was könnte im schlimmstenfalls passieren?
+
+Vorlage und Template, damit die TN ihre Lernziele sichtbar definieren (Simon)
+
+## Sonstiges:
+•	Vernetzung: Remo mit U-Bahn-Hintergrund und Discord; Testmeeting für Remo für das Orga-Team
+•	Ergebnisdokumentation (Etherpad o.ä.) der kleinen Lernstationen bei einem Käffchen; kann auch ein neues Lernthema sein
+
+# 6. Quellen & Links
+* Braun, E. & Henze, M. (2023): (Selbst-)Vertrauen durch soziales Lernen. Beispiel: Working Out Loud. Weiterbildung. Zeitschrift für Grundlagen, Praxis und Trends. 2.2023, S. 21 - 26.
+* Cogneon (2013): Management 2.0 MOOC - Organisation von Lerngruppen. Verfügbar unter: [Slideshare-Link](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706)
+* [Future-Backward-Methode: https://cynefin.io/wiki/Future_backwardseschreibung](future-backward-methode:%20https://cynefin.io/wiki/Future_backwardseschreibung)
+* https://rcc.hslu.ch/hilfsmittel/methoden/zeige/future-backwards 
+* Graf, F. & Liebhart, K. (2025): Die Kraft der Learning Circles. Umsetzung, Wirkung und Einsatzmöglichkeiten. Vahlen (Bestellt).
+* Hartmann, I. (2023): Bridging the Hybridity Gap. Connecting Online and Onsite Participants through Peer Learning Circles at Hybrid Events. Masterarbeit, Tampere University of Applied Science. Verfügbar unter: [Theseus-Link](http://www.theseus.fi/handle/10024/814930)
+* Future Backwards https://www.uni-mannheim.de/media/Einrichtungen/zlbi/Collaboration_Circle/Handbuch_Collaboration-Circle_Gemeinsa-Lernen-lernen_OER_V3.pdf
+* Owen, H. (2011): Open Space Technology. Ein Leitfaden für die Praxis. 2. Auflage. Schäffer-Poeschel Verlag. Stuttgart.
+
