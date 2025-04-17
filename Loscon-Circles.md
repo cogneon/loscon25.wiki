@@ -836,17 +836,16 @@ https://www.infinit.cx/2015/03/wie-sie-mit-der-visionsarbeit-vorankommen-teil-2-
 
 # Aktueller Status jedes Loscon-Circles: 
 
-*** Historie mit Erfolgen, Lücken & Störungen**
-Was haben wir bereits erreicht? Worauf können wir uns verlassen? Was bedeutet uns viel? Was motiviert uns? Über welche Zugkräfte und Fähigkeiten verfügen wir?
-Was liegt brach? Was oder wer fehlt? Was könnten wir uns neu erschließen? Wovon haben wir zu wenig? Was fällt uns schwer? Wo liegen unsere Fallen? Wer oder was verhindert eigentlich, dass wir es besser/anders machen? 
-* **Utopia:** Wer will was utopisch erreichen? Was ist das gemeinsame utopische Ziel (Zukunftsszenario)? 
-* **Dystopia:** Was kommt an dystopischen Schwierigkeiten auf uns zu? Was geschieht, wenn alles so weiterläuft wie bisher? Was sind die unmöglichsten Schreckbilder, was macht Panik? Was könnte im schlimmstenfalls passieren?
+* **Historie mit Erfolgen, Lücken & Störungen:**_ Was haben wir bereits erreicht? Worauf können wir uns verlassen? Was bedeutet uns viel? Was motiviert uns? Über welche Zugkräfte und Fähigkeiten verfügen wir?_
+_Was liegt brach? Was oder wer fehlt? Was könnten wir uns neu erschließen? Wovon haben wir zu wenig? Was fällt uns schwer? Wo liegen unsere Fallen? Wer oder was verhindert eigentlich, dass wir es besser/anders machen?_ 
+* **Utopia:** _Wer will was utopisch erreichen? Was ist das gemeinsame utopische Ziel_ (Zukunftsszenario)? 
+* **Dystopia:** _Was kommt an dystopischen Schwierigkeiten auf uns zu? Was geschieht, wenn alles so weiterläuft wie bisher? Was sind die unmöglichsten Schreckbilder, was macht Panik? Was könnte im schlimmstenfalls passieren?_
 
 Vorlage und Template, damit die TN ihre Lernziele sichtbar definieren (Simon)
 
 ## Sonstiges:
-* **Vernetzung:** Remo mit U-Bahn-Hintergrund und Discord; Testmeeting für Remo für das Orga-Team
-* E**rgebnisdokumentation** (Etherpad o.ä.) der kleinen Lernstationen bei einem Käffchen; kann auch ein neues Lernthema sein
+* Vernetzung: Remo mit U-Bahn-Hintergrund und Discord; Testmeeting für Remo für das Orga-Team
+* Ergebnisdokumentation** (Etherpad o.ä.) der kleinen Lernstationen bei einem Käffchen; kann auch ein neues Lernthema sein
 
 # 6. Quellen & Links
 * Braun, E. & Henze, M. (2023): (Selbst-)Vertrauen durch soziales Lernen. Beispiel: Working Out Loud. Weiterbildung. Zeitschrift für Grundlagen, Praxis und Trends. 2.2023, S. 21 - 26. https://dielernagentinnen.de/erfolgreiche-missionen/
