@@ -1,4 +1,5 @@
 **Organisation**: Simon, Ellen, Brigitte, Anke, Nele, ggf. Marcel
+
 **Teilnehmer**: Nürnberg 120 – 130 TN, Satelliten, Online
 
 # **Einführung**
