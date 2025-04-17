@@ -9,7 +9,7 @@ Aus der [Dokumentation zum Bau von Remo-Karten](https://help.remo.co/en/support/
 1. [Beispiele von custom maps](https://hi.remo.co/custom-floor-plan-examples) von anderen
 1. Als Grafik-Tool empfiehlt Remo Adobe Illustrator oder Sketch. Beide sind nicht Open Source. Wir versuchen, [Inkscape](https://inkscape.org/de/) zu verwenden.
 1. Eine Karte besteht aus "MAP BACKGROUND" (map-background), "CONFERENCE AREA" (conference-area), "STAGE", "CONTENT BANNER", "TABLE" (table-...) und "SEAT" (seat-...).
-1. Die Conference Area sollte 2200x1300px groß sein (16:10).
+1. Die Conference Area sollte 2200x1300px groß sein (16:10). Der Map Background einer Beispielkarte von Remo ist 3600x1766px.
 1. Tische können einen Namen haben (name).
 1. Stühle sollten so sein, dass die Avatare (55px) von der Größe gut passen. Stühle können auch einfach Kreise sein.
 1. Jede Karte wird nur zu 80% gefüllt, damit Leute die Möglichkeit haben, Plätze zu wechseln (danach wird ein neues "Stockwerk" mit der gleichen Karte aufgemacht).
