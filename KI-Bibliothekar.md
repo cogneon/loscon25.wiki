@@ -28,8 +28,10 @@ graph LR;
     markdown-->chatbot;
 ```
 
-## Automatisierung
-tdd. Noch offen, ob das rein mit Skripten und Github Actions geht, oder ob wir Tools wie make oder n8n einsetzen müssen/wollen.
+## Offene Fragen
+1. Automatisierung tdd. Noch offen, ob das rein mit Skripten und Github Actions geht, oder ob wir Tools wie make oder n8n einsetzen müssen/wollen.
+1. LLM: reicht GPT-4o mini oder brauchen wir etwas mächtigeres? Nutzen wir europäisches LLM?
+1. Generieren wir Doku immer neu, oder können wir schauen, wo sich was geöndert hat (Caching, Fingerprinting)?
 
 ## Nützliches Wissen
 1. Durch Anhängen von *export/txt* an die URL erhält man den Text-Export eines Etherpads.
