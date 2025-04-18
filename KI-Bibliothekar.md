@@ -1,18 +1,38 @@
-Der **loscon25 KI Bibliothekar** (KIB) sorgt im Hintergrunde dafür, dass wir im Lauf der lernOS Convention und danach eine ordentliche Dokumentation bekommen, die wir im Nachgang weiter verwenden können. Der KIB besteht aus einem "KI Agent", der aus verschiedenen Systemen Inhalte holt und mithilfe eines LLM im Github Repostory "loscon25 Un-Konferenzband" (loscon25doku) bereitstellt.
+Der **loscon25 KI Bibliothekar** (KIB) sorgt im Hintergrunde dafür, dass wir im Lauf der lernOS Convention und danach eine ordentliche Dokumentation bekommen, die wir im Nachgang weiter verwenden können. Der KIB besteht aus einem "KI Agent", der aus verschiedenen Systemen Inhalte holt und mithilfe eines LLM im Github Repostory "loscon25 Un-[Konferenzband](https://de.wikipedia.org/wiki/Tagungsband)" (loscon25doku) bereitstellt.
 
 ## Quellen
 - **Pretalx:** alle Programmpunkte inkl. Titel, Beschreibung (lang/kurz), Dokumente, Referent:innen (Bewertung?)
 - **Etherpad:** je ein Pad pro Programmpunkt (vorstrukturiert), in das textuelle Dokumentation (keine Tabellen) eingetragen werden kann
-- **Teams:** Aufzeichnung, Transkript, Zusammenfassung (Teilnehmende remote)
+- **Teams:** Aufzeichnung, Transkript, Zusammenfassung (Teilnehmende remote? Chat?)
 
 ## Workflow
+Aus **pretix** werden für die Kapitel der Titel des Programmpunkts, die Kurzbeschreibung und die Akteure (Referent:innen, Session Owner, Podcaster) geholt. Zusammen mit der textuellen Dokumenation aus dem **Etherpad** (ZUMpad?) und dem Transkript des Programmpunkts aus **Teams** wird daraus ein Kapitel für den Unkonferenzband erzeugt. Die Standard **lernos Produktionskette** erzeugt daraus den Unkonferenzband in den üblichen Formaten.
+
 ```mermaid
 graph LR;
-    pretix-->githubAction;
-    A-->C;
-    B-->D;
-    C-->D;
+    Titel-->pretalx;
+    Beschereibung-->pretalx;
+    Speaker-->pretalx;
+    notes-->etherpad;
+    recording-->teams;
+    transkript-->teams;
+    chat-->teams;
+    pretalx-->LLM;
+    etherpad-->LLM;
+    teams-->LLM;
+    LLM-->chapter;
+    LLM-->markdown;
+    chapter-->productionchain;
+    chapter-->markdown;
+    productionchain-->proceedings;
+    markdown-->chatbot;
 ```
 
 ## Automatisierung
 tdd. Noch offen, ob das rein mit Skripten und Github Actions geht, oder ob wir Tools wie make oder n8n einsetzen müssen/wollen.
+
+## Nützliches Wissen
+1. Durch Anhängen von *export/txt* an die URL erhält man den Text-Export eines Etherpads.
+
+## Ideen
+1. Wie beim CLC Hackathon 2017 den Un-Konferenzband
