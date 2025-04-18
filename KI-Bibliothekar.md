@@ -27,7 +27,7 @@ graph LR;
     productionchain-->proceedings;
     markdown-->chatbot;
     Speaker->speakerindex;
-    speakerindex-->LLM;
+    speakerindex-->LLM
 ```
 
 ## Offene Fragen
