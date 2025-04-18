@@ -1,4 +1,4 @@
-Der **loscon25 KI Bibliothekar** (KIB) sorgt im Hintergrunde dafür, dass wir im Lauf der lernOS Convention und danach eine ordentliche Dokumentation bekommen, die wir im Nachgang weiter verwenden können. Der KIB besteht aus einem "KI Agent", der aus verschiedenen Systemen Inhalte holt und mithilfe eines LLM im Github Repostory "loscon25 Un-[Konferenzband](https://de.wikipedia.org/wiki/Tagungsband)" (loscon25doku) bereitstellt.
+Der **loscon25 KI Bibliothekar** (KIB) sorgt im Hintergrunde dafür, dass wir im Lauf der lernOS Convention und danach eine ordentliche Dokumentation bekommen, die wir im Nachgang weiter verwenden können. Der KIB besteht aus einem "KI Agent", der aus verschiedenen Systemen Inhalte holt und mithilfe eines LLM im Github Repostory "loscon25 Un-[Konferenzband](https://de.wikipedia.org/wiki/Tagungsband)" ([loscon25doku](https://github.com/cogneon/loscon25doku)) bereitstellt.
 
 ## Quellen
 - **Pretalx:** alle Programmpunkte inkl. Titel, Beschreibung (lang/kurz), Dokumente, Referent:innen (Bewertung?)
