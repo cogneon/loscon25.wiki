@@ -12,7 +12,7 @@ graph LR;
     A-->C;
     B-->D;
     C-->D;
-´´´
+```
 
 ## Automatisierung
 tdd.
