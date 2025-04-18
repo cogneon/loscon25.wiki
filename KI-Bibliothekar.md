@@ -8,11 +8,11 @@ Der **loscon25 KI Bibliothekar** (KIB) sorgt im Hintergrunde dafür, dass wir im
 ## Workflow
 ```mermaid
 graph LR;
-    A-->B;
+    pretix-->githubAction;
     A-->C;
     B-->D;
     C-->D;
 ```
 
 ## Automatisierung
-tdd.
+tdd. Noch offen, ob das rein mit Skripten und Github Actions geht, oder ob wir Tools wie make oder n8n einsetzen müssen/wollen.
