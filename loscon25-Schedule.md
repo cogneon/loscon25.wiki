@@ -1,0 +1,27 @@
+Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der loscon und ist Referenz für die Benennnung aller Programmpunkte.
+
+- **Tag 0**
+   - hh:mm - Treffen in der Cogneon Akademie
+   - 13:00 - Aufbau
+   - 17:00 - Aufbau Ende
+   - hh:mm - Vorabend Event (im Rahmen Nürnberg Digital Festival)
+- **Tag 1**
+   - hh:mm - Einlass
+   - hh:mm - Coworking
+   - 13:00 - Eröffnung Tag 1
+   - 13:15 - Impulsvorträge (2)
+   - 14:30 - Promptathon
+   - 17:00 - Lightning Talks (10)
+   - 18:00 - Abschluss Tag 1
+   - 19:00 - Abendprogramm
+   - 22:00 - Ende Tag 1
+- **Tag 2**
+   - hh:mm - Einlass Tag 1
+   - 09:00 - Eröffnung Tag 2
+   - 10:00 - Runde 1 mit Sessions, Workshops, Podcasts (4+x)
+   - 11:00 - Runde 2 mit Sessions, Workshops, Podcasts (4+x)
+   - 13:15 - Runde 3 mit Sessions, Workshops, Podcasts (4+x)
+   - 14:15 - Runde 4 mit Sessions, Workshops, Podcasts (4+x)
+   - 15:15 - Abschluss Tag 2
+   - 16:00 - Ende und Abbau
+   - 18:00 - loscon has left the building
