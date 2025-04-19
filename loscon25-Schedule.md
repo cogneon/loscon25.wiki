@@ -26,3 +26,22 @@ Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der l
    - 15:15 - Abschluss Tag 2
    - 16:00 - Ende und Abbau
    - 18:00 - loscon has left the building
+
+## Programmideen
+
+- **Impulse (2)**
+   - lernOS State of the Union (Simon)
+   - AI Ethics (SAP)
+- loscon Promptation (Marina, Gerd)
+- **Lightning Talks (10)**
+   - How to Vorstellungsrunde visuell (Simon)
+- **Sessions/Workshops (16 + X)**
+   - Wissenslücken systematisch schließen - mit Wissenslandkarten (Simon)
+   - Wissensstrategieprozess (Karsten)
+   - Change Management zum Schließen großer Wissenslücken (Thomas)
+   - Der "Digital Gap" ([Digitale Kluft](https://de.wikipedia.org/wiki/Digitale_Kluft)) - und wie wir ihn schließen (NN)
+   - Was zur [Knowledge Gap Hypothese](https://de.wikipedia.org/wiki/Wissenskluft) (NN, Open Knowledge Foundation, [Heinz Bonfadelli](https://www.linkedin.com/in/heinz-bonfadelli-608ba823/), Wissenskluftperspektive)
+   - DigComp 2.2
+   - Die Rolle von Volkshochschulen (öffentlich) und Corporate Universities (intern) beim Schließen von Wissenslücken
+   - Wissensgemeinschaften und Communities of Practice als Orte des lebendingen Wissensmanagements (in Anlehnung an [Buch Kai Romhardt](https://issuu.com/versusverlag/docs/lp_wissgemeins_romhardt), Session Owner Team CMGMT Leitfaden)
+   - Fehlende Vielfalt und Wissens-Monokulturen als Wissenslücke (Charta der Vielfalt, [Cawa Younosi](https://www.linkedin.com/in/cawa-younosi/))
