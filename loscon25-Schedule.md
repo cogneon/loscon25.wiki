@@ -45,3 +45,5 @@ Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der l
    - Die Rolle von Volkshochschulen (öffentlich) und Corporate Universities (intern) beim Schließen von Wissenslücken
    - Wissensgemeinschaften und Communities of Practice als Orte des lebendingen Wissensmanagements (in Anlehnung an [Buch Kai Romhardt](https://issuu.com/versusverlag/docs/lp_wissgemeins_romhardt), Session Owner Team CMGMT Leitfaden)
    - Fehlende Vielfalt und Wissens-Monokulturen als Wissenslücke (Charta der Vielfalt, [Cawa Younosi](https://www.linkedin.com/in/cawa-younosi/))
+   - Innovationsmanagement
+   - Risikomanagement
