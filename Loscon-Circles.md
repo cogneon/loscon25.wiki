@@ -9,6 +9,14 @@ Auf der zweitägigen LernOS Convention25 unterstützen selbstorganisierte Learni
 * Loscon Circles aus Organisationen können nach der LernOS Convention gemeinsam einfacher Veränderungsprozesse anstoßen.
 * Loscon Circles aus offline- und online-Teilnehmenden, sowie aus den Satelliten können zu dauerhaften Lerngemeinschaften werden
 
+**Definition:**
+Learning Circles sind kleine, selbstorganisierte Lerngruppen von meist 2–6 Personen, die sich regelmäßig treffen, um gemeinsam zu lernen. Ihre Wirkweise beruht auf fünf kraftvollen Prinzipien:
+* Verbindlichkeit durch Gruppe: Die regelmäßigen Treffen fördern Kontinuität und motivieren, dranzubleiben – weil man nicht nur sich selbst, sondern auch der Gruppe gegenüber Verantwortung spürt.
+* Peer-to-Peer-Lernen: Alle Teilnehmenden bringen ihre Perspektiven, Erfahrungen und Fragen ein. So entsteht ein kollektives Wissen, das tiefer geht als individuelles Lernen allein.
+* Strukturierter Dialog: Klare Gesprächsregeln, Reflexionsrunden und Zielsetzungen sorgen für Fokus und Tiefe. Lernen wird zum sinnhaften Prozess.
+* Sichere Lernumgebung: Vertrauen, Respekt und Wertschätzung lassen Raum für Fehler, Ausprobieren und ehrliches Feedback.
+* Selbststeuerung & Empowerment: Lernende übernehmen selbst Verantwortung für ihren Lernprozess. Das stärkt Selbstwirksamkeit und fördert nachhaltiges Lernen.
+
 # 1. Zielsetzung der Loscon Circles „Mind the Knowledge Gap“
 * Ermöglichung von Loscon Circles zu Themen des Personal Knowledge Ecosystems (PKE) mit Fokus auf Erkennung und Sichtbarmachung von Wissen und -lücken
 * Sichtbarkeit der Erweiterung des Wissens zur Schließung des Knowledge Gaps: Interaktive Karte, die die Entwicklung während der zwei Tage dargestellt
