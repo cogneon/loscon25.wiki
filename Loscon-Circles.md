@@ -865,3 +865,17 @@ Vorlage und Template, damit die TN ihre Lernziele sichtbar definieren (Simon)
 * Future Backwards https://www.uni-mannheim.de/media/Einrichtungen/zlbi/Collaboration_Circle/Handbuch_Collaboration-Circle_Gemeinsa-Lernen-lernen_OER_V3.pdf
 * Owen, H. (2011): Open Space Technology. Ein Leitfaden für die Praxis. 2. Auflage. Schäffer-Poeschel Verlag. Stuttgart.
 
+# 24.04.2025 - Planungstermin mit Ellen, Marcel, Marina, Simon
+Eckpunkte des kombinierten Ablaufs Promptathon + Learning Circle wie heute besprochen:
+
+1. Ab der Freischaltung des Discord-Servers für all kann die Bildung von Learning Circles beginnen
+1. Alle erhalten eine Anleitung, wie sie mit der Future Backwards Methode eigene Wissenslücken identifizieren können
+1. Aus den Hashtags der Anmeldungen (3 pro Person) kristallisieren wir eine Liste mit 10x10 Themen heraus, um die sich Wissenslücken thematisch gruppieren können
+1. Bei der Vorab-Webkonferenz (1 Woche vor der loscon) weisen wir nochmal auf die Circle-Bildung hin. Wir gehen davon aus, dass sich 80% der Leute vorab einem Circle zugeordnet haben
+1. Auf einem Whiteboard (Conceptboard) bilden wir die Future-Backwards-Zeitleiste (gekipptes Y) ab, Leute können sich mit einem Postit mit Name und Beschreibung der eigenen Wissenslücke dort platzieren.
+1. Für die Zuordnung der Leute zu den Promptathon-Gruppen verwenden wir auch das Whiteboard (Conceptboard), dort gibt es "Haltestellen" (Tische, Blumen) für Vor-Ort-Teams und Online-Teams
+1. Wir bieten zwei Challenges an: 1) für Leute, die ihre Wissenslücken noch identifizieren wollen 2) für Leute, die ihre Wissenslücken schon kennen. Sie können sich thematisch einer Station mit einer der Top 10 Themen aus den Hashtags zuordnen
+1. Die Haltestellen sind thematisch zu 50% schon vorbelegt, zu 50% frei beschriftbar
+1. Für die Online-Teams nehmen wir Nummern der Haltestellen und selbst wählbare Breakout-Gruppen in Teams (sollten wir nochmal testen)
+1. Offen: wer macht die Online-Moderation während des Promptathons
+1. Offen: brauchen wir KI-Fortgeschrittene, die zwischen den Haltestellen "flanieren" und bei Bedarf helfen können (online/offline)
