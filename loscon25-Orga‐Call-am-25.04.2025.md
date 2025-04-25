@@ -5,7 +5,8 @@
    - Supporter (über Ticketshop): 2 (+EnBW)
    - Satelliten: 3 (München, Berlin, Hamburg/Bremen) (30%)
 - Start Kommunikation nach Ostern? -> Termin kommende Woche, Abstimmung
-- Start Promo nach Ostern? ([erste Sprechstunde 6.5.](https://loscon.lernos.org/de/loscon-everywhere/))
+- Start Promo nach Ostern? ([erste Sprechstunde 6.5.](https://loscon.lernos.org/de/loscon-everywhere/)) -> ja, Wiki-Seite zur Koordination, wer wen anschreibt, Ziel ist der Termin am 6.5.
+- AI Week Würzburg, ggf. Option für lokalen Satelliten?
 - Kurzbericht Satelliten (Sprechstunden) und Vor-Ort-Besuch MUC/LV1871
 - Visualisierung Vorstellungsrunde ([Prototyp](https://transfer.cogneon.de/loscon25/network_visualization.html))
 - Stand loscon Circles und Promptathon (Termin mit Gerd, Marina heute 13-14h)
