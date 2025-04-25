@@ -11,7 +11,11 @@ Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der l
    - 13:00 - Eröffnung Tag 1
    - 13:15 - Impulsvorträge (2)
    - 14:00 - Pause
-   - 14:15 - Promptathon (inkl. Circle Bildung, für die, die noch keinen haben)
+   - 14:15 - locson Promptathon
+      - Intro (15-20'')
+      - Circle Bildung (für die, die noch keinen haben) (10-15'')
+      - Prompting (85'')
+      - Open Stage "Show your result", optional Prompt Bewertung (15-20'')
    - 16:30 - Pause
    - 17:00 - Lightning Talks (10)
    - 18:00 - Abschluss Tag 1
