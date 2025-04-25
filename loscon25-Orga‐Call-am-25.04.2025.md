@@ -5,6 +5,7 @@
    - Supporter (über Ticketshop): 2 (+EnBW)
    - Satelliten: 3 (München, Berlin, Hamburg/Bremen) (30%)
 - Start Kommunikation nach Ostern?
+- Start Promo nach Ostern? ([erste Sprechstunde 6.5.](https://loscon.lernos.org/de/loscon-everywhere/))
 - Kurzbericht Satelliten (Sprechstunden) und Vor-Ort-Besuch MUC/LV1871
 - Visualisierung Vorstellungsrunde
 - Stand loscon Circles und Promptathon (Termin mit Gerd, Marina heute 13-14h)
