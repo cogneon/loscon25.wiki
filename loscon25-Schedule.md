@@ -10,8 +10,9 @@ Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der l
    - hh:mm - Coworking
    - 13:00 - Eröffnung Tag 1
    - 13:15 - Impulsvorträge (2)
-   - hh:mm - TODO Irgendwas mit loscon Circles
-   - hh:mm - TODO Promptathon
+   - 14:00 - Pause
+   - 14:15 - Promptathon (inkl. Circle Bildung, für die, die noch keinen haben)
+   - 16:30 - Pause
    - 17:00 - Lightning Talks (10)
    - 18:00 - Abschluss Tag 1
    - 19:00 - TODO Abendprogramm
