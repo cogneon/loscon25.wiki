@@ -14,7 +14,7 @@ Der **loscon25 Schedule** Zeitplan spezifiziert den chronologischen Ablauf der l
    - 14:15 - locson Promptathon
       - Intro (15-20'')
       - Circle Bildung (für die, die noch keinen haben) (10-15'')
-      - Prompting (85'') -> Challenges: ca. 5, auf Basis der Hashtags vorgebenee Challenges
+      - Prompting (85'') -> Challenges: ca. 5, auf Basis der Hashtags vorgebenee Challenges; Bring Your Own AI (BYOAI)
       - Open Stage "Show your result", optional Prompt Bewertung (15-20'')
    - 16:30 - Pause
    - 17:00 - Lightning Talks (10)
