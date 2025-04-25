@@ -872,7 +872,7 @@ Eckpunkte des kombinierten Ablaufs Promptathon + Learning Circle wie heute bespr
 1. Alle erhalten eine Anleitung, wie sie mit der Future Backwards Methode eigene Wissenslücken identifizieren können
 1. Aus den Hashtags der Anmeldungen (3 pro Person) kristallisieren wir eine Liste mit 10x10 Themen heraus, um die sich Wissenslücken thematisch gruppieren können
 1. Bei der Vorab-Webkonferenz (1 Woche vor der loscon) weisen wir nochmal auf die Circle-Bildung hin. Wir gehen davon aus, dass sich 80% der Leute vorab einem Circle zugeordnet haben
-1. Auf einem Whiteboard (Conceptboard) bilden wir die Future-Backwards-Zeitleiste (gekipptes Y) ab, Leute können sich mit einem Postit mit Name und Beschreibung der eigenen Wissenslücke dort platzieren.
+1. Auf einem Whiteboard (Conceptboard) bilden wir die Future-Backwards-Zeitleiste (gekipptes Y) ab, Leute können sich mit einem Postit mit Name und Beschreibung der eigenen Wissenslücke dort platzieren. -> Wer macht Entwurf Conceptboard (Ellen, Frank, Nicole?)
 1. Für die Zuordnung der Leute zu den Promptathon-Gruppen verwenden wir auch das Whiteboard (Conceptboard), dort gibt es "Haltestellen" (Tische, Blumen) für Vor-Ort-Teams und Online-Teams
 1. Wir bieten zwei Challenges an: 1) für Leute, die ihre Wissenslücken noch identifizieren wollen 2) für Leute, die ihre Wissenslücken schon kennen. Sie können sich thematisch einer Station mit einer der Top 10 Themen aus den Hashtags zuordnen
 1. Die Haltestellen sind thematisch zu 50% schon vorbelegt, zu 50% frei beschriftbar
