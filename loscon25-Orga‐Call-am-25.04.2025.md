@@ -1,6 +1,6 @@
 # Themen
 - Status
-   - Vor Ort: 47 (37%)
+   - Vor Ort: 47
    - Online: 20
    - Supporter (über Ticketshop): 2 (+EnBW)
    - Satelliten: 3 (München, Berlin, Hamburg/Bremen) (30%)
