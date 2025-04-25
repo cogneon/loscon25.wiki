@@ -879,7 +879,7 @@ Eckpunkte des kombinierten Ablaufs Promptathon + Learning Circle wie heute bespr
 1. Die Haltestellen sind thematisch zu 50% schon vorbelegt, zu 50% frei beschriftbar
 1. Für die Online-Teams nehmen wir Nummern der Haltestellen und selbst wählbare Breakout-Gruppen in Teams (sollten wir nochmal testen)
 1. Offen: wer macht die Online-Moderation während des Promptathons
-1. Offen: brauchen wir KI-Fortgeschrittene, die zwischen den Haltestellen "flanieren" und bei Bedarf helfen können (online/offline) -> 1:1 oder 1:2 Betreuunug/Challenge-Pat:innen der Circles braucht es nicht, aber zentrale Anlaufstelle wäre gut (2-3 Personen)
+1. Offen: brauchen wir KI-Fortgeschrittene, die zwischen den Haltestellen "flanieren" und bei Bedarf helfen können (online/offline) -> 1:1 oder 1:2 Betreuunug/Challenge-Pat:innen der Circles braucht es nicht, aber zentrale Anlaufstelle wäre gut (2-3 vs. 6-8 Personen)
 
 
 Info Conti: ab 300 Personen machen Breakout-Räume Schwierigkeiten
