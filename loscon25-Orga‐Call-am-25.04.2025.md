@@ -4,7 +4,7 @@
    - Online: 20
    - Supporter (über Ticketshop): 2 (+EnBW)
    - Satelliten: 3 (München, Berlin, Hamburg/Bremen) (30%)
-- Start Kommunikation nach Ostern?
+- Start Kommunikation nach Ostern? -> Termin kommende Woche, Abstimmung
 - Start Promo nach Ostern? ([erste Sprechstunde 6.5.](https://loscon.lernos.org/de/loscon-everywhere/))
 - Kurzbericht Satelliten (Sprechstunden) und Vor-Ort-Besuch MUC/LV1871
 - Visualisierung Vorstellungsrunde ([Prototyp](https://transfer.cogneon.de/loscon25/network_visualization.html))
