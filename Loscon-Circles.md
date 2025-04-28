@@ -858,6 +858,7 @@ Vorlage und Template, damit die TN ihre Lernziele sichtbar definieren (Simon)
 # 6. Quellen & Links
 * Braun, E. & Henze, M. (2023): (Selbst-)Vertrauen durch soziales Lernen. Beispiel: Working Out Loud. Weiterbildung. Zeitschrift für Grundlagen, Praxis und Trends. 2.2023, S. 21 - 26. https://dielernagentinnen.de/erfolgreiche-missionen/
 * Cogneon (2013): Management 2.0 MOOC - Organisation von Lerngruppen. Verfügbar unter: [Slideshare-Link](https://de.slideshare.net/slideshow/mgmt20-mooc-praesentationlerngruppen/25335706)
+* Cogneon: Lernen in Lerngruppen https://lernos.org/de/2-learning-circle/
 * [Future-Backward-Methode: https://cynefin.io/wiki/Future_backwardseschreibung](future-backward-methode:%20https://cynefin.io/wiki/Future_backwardseschreibung)
 * https://rcc.hslu.ch/hilfsmittel/methoden/zeige/future-backwards 
 * Graf, F. & Liebhart, K. (2025): Die Kraft der Learning Circles. Umsetzung, Wirkung und Einsatzmöglichkeiten. Vahlen (Bestellt).
