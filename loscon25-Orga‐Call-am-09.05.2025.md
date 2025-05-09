@@ -1,0 +1,7 @@
+# Themen
+- Stand Anmeldungen
+   - Burg Nürnberg: 52
+   - Online: 20
+   - Anzahl Satelliten: 3 (keine Rückmeldung von Karl/Brigitte, keiner bei der Sprechstunde) -> wenn wir da 6-7 wollen, müsste sich da jemand drum kümmern
+- [KI-Doku-Workflow Showcase](https://wiki.cogneon.de/Benutzer:Simon.dueckert/AI-Doku-Test) (gut für Hans: wir brauchen kein n8n ;-)
+- Next Action Issues durchgehen
