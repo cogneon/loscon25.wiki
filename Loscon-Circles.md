@@ -827,6 +827,8 @@ Kleine   Gespräche ermöglichen |   | Eine sympathische   „Figur“ oder ein
  
 ![image](https://github.com/user-attachments/assets/61e941af-4fa8-44b8-a400-f69a1342a324)
 
+ [Prototyp ](https://transfer.cogneon.de/loscon25/network_visualization.html)
+
 * **Sozialer Austausch mit technischer Leichtigkeit am Kiosk „Knowledge. Snacks & Coffee“:** Teilnehmende treffen sich analog incl. virtuellen Remo-Tisch zur Schließung des Knowledge Gaps. Das omnipräsente [LED-Licht „L“](https://www.ebay.de/itm/146438470197?_trkparms=amclksrc%3DITM%26aid%3D1110006%26algo%3DHOMESPLICE.SIM%26ao%3D1%26asc%3D284064%2C283842%2C284137%26meid%3De230c7ec8f0143bb97d5d0a5f2fa194b%26pid%3D101224%26rk%3D5%26rkt%3D5%26sd%3D235939371603%26itm%3D146438470197%26pmt%3D1%26noa%3D1%26pg%3D2332490%26algv%3DDefaultOrganicWebV9BertRefreshRankerWithCassiniEmbRecall%26brand%3DMarkenlos&_trksid=p2332490.c101224.m-1) oder „K“, sowie ggf. leise Durchsagen (ähnlich einer U-Bahn-Station „Mind the Knowledge Gap“ erinnert an die Onliner, Satelliten, Offliner.
 *  **Integration der Future-Backwards-Methodik** (Dave Snowden) zur Wissenslückenanalyse, zur Definition gemeinsamer Ziele, den Lernprozess effektiver zu gestalten und die Kraft der Gruppendynamik zu nutzen.
 ![image](https://github.com/user-attachments/assets/ed4777c1-552e-4884-a48e-77ee0074d91a)
