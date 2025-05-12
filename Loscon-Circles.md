@@ -10,12 +10,14 @@ Auf der zweitägigen LernOS Convention25 unterstützen selbstorganisierte Learni
 * Loscon Circles aus offline- und online-Teilnehmenden, sowie aus den Satelliten können zu dauerhaften Lerngemeinschaften werden
 
 **Definition:**
-Learning Circles sind kleine, selbstorganisierte Lerngruppen von meist 2–6 Personen, die sich regelmäßig treffen, um gemeinsam zu lernen. Ihre Wirkweise beruht auf fünf kraftvollen Prinzipien:
+**Learning Circles** sind kleine, selbstorganisierte Lerngruppen von meist 2–6 Personen, die sich regelmäßig treffen, um gemeinsam zu lernen. Ihre Wirkweise beruht auf fünf kraftvollen Prinzipien:
 * Verbindlichkeit durch Gruppe: Die regelmäßigen Treffen fördern Kontinuität und motivieren, dranzubleiben – weil man nicht nur sich selbst, sondern auch der Gruppe gegenüber Verantwortung spürt.
 * Peer-to-Peer-Lernen: Alle Teilnehmenden bringen ihre Perspektiven, Erfahrungen und Fragen ein. So entsteht ein kollektives Wissen, das tiefer geht als individuelles Lernen allein.
 * Strukturierter Dialog: Klare Gesprächsregeln, Reflexionsrunden und Zielsetzungen sorgen für Fokus und Tiefe. Lernen wird zum sinnhaften Prozess.
 * Sichere Lernumgebung: Vertrauen, Respekt und Wertschätzung lassen Raum für Fehler, Ausprobieren und ehrliches Feedback.
 * Selbststeuerung & Empowerment: Lernende übernehmen selbst Verantwortung für ihren Lernprozess. Das stärkt Selbstwirksamkeit und fördert nachhaltiges Lernen.
+
+**Loscon Circles** ähneln im Format Bar Circels und beschränken sich auf das Event der Loscon25.  Hier finden sich Lernende zusammen, die ein bestimmtes Thema aus dem ersten Tag weiter vertiefen / lernen / bearbeiten wollen. So entstehen für den zweiten Tag der Loscon25 neue Themen aus diesen gebildeten Circles.
 
 # 1. Zielsetzung der Loscon Circles „Mind the Knowledge Gap“
 * Ermöglichung von Loscon Circles zu Themen des Personal Knowledge Ecosystems (PKE) mit Fokus auf Erkennung und Sichtbarmachung von Wissen und -lücken
@@ -863,6 +865,7 @@ Vorlage und Template, damit die TN ihre Lernziele sichtbar definieren (Simon)
 * https://rcc.hslu.ch/hilfsmittel/methoden/zeige/future-backwards 
 * Graf, F. & Liebhart, K. (2025): Die Kraft der Learning Circles. Umsetzung, Wirkung und Einsatzmöglichkeiten. Vahlen (Bestellt).
 * Hartmann, I. (2023): Bridging the Hybridity Gap. Connecting Online and Onsite Participants through Peer Learning Circles at Hybrid Events. Masterarbeit, Tampere University of Applied Science. Verfügbar unter: [Theseus-Link](http://www.theseus.fi/handle/10024/814930)
+* Hirsch, Nele: BarCircles https://ebildungslabor.de/blog/barcamp-learning-circles-barcircles/
 * Future Backwards https://www.uni-mannheim.de/media/Einrichtungen/zlbi/Collaboration_Circle/Handbuch_Collaboration-Circle_Gemeinsa-Lernen-lernen_OER_V3.pdf
 * Owen, H. (2011): Open Space Technology. Ein Leitfaden für die Praxis. 2. Auflage. Schäffer-Poeschel Verlag. Stuttgart.
 
