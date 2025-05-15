@@ -7,3 +7,4 @@
 - Satelliten ([#6](https://github.com/cogneon/loscon25/issues/6))
    - Karl hat sich gemeldet, er ist am 3.6. in Nürnberg und will Nachmittag kommen, das ist der Termin der zweiten (und letzten) Satelliten Sprechstunde
    - Vorschlag Fokus: München, Hamburg, Berlin für DE, Solothurn (noch keine Rückmeldung von Max/Katja) für CH und ein Standort in A (Wien?)
+- Stand KI-Doku
