@@ -1,6 +1,98 @@
-**Organisation**: Simon, Ellen, Brigitte, Anke, Nele, Marcel
+**Organisation**: Simon, Ellen, Brigitte, Anke, Nele (Impulsgeberin), Marcel
 
 **Teilnehmende**: Nürnberg 120 – 130 TN, Satelliten, Online
+
+# ### Update zum 17.05.25 
+
+# Mind the Knowledge Gap
+Lernreisen planen – spontane Mitfahrer willkommen – jede Linie führt zum Ziel
+
+# Eingangsstory – Willkommen in London
+Stell dir vor, du steigst zum ersten Mal in London in die Tube. Vor dir ein riesiges Netz aus Linien, Stationen, Übergängen. Du hast zwei Optionen: Du studierst vorher minutiös den Fahrplan – oder du springst rein und siehst, wo du rauskommst.
+Genau so ist die Loscon25: Ein dichtes Netz aus Themen, Methoden, Tools. Und mittendrin du. 
+Was du brauchst? Orientierung, Neugier – und Mitlernende. Du brauchst keine perfekte Vorbereitung – aber ein Ziel: Dein nächster Lerninhalt, denn das bestimmt, welche Learning-Line du nimmst. 
+
+# Die Learning Lines – Wissenslinien im Loscon25-System
+„Mind the Gap“ ist hier mehr als ein Sicherheitshinweis: Es ist das Startsignal, die eigenen Wissenslücken zu entdecken und sie gezielt zu schließen.
+* Mit der Anmeldung betritt der Lernende sichtbar mit Name, Ort, Firma und Interesse den U-Bahnhof. 
+* Die in der Anmeldung genannten Hashtags definieren den individuellen Linienplan: 3 Interessen = 3 mögliche Richtungen
+* Der U-Bahnhof füllt sich: je mehr einsteigen, desto klarer die Streckenführung
+* Jeder Lernreisende ist anders: der eine plant die Linien, andere springen spontan auf
+* Manche reisen allein, andere bevorzugen ein 2-, 3-, 4-, 5er-Ticket vor Ort oder online
+* Eines ist gemeinsam: Jeder wählt sein individuelles Ziel – Prompt-Kompetenz, Zettelkasten, KI-Einsatz im Alltag…
+* Die Learning-Lines erhalten anhand der Themenmatrix Namen, z.B. Line 11: #ToolTuner
+
+# Ziel der Loscon25
+* Jede:r Teilnehmende soll die eigene Wissenslücke identifizieren (siehe [Gap-Closer](https://loscon.lernos.org/de/gap-closer/))
+* Vernetzung ermöglichen – ab 02.06.25 / 23.06.2025 sind erste Lerngruppen sichtbar
+* Lernen in Kleingruppen (max. 5–6 TN) entweder explizit online oder vor Ort. Einladung per Discord (02.06.2025); auf dem Conceptboard sichtbar und vor Ort (Nürnberg & Satelliten)
+
+Egal, ob ein Teilnehmender KI promptet, sein Zettelkasten-Wissen ordnet oder kollektives Brainstorming betreibt – am Ende steht ein sichtbares Ergebnis (Gap-Closing), das der Teilnehmende mit anderen Lernenden teilt. Neue Ideen können zu Sessions an Tag 2 führen – aus der Linie wird ein Loop.
+
+# Drei Linien, ein System für Lerngruppen (GapHackers)
+## 🔵 Vorab-Verbindung: Gruppenstart ab 02.06.25
+* Gruppenbildung auf Discord und [Conceptboard](https://app.conceptboard.com/board/ueqy-neeg-3mq3-cbdu-ite1)
+* Orientierung via [Netzwerkvisualisierung](https://transfer.cogneon.de/loscon25/network_visualization.html)
+* Gruppen sind ortsbezogen (online, Nürnberg und Satelliten) und thematisch mittels [Promptathon mit verschiedenen Challenges](https://loscon.lernos.org/de/promptathon/).
+
+## 🟢 Verbindung zum Promptathon
+* Lerngruppen docken an Themen des Promptahthons an
+* Gap-Closer als methodische Unterstützung: [Gap-Identifikation](https://loscon.lernos.org/de/gap-closer/)
+* Ziel: gemeinsames Endprodukt (Toolwahl frei – Fokus: nachvollziehbarer Output)
+
+## 🔴Spontan-Verbindung auf der Loscon25
+* Vor Ort entstehen spontan neue Gruppen an „Tischen“ & „Blumen“ (Haltestellen)
+* Hosts begleiten und geben Orientierung
+* Jede Station (Tisch & Blume) ist ein Möglichkeitsraum
+
+# Mitfahrende (GapHackers) gesucht
+* 87 % lernen effektiver in Gruppen (DOI: [10.1109/FIE.2018.8659340](http://dx.doi.org/10.1109/FIE.2018.8659340))
+* In Discord finden sich alle Gruppen schnell, chaotisch war gestern
+* Gruppen à 5–6 TN, sichtbar im Conceptboard
+* Es gibt keine Fahrkartenkontrolleure – jeder kann jederzeit einsteigen
+
+# Vor der Fahrt: Das kleine Wissens-Gepäck
+* Individuellen Gap identifizieren
+* Profil sichtbar machen (Name, Ort, Firma, Interesse)
+* Linie auswählen – oder selbst gründen
+* Reise starten: online oder vor Ort
+
+# Best Practice (Storytelling)
+* _„Lisa aus Freiburg war unsicher im Umgang mit Prompt-Engineering. Sie schloss sich einer Lerngruppe zum Thema ‚KI & Kommunikation‘ an. Nach 2 Wochen Praxis in Discord, ein paar lustigen Fails und viel Aha war sie im Promptathon vorne mit dabei – heute coacht sie selbst andere.“_
+* _Tobias war unsicher, ob er „schon gut genug ist“ für KI-Tools. Er nahm die „Einsteigerlinie“ zur Prompt-Kompetenz. Drei Mitfahrer:innen, 4 Discord-Calls, 1 echter Aha-Moment. Heute co-moderiert er den nächsten Promptathon._
+
+# Hinweise für das Orga-Team
+## Ab 02.06.2025:
+* Discord öffnet für alle – Lerngruppen (Learning Circles) starten
+* Future Backwards-Methode ist zur individuellen Gap-Klärung bereit (https://loscon.lernos.org/de/gap-closer/)
+* Conceptboard (AG Nicole, Frank, Ellen) zeigt: das „gekipptes Y“-Zeitstrahl-Layout | Wissenslücken via Post-its (Name + Beschreibung)? | „Haltestellen“ für Promptathon-Themen und Online-/Offline-Teams
+
+# Thematische Gruppierung
+* Aus #Hashtags (3 pro Person) aus der Anmeldung wird eine 10×10 Themenmatrix gebildet
+* 50 % Haltestellen sind thematisch vorbesetzt, 50 % frei beschreibbar
+* Breakout-Struktur für Online-Gruppen (getestete MS Teams-Funktion, Haltestellen-Nummern = Gruppen-ID)
+
+# Online-Organisation
+* Breakout-Gruppen in MS Teams mit festen Nummern
+* Moderation Promptathon (offen): Wer übernimmt Online-Begleitung?
+* KI-Flaneure gesucht: Keine 1:1 Betreuung, aber zentrale Anlaufstelle mit 2–3 Personen (Support-Desk)
+
+# Stupser für Zögerliche auf dem Weg zur passenden Line (Möglichkeiten)
+* „Was andere tun“ sichtbar machen: Wer hat sich wo eingetragen? Wer hat welche Lücke benannt? Sichtbarkeit schafft Normalität.
+* Micro-Momente schaffen: 60 Sekunden-Pitches: Jede Gruppe stellt sich mit nur einem Satz im Discord vor
+* Matching-Hilfe per Zufallsgenerator oder Algorithmus: Tool schlägt 2–3 passende Gruppen auf Basis der Hashtags vor – wie „Du könntest Linie X mögen…“
+* Buddy-System etablieren: Wer schon in einer Gruppe ist, kann bewusst neue Teilnehmende einladen („Such dir einen Mitfahrer“).
+* Mutmacher-Wand auf dem Conceptboard: Kleine Post-its mit Statements wie: „Ich hatte auch keine Ahnung – jetzt fahre ich schon mit Linie #PromptPower!“
+
+
+
+
+Ideen und Gedanken strukturiert mit Unterstützung von ChatGPT 40
+
+
+
+****************************************************************************************************
+Old Version:
 
 # **Einführung**
 Auf der zweitägigen LernOS Convention25 unterstützen selbstorganisierte Learning Circles (hier: Loscon Circles) den Austausch und den Wissenstransfer der Teilnehmenden. So lernt es sich leichter, macht mehr Spaß und die Teilnehmenden profitieren von einem größeren Wissensschatz mit verschiedenen Perspektiven. 
