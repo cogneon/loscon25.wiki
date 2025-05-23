@@ -1,6 +1,6 @@
 - Status Anmeldungen
    - Vor Ort: 57
    - Online: 23
-   - Satelliten: 2 (München, Hamburg)
+   - Satelliten: 2 (München, Hamburg) -> Idee: über [Coworking Map](https://coworkingmap.de/coworking-space-suchen/) Spaces anschreiben (Argument: Sichtbarkeit des Coworking Spaces für Unternehmen)
 - Anwesenheiten am 1./2.
 - Next Action Issues durchgehen
