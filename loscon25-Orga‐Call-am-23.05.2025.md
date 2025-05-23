@@ -1,0 +1,5 @@
+- Status Anmeldungen
+   - Vor Ort: 57
+   - Online: 23
+   - Satelliten: 2 (München, Hamburg)
+- Next Action Issues durchgehen
