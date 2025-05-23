@@ -2,4 +2,5 @@
    - Vor Ort: 57
    - Online: 23
    - Satelliten: 2 (München, Hamburg)
+- Anwesenheiten am 1./2.
 - Next Action Issues durchgehen
