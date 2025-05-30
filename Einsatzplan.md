@@ -1,1 +1,11 @@
-- ...
+- MC: Hans
+- Empfang: Andja + weitere für "Stoßzeit" (Koordination: Frank)
+- Modartion vor Ort: Harald & Viktoria
+- Moderation Online: NN
+- Room Buddys
+   - Room Buddy 1:
+   - Room Buddy 2:
+   - Room Buddy 3:
+   - Room Buddy 4:
+- Room Buddys Online (alle vorbelegen)
+- Podcast-Tisch
