@@ -1,11 +1,14 @@
 - MC: Hans
-- Empfang: Andja + weitere für "Stoßzeit" (Koordination: Frank)
-- Modartion vor Ort: Harald & Viktoria
-- Moderation Online: NN
-- Room Buddys
-   - Room Buddy 1:
-   - Room Buddy 2:
-   - Room Buddy 3:
-   - Room Buddy 4:
-- Room Buddys Online (alle vorbelegen)
-- Podcast-Tisch
+- Infodesk/Empfang (vor Ort): Andja + weitere für "Stoßzeit" (Koordination: Frank)
+- Infodesk (virtuell): NN -> Tisch vorne rechts wie bisher, Empfang schaut nicht auf online
+- Moderation vor Ort: Harald & Viktoria
+- Moderation Online (durchgängig): nein
+- Moderation Promptathon: Gerd & Marina (online-Teil: NN)
+- Room Buddys (Koordination: Hans)
+   - Room Buddy 1: Kollegin von Manuel
+   - Room Buddy 2: Kollegin von Clara
+   - Room Buddy 3: NN (-> Infomail)
+   - Room Buddy 4: Hans
+- Room Buddys Online (alle vorbelegen) -> vorab festlegen oder adhoc? -> Über Abstimmung Online-Care-Team
+- Podcast-Tisch: Silvia
+- Technik Bühne: Benedikt, Marcel, Florian
