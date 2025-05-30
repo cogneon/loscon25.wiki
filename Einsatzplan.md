@@ -11,4 +11,16 @@
    - Room Buddy 4: Hans
 - Room Buddys Online (alle vorbelegen) -> vorab festlegen oder adhoc? -> Über Abstimmung Online-Care-Team
 - Podcast-Tisch: Silvia
-- Technik Bühne: Benedikt, Marcel, Florian
+- Technik Bühne: Benedikt, Marcel, Florian (Videoregie->Menschen in den Fokus bringen); Kamera auf Gimble (Christian, Video, Ortsbegehung, Satelliten auch (muss geplant))
+
+# Anwesenheit
+- Christian: ab Tag 1 früh (hh:mm)
+- Anke: vor Ort, Montag (hh:mm)
+- Doris: online
+- Florian: vor Ort, Montag (12:00)
+- Frank:  vor Ort, Montag (12:00)
+- Marcel: vor Ort, Montag (hh:mm, Nachmittag)
+- Nicole: vor Ort (noch) (hh:mm, eher Di/Mi)
+- Sabrina: online (Tag 1)
+- Thomas: vor Ort, Montag (12:00)
+- ...
