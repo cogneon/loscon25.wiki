@@ -1,6 +1,12 @@
 # Themen
 - [Einsatzplanung](https://github.com/cogneon/loscon25/wiki/Einsatzplan)
-- Modus Abstimmung Programm 2. Hälfte
+- Modus Abstimmung Programm 2. Hälfte (Conceptboard: Nicole mit Cogneon-Account für Pinning)
+   - Session Pitch in Conceptboard (harte Ansage: Titel, Beschreibung, Name, Email, Anmerkung (z.B. nur 3. Slot))
+   - Grund für Email in Briefing nehmen (Pretalx-Zugang)
+   - Alle, die eine Session einreichen wollen, füllen Karten in Whiteboard aus
+   - Voting Abschnitt auf allen (gültigen) Pitches mit 4 Stimmen je Tln.
+   - Die 8 Vorschläge mit den meisten Sessions kommmen ins Programm
+   - Podcast: außerhalb des Votings
 - Satelliten
    - Termin 3.6. von 13-14 Uhr (aufzeichnet)
    - Room Buddys im Satellit (zu Room Buddy Briefing einladen -> Aufzeichnen)
