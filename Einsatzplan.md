@@ -23,4 +23,5 @@
 - Nicole: vor Ort (noch) (hh:mm, eher Di/Mi)
 - Sabrina: online (Tag 1)
 - Thomas: vor Ort, Montag (12:00)
+- Felix: vor Ort, Montag (13:00) bis Mittwoch (16:00)
 - ...
