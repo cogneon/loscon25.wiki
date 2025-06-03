@@ -3,6 +3,7 @@ Tln.: Simon, Felix, Karl (HH/B), Alex (MUC)
 # Themen
 - Idee Satelliten anhand [Infoseite](https://loscon.lernos.org/de/loscon-everywhere/) kurz vorstellen
 - [Programm](https://pretalx.com/loscon25/schedule/) kurz vorstellen
+- 20 Online-Freitickets je Satellit
 - Je Satellit:
    - Ansprechpartner: wer ist zentraler Ansprechpartner (Kontaktdaten)?
    - Adresse: wo ist der Satellit (genaue Adresse)?
