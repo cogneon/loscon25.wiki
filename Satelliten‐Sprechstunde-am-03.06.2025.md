@@ -1,8 +1,8 @@
 Tln.: Simon, Felix, Karl (HH/B), Alex (MUC)
 
 # Themen
-- Idee Satelliten anhand Infoseite kurz vorstellen
-- Programm kurz vorstellen
+- Idee Satelliten anhand [Infoseite](https://loscon.lernos.org/de/loscon-everywhere/) kurz vorstellen
+- [Programm](https://pretalx.com/loscon25/schedule/) kurz vorstellen
 - Je Satellit:
    - Ansprechpartner: wer ist zentraler Ansprechpartner (Kontaktdaten)?
    - Adresse: wo ist der Satellit (genaue Adresse)?
