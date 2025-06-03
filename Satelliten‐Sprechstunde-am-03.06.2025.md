@@ -10,6 +10,7 @@ Tln.: Simon, Felix, Karl (HH/B), Alex (MUC)
    - Zeit: von wann bis wann ist der Satellit verfügbar?
    - Wie läuft "Anmeldeprozess"? Wird es eine eigene "Landing Page" mit Anmeldung geben (z.B. MS Forms)?
    - Besonderheiten (Catering/Selbstversorgung, Parkmöglichkeiten etc.)?
+- Ansprechpartner Satelliten in Orga-Discord
 
 ## MUC
    - Ansprechpartner: 
