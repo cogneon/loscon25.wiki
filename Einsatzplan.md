@@ -25,3 +25,4 @@
 - Thomas: vor Ort, Montag (12:00)
 - Felix: vor Ort, Montag (13:00) bis Mittwoch (16:00)
 - Hans: vor Ort, Montag (12.00) bis Mittwoch (18.00)
+- Ellen: vor Ort, Montag (12.00) bis Mittwoch (18.00)
