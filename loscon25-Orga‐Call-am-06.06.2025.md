@@ -9,4 +9,5 @@
 - Info: Einsatz KI-Dokumentation-Kette auf dem [SAP Learning & Adoption Forum](https://go4.events.sap.com/eur-learning-adoption-forum/de_de/home.html) am 
 - Info: Treffen Promptathon-Team heute 11-12h ([Einwahl Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGQyMTc3YmMtNzNjYy00ZGMxLTk2ZTQtZTBlYmViMjdhOTJm%40thread.v2/0?context=%7b%22Tid%22%3a%2293e1683c-5df4-46ff-8c5a-de6f62e19d5d%22%2c%22Oid%22%3a%224ccf8014-474c-408c-a8c2-26208c8c4919%22%7d))
 - Probe-Durchführung [Future Backwards](https://loscon.lernos.org/de/gap-closer/) (auf Whiteboard?)
+- Remo Map, Inkscape funktioniert nicht bei Doris auf dem Rechner, stattdessen Amadine verwendet
 - Room Buddies: Festlegen, wer Room Buddy ist. Termin verabreden für Einführung. One pager für session owners?
