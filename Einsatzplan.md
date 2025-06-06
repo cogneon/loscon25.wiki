@@ -5,7 +5,7 @@
 - Moderation Online (durchgängig): nein
 - Moderation Promptathon: Gerd & Marina (online-Teil: NN)
 - Room Buddys (Koordination: Hans)
-   - Room Buddy 1: Kertin Müller
+   - Room Buddy 1: Kerstin Müller
    - Room Buddy 2: Julia Wegener
    - Room Buddy 3: Brigitte (hat angeboten am 6. Juni)
    - Room Buddy 4: Hans Gärtner
