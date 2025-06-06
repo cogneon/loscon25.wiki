@@ -7,3 +7,4 @@
 - Info: Einsatz KI-Dokumentation-Kette auf dem [SAP Learning & Adoption Forum](https://go4.events.sap.com/eur-learning-adoption-forum/de_de/home.html) am 
 - Info: Treffen Promptathon-Team heute 11-12h
 - Probe-Durchführung [Future Backwards](https://loscon.lernos.org/de/gap-closer/) (auf Whiteboard?)
+- Room Buddies: Festlegen, wer Room Buddy ist. Termin verabreden für Einführung. One pager für session owners?
