@@ -5,10 +5,10 @@
 - Moderation Online (durchgängig): nein
 - Moderation Promptathon: Gerd & Marina (online-Teil: NN)
 - Room Buddys (Koordination: Hans)
-   - Room Buddy 1: Kollegin von Manuel
-   - Room Buddy 2: Kollegin von Clara
-   - Room Buddy 3: NN (-> Infomail)
-   - Room Buddy 4: Hans
+   - Room Buddy 1: Kertin Müller
+   - Room Buddy 2: Julia Wegener
+   - Room Buddy 3: Brigitte (hat angeboten am 6. Juni)
+   - Room Buddy 4: Hans Gärtner
 - Room Buddys Online (alle vorbelegen) -> vorab festlegen oder adhoc? -> Über Abstimmung Online-Care-Team
 - Podcast-Tisch: Silvia
 - Technik Bühne: Benedikt, Marcel, Florian (Videoregie->Menschen in den Fokus bringen); Kamera auf Gimble (Christian, Video, Ortsbegehung, Satelliten auch (muss geplant))
