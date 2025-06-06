@@ -35,7 +35,7 @@ Egal, ob ein Teilnehmender KI promptet, sein Zettelkasten-Wissen ordnet oder kol
 * Orientierung via [Netzwerkvisualisierung](https://transfer.cogneon.de/loscon25/network_visualization.html)
 * Gruppen sind ortsbezogen (online, Nürnberg und Satelliten) und thematisch mittels [Promptathon mit verschiedenen Challenges](https://loscon.lernos.org/de/promptathon/).
 
-## 🟢 Verbindung zum Promptathon
+## 🟢 Verbindung zum Promptathon - Update 06.06.: diese Linie ist stillgelegt - 
 * Lerngruppen docken an Themen des Promptahthons an
 * Gap-Closer als methodische Unterstützung: [Gap-Identifikation](https://loscon.lernos.org/de/gap-closer/)
 * Ziel: gemeinsames Endprodukt (Toolwahl frei – Fokus: nachvollziehbarer Output)
@@ -63,9 +63,10 @@ Egal, ob ein Teilnehmender KI promptet, sein Zettelkasten-Wissen ordnet oder kol
 
 # Hinweise für das Orga-Team
 ## Ab 02.06.2025:
-* Discord öffnet für alle – Lerngruppen (Learning Circles) starten
+* Discord öffnet für alle – Lerngruppen (Loscon Circles) starten
 * Future Backwards-Methode ist zur individuellen Gap-Klärung bereit (https://loscon.lernos.org/de/gap-closer/)
-* Conceptboard (AG Nicole, Frank, Ellen) zeigt: das „gekipptes Y“-Zeitstrahl-Layout | Wissenslücken via Post-its (Name + Beschreibung)? | „Haltestellen“ für Promptathon-Themen und Online-/Offline-Teams
+* Conceptboard (AG Nicole, Frank, Ellen) zeigt: das „gekipptes Y“-Zeitstrahl-Layout | Wissenslücken via Post-its (Name + Beschreibung) | „Haltestellen“ für Online-/Offline-Teams
+
 
 # Thematische Gruppierung
 * Aus #Hashtags (3 pro Person) aus der Anmeldung wird eine 10×10 Themenmatrix gebildet
