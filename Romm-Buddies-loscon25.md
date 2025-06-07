@@ -9,9 +9,10 @@ Räume in Nürnberg:
 ### Farringdon
 ### Great Portland Street
 
-## Aufteilung der Room Buddies auf die Räume:##
+## Aufteilung der Room Buddies auf die Räume:
 
-Room Buddy 1: ### Kerstin Müller (room tbd.)
+Room Buddy 1:
+### Kerstin Müller (room tbd.)
 Room Buddy 2: ### Julia Wegener (room tbd.)
 Room Buddy 3: ### Thomas Schmidt (Raum Baker Street)
 Room Buddy 4: ### Felix Harling (Raum Euston Square)
