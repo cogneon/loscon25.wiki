@@ -26,8 +26,10 @@ Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihr
 * Vor Beginn der Session sicherstellen, dass die Technik ordnungsgemäß eingestellt ist. Mikrofone in die Würfel stecken
 * Einwählen des Session Rechners in MS Teams (links kommen noch)
 * Eigenen Rechner als Teilnehmer in die Teams Session einwählen (ohne Audio)
-* Videoeinstellung in MS Teams so konfigurieren, dass Teilnehmende, Sprecher*innen bzw. Präsentationsfolien je nach Erfordernis sichtbar sind. Auch während der Session darauf achten!
-Teilnehmende darauf hinweisen, dass sie sich in die Session einwählen sollen ohne Audio, da sie sonst von den online Teilnehmenden nicht gesehen werden, wenn sie sprechen.
+* Videoeinstellung in MS Teams so konfigurieren, dass Teilnehmende, SprecherInnen bzw. Präsentationsfolien je nach Erfordernis sichtbar sind. Auch während der Session darauf achten!
+* Teilnehmende darauf hinweisen, dass sie sich in die Session einwählen sollen ohne Audio, da sie sonst von den online Teilnehmenden nicht gesehen werden, wenn sie sprechen.
 * Hilfestellung für die Session Owner, wenn sie Hilfe beim Set-up betätigen. Wenn Session owner viel sprechen, sollten Sie eines Mikrofone anstecken, während sie präsentieren.
+* Die Session auf dem eigenen Rechner verfolgen: Videoeinstellungen ggfls. korrigieren, Audioqualität beobachten. Achtung: Online TN geraten leichter ins Abseits. Gegebenenfalls auch Session Owner beim Chat bzw. Wortmeldungen der Onliner unterstützen
+* Nach der Session. Dokumentationslauf starten und Mikrofone an Ladestation.
 
-* Die Session auf dem eigenen Rechner
+
