@@ -23,9 +23,6 @@ Room Buddy 4:
 Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihre Räume.
 
 ## Aufgabe der Room Buddies:
-* 
-
-Für Room Buddies (inkl. Moderation)
 
 ZEIT: Sei rechtzeitig in Deinem Raum (mindestens 15 Minuten vor Sessionbeginn).
 
