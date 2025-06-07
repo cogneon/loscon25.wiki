@@ -10,10 +10,11 @@ Räume in Nürnberg:
 ### Great Portland Street
 
 **Aufteilung der Room Buddies auf die Räume:**
-Room Buddy 1: #### Kerstin Müller (room tbd.)
-Room Buddy 2: #### Julia Wegener (room tbd.)
-Room Buddy 3: #### Thomas Schmidt (Raum Baker Street)
-Room Buddy 4: #### Felix Harling (Raum Euston Square)
+
+Room Buddy 1: ####Kerstin Müller (room tbd.)####
+Room Buddy 2: ####Julia Wegener (room tbd.)####
+Room Buddy 3: ####Thomas Schmidt (Raum Baker Street)####
+Room Buddy 4: ####Felix Harling (Raum Euston Square)####
 
 Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihre Räume.
 
