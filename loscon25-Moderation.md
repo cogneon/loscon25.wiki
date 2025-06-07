@@ -12,5 +12,5 @@ Online-Moderation: keine
 
 
 # Tag 2
-- Anmoderation
+- Anmoderation (Mittagessen, Session-Pitch)
 - Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
