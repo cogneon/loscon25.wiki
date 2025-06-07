@@ -9,15 +9,15 @@ Räume in Nürnberg:
 ### Farringdon
 ### Great Portland Street
 
-**Aufteilung der Room Buddies auf die Räume:
-Room Buddy 1: ####Kerstin Müller (room tbd.)
-Room Buddy 2: ####Julia Wegener (room tbd.)
-Room Buddy 3: ####Thomas Schmidt (Raum Baker Street)
-Room Buddy 4: ####Felix Harling (Raum Euston Square)
+** Aufteilung der Room Buddies auf die Räume:
+Room Buddy 1: #### Kerstin Müller (room tbd.)
+Room Buddy 2: #### Julia Wegener (room tbd.)
+Room Buddy 3: #### Thomas Schmidt (Raum Baker Street)
+Room Buddy 4: #### Felix Harling (Raum Euston Square)
 
 Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihre Räume.
 
-##Aufgabe der Room Buddies:
+## Aufgabe der Room Buddies:
 * Vor Beginn der Session sicherstellen, dass die Technik ordnungsgemäß eingestellt ist. Mikrofone in die Würfel stecken
 * Einwählen des Session Rechners in MS Teams (links kommen noch)
 * Eigenen Rechner als Teilnehmer in die Teams Session einwählen (ohne Audio)
