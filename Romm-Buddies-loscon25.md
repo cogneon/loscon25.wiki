@@ -1,8 +1,8 @@
-Stand Room Buddies 06.06.: (nach dem Orga Call)
+(Stand Room Buddies 06.06.)
 
 Room Buddys (Koordination: Hans)
 
-Räume in Nürnberg:
+## Räume in Nürnberg:
 
 ### Baker Street
 ### Euston Square
