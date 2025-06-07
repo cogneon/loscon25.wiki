@@ -1,5 +1,8 @@
 (Stand Room Buddies 06.06.)
 
+![cogneon-hmk](https://github.com/user-attachments/assets/2efed37a-15b3-4bcd-b76c-2e2804b8e863)
+
+
 Room Buddys (Koordination: Hans)
 
 ## Räume in Nürnberg:
