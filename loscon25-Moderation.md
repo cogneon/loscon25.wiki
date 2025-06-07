@@ -3,7 +3,7 @@ Online-Moderation: keine
 
 # Tag 1
 - Intro-Video
-- Anmoderation
+- Anmoderation (Flamme: Ellen)
 - Impulsvorträge
 - Satelliten-Schalte
 - Promptathon (Gerd, Marina)
@@ -13,4 +13,4 @@ Online-Moderation: keine
 
 # Tag 2
 - Anmoderation
-- Abschluss mit Feedback
+- Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
