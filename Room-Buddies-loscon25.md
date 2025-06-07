@@ -2,18 +2,15 @@
 
 ![cogneon-hmk](https://github.com/user-attachments/assets/2efed37a-15b3-4bcd-b76c-2e2804b8e863)
 
-
 Room Buddys (Koordination: Hans)
 
 ## Räume in Nürnberg:
-
 ### Baker Street
 ### Euston Square
 ### Farringdon
 ### Great Portland Street
 
 ## Aufteilung der Room Buddies auf die Räume:
-
 Room Buddy 1:
 #### Kerstin Müller (room tbd.)
 Room Buddy 2:
