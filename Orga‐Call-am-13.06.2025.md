@@ -12,13 +12,13 @@
    - ✅ Zeit: für wann brauchst du das Wissen (Levels of Horizon aus GTD-Lernpfad)
    - ✅ Fokus auf unknwown
 - Durchsprache [Moderation](https://github.com/cogneon/loscon25/wiki/loscon25-Moderation) mit Viktoria und Harald
-- Interaktives Element im Programm + Einbindung Satelliten
+- Interaktives Element im Programm + Einbindung Satelliten -> Orga-Call 20.6.
 - Entscheidung Whiteboard-Variante zirkulär vs. linear -> Abstimmung war ungefähr 50/50, die meisten fanden das runde "schöner"; Nicole und Doris bauen Feedback in die runde Version ein
 - Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans) -> Hans bringt seinen Mac auch mit
-- Test Remo Map für Anpassungen
+- Test Remo Map für Anpassungen ([Howto](https://help.remo.co/en/support/solutions/articles/63000252840-how-to-create-a-custom-floor-plan), [Validator](https://live.remo.co/custom-floor-plan-validator))
 - loscon Pat:innen (Frank, Ellen)
    - Idee: loscon Pat:innen, die Noobs am Anfang abfängt und in Netzwerk einbindet
-   - Freiwillige werfen Zettel in eine Box
+   - Freiwillige werfen Zettel in eine Box -> Packliste
    - Noobs können Zettel ziehen (und müssen sich dann im Event den Paten finden)
 - Sonstiges
    - Idee: Klebepunkt "Ich bin neu hier, holt mich aus meinem Noob-Dasein raus" :) -> Packliste für Infodesk
