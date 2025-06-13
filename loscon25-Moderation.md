@@ -3,7 +3,13 @@ Online-Moderation: keine
 
 # Tag 1
 - Intro-Video
-- Anmoderation (Flamme: Ellen)
+- Anmoderation
+   - Generell: keine Fachkonferenz, Community Treffen, um gemeinsam zu lernen
+   - Motto [Mind the knowledge gap](https://cogneon.de/2025/03/02/mind-the-knowledge-gap-das-motto-der-lernos-convention-2025/)
+   - Flamme: Ellen
+   - Ablauf erklären
+   - Tools (Discord, Conceptboard)
+   - 
 - Impulsvorträge
 - Satelliten-Schalte
 - Promptathon (Gerd, Marina)
