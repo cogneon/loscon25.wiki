@@ -13,8 +13,8 @@
    - ✅ Fokus auf unknwown
 - Durchsprache [Moderation](https://github.com/cogneon/loscon25/wiki/loscon25-Moderation) mit Viktoria und Harald
 - Interaktives Element im Programm + Einbindung Satelliten
-- Entscheidung Whiteboard-Variante zirkulär vs. linear
-- Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans)
+- Entscheidung Whiteboard-Variante zirkulär vs. linear -> Abstimmung war ungefähr 50/50, die meisten fanden das runde "schöner"; Nicole und Doris bauen Feedback in die runde Version ein
+- Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans) -> Hans bringt seinen Mac auch mit
 - Test Remo Map für Anpassungen
 - loscon Pat:innen (Frank, Ellen)
    - Idee: loscon Pat:innen, die Noobs am Anfang abfängt und in Netzwerk einbindet
