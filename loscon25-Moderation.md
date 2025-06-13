@@ -18,6 +18,7 @@ Online-Moderation: keine
 - Einführung Abendprogramm (bis max. 18:15, Angebote auf Conceptboard)
    - Conceptboard zeigen
    - Pitch der Programmpunkte
+   - Hinweis auf Session Pitches für Tag 2
 
 
 # Tag 2
