@@ -16,6 +16,9 @@
 - Entscheidung Whiteboard-Variante zirkulär vs. linear
 - Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans)
 - Test Remo Map für Anpassungen
+- loscon Pat:innen (Frank)
+   - Freiwillige werfen Zettel in eine Box
+   - Noobs können Zettel ziehen (und müssen sich dann im Event den Paten finden)
 - Sonstiges
    - Idee: loscon Pat:innen, die Noobs am Anfang abfängt und in Netzwerk einbindet
    - Idee: Klebepunkt "Ich bin neu hier, holt mich aus meinem Noob-Dasein raus" :)
