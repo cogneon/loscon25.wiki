@@ -16,3 +16,5 @@
 - Entscheidung Whiteboard-Variante zirkulär vs. linear
 - Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans)
 - Test Remo Map für Anpassungen
+- Sonstiges
+   - Idee: loscon Pat:innen, die Noobs am Anfang abfängt und in Netzwerk einbindet
