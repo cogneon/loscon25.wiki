@@ -29,4 +29,4 @@ Online-Moderation: keine
 - Bewegte Pause (bisher kein Angebot)?
 - Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
    - Satelliten-Schalte?
-   - Feedback-Runde
+   - Feedback-Runde (Open Mic + MS Forms)
