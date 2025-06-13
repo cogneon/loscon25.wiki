@@ -2,21 +2,27 @@ An-, Zwischen-, Ab-Moderation: Harald, Viktoria
 Online-Moderation: keine
 
 # Tag 1
-- Intro-Video
-- Anmoderation
+- Intro-Video (t-1 - t+1)
+- Anmoderation (NEU: Pult NEBEN der Bühne)
    - Generell: keine Fachkonferenz, Community Treffen, um gemeinsam zu lernen
    - Motto [Mind the knowledge gap](https://cogneon.de/2025/03/02/mind-the-knowledge-gap-das-motto-der-lernos-convention-2025/)
    - Flamme: Ellen
-   - Ablauf erklären
+   - Ablauf erklären (inkl. Assembly)
    - Tools (Discord, Conceptboard)
-   - 
+   - Übergang Impulse
 - Impulsvorträge
-- Satelliten-Schalte
-- Promptathon (Gerd, Marina)
-- Lightning Talks (Simon)
-- Einführung Abendprogramm
+- Satelliten-Schalte (hier oder an anderer Stelle?)
+- Promptathon (Moderation: Gerd, Marina)
+- Lightning Talks (Moderation: Simon)
+- Einführung Abendprogramm (bis max. 18:15, Angebote auf Conceptboard)
 
 
 # Tag 2
-- Anmoderation (Mittagessen, Session-Pitch)
+- Anmoderation
+   - Willkommen
+   - Hinweis Mittagessen
+   - Session-Pitch (Conceptboard -> Pretalx)
+- Bewegte Pause (bisher kein Angebot)?
 - Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
+   - Satelliten-Schalte?
+   - Feedback-Runde
