@@ -7,6 +7,7 @@ Online-Moderation: keine
    - Generell: keine Fachkonferenz, Community Treffen, um gemeinsam zu lernen
    - Motto [Mind the knowledge gap](https://cogneon.de/2025/03/02/mind-the-knowledge-gap-das-motto-der-lernos-convention-2025/)
    - Flamme: Ellen
+   - Hinweis auf Modus Abendprogramm
    - Ablauf erklären (inkl. Assembly)
    - Tools (Discord, Conceptboard)
    - Übergang Impulse
@@ -15,6 +16,8 @@ Online-Moderation: keine
 - Promptathon (Moderation: Gerd, Marina)
 - Lightning Talks (Moderation: Simon)
 - Einführung Abendprogramm (bis max. 18:15, Angebote auf Conceptboard)
+   - Conceptboard zeigen
+   - Pitch der Programmpunkte
 
 
 # Tag 2
