@@ -15,9 +15,9 @@
 
 # Anwesenheit
 
-| Name | Tag 0 | Tag 1 | Tag 2 | Bemerkung |
-| --- | --- | --- | --- | --- |
-| Christian | - | x | x | Tag 1 früh ab hh:mm |
+| Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Bemerkung |
+| --- | --- | --- | --- | --- | --- |
+| Christian | Vor Ort | - | x | x | Tag 1 früh ab hh:mm |
 
 - Anke: vor Ort, Montag (hh:mm)
 - Doris: online
