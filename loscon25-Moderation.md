@@ -25,7 +25,7 @@ Online-Moderation: keine
 - Anmoderation
    - Willkommen
    - Hinweis Mittagessen
-   - Session-Pitch (Conceptboard -> Pretalx)
+   - Session-Pitch (Conceptboard -> Pretalx), 4 Stimmen je Person
 - Bewegte Pause (bisher kein Angebot)?
 - Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
    - Satelliten-Schalte?
