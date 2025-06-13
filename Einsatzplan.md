@@ -14,7 +14,11 @@
 - Technik Bühne: Benedikt, Marcel, Florian (Videoregie->Menschen in den Fokus bringen); Kamera auf Gimble (Christian, Video, Ortsbegehung, Satelliten auch (muss geplant))
 
 # Anwesenheit
-- Christian: ab Tag 1 früh (hh:mm)
+
+| Name | Tag 0 | Tag 1 | Tag 2 | Bemerkung |
+| --- | --- | --- | --- | --- |
+| Christian | - | x | x | Tag 1 früh ab hh:mm |
+
 - Anke: vor Ort, Montag (hh:mm)
 - Doris: online
 - Florian: vor Ort, Montag (12:00)
