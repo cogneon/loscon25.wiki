@@ -18,3 +18,4 @@
 - Test Remo Map für Anpassungen
 - Sonstiges
    - Idee: loscon Pat:innen, die Noobs am Anfang abfängt und in Netzwerk einbindet
+   - Idee: Klebepunkt "Ich bin neu hier, holt mich aus meinem Noob-Dasein raus" :)
