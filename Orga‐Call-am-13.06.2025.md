@@ -8,4 +8,4 @@
 - Interaktives Element im Programm + Einbindung Satelliten
 - Entscheidung Whiteboard-Variante zirkulär vs. linear
 - Entscheidung 1 vs. 2 Mac mini, [Doku Software und Konfiguration](https://github.com/cogneon/loscon25/wiki/KI-Bibliothekar) (Simon, Hans)
-– Test Remo Map für Anpassungen
+* Test Remo Map für Anpassungen
