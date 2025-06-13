@@ -30,6 +30,25 @@ graph LR;
     speakerindex-->LLM;
 ```
 
+## The Brain (Mac mini)
+Konfiguration und Software auf dem Mac Mini:
+
+- Ollama (als Service)
+- Chatbox (als GUI)
+- lernOS Produktionskette (für Produktion von Web- und Download-Versionen, im lernOS Template Leitfaden beschrieben)
+   - Github Desktop
+   - Pandoc
+   - TeX (MacTex)
+   - Wandmalfarbe TeX-Template (für PDF-Version)
+   - ImageMagick (für Generierung E-Book-Cover)
+   - Python (3.12)
+   - mkdocs (für Web-Version)
+   - mkdocs-material (Theme für Web-Version)
+- Sonstiges
+   - Nextcloud-Client oder Onedrive-Client (für Datei Sync)?
+   - MacWhisper Pro (ACHTUNG: nicht Whisper Translation aus dem App Store)
+   - MarkText (WYSIWYG Markdown-Editor)
+
 ## Offene Fragen
 1. Automatisierung tdd. Noch offen, ob das rein mit Skripten und Github Actions geht, oder ob wir Tools wie make oder n8n einsetzen müssen/wollen.
 1. LLM: reicht GPT-4o mini oder brauchen wir etwas mächtigeres? Nutzen wir europäisches LLM?
