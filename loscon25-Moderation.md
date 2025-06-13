@@ -27,6 +27,9 @@ Online-Moderation: keine
    - Hinweis Mittagessen
    - Session-Pitch (Conceptboard -> Pretalx), 4 Stimmen je Person
 - Bewegte Pause (bisher kein Angebot)?
-- Abschluss mit Vorstellung KI-Dokumentation und Feedback (Flammen-Nachfolgeperson)
+- Abschluss mit Vorstellung
+   - KI-Dokumentation zeigen (Simon, Hans)
    - Satelliten-Schalte?
+   - Welche Wissenslücke habt ihr geschlossen (Open Mic, timeboxed)
    - Feedback-Runde (Open Mic + MS Forms)
+   - Flammen-Nachfolgeperson
