@@ -1,3 +1,4 @@
+Für die Feinplanung gehts weiter hier lang <br>
 Link zur Tabelle: [Tebellenseite Moderationsplan](https://github.com/cogneon/loscon25/wiki/Moderationsablauf-Tabelle)
 Link zum Text: [Textseite-Moderationsplanung](https://github.com/cogneon/loscon25/wiki/Textseite-Moderation)
 
