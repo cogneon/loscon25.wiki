@@ -4,7 +4,6 @@
 
 | Wann? | Wer? | Sagt/ Macht was? | Wozu? | Womit? |
 | --- | --- | --- | --- | --- |
-| Tag 1 | Tag 1 | Tag 1 | Tag 1 | Tag 1 |
 | Vor-mittags | H & V | -„Generalprobe“ -Flamme testen | Bühne, Mikro, Sound kennenlernen, | Fernbedienung Flamme |
 | 13:00 | V | Vorschlag: Gap beim Aufgang auf Bühne miemen, H hilft über die Lücke zu kommen | Visualisierung & Aufhänger des Themas, einander helfen, um Lücken zu schließen |  |
 |  |  | Thema vorstellen -Mind the Knowledge Gap  -Jedes Jahr anderes Motto, dieses Jahr Wissenslücken  -Wo begegnen sie uns? Was bedeutet das für uns? Was können wir tun? -Publikum einbinden Fragen ausdenken -Wer ist das erste/zweite usw. Mal bei der LosCon? | Das Publikum kommt im Thema „Wissenslücken“ |  |
@@ -19,7 +18,6 @@
 
 | Wann? | Wer? | Sagt/ Macht was? | Wozu? | Womit? |
 | --- | --- | --- | --- | --- |
-| Tag 2 | Tag 2 | Tag 2 | Tag 2 | Tag 2 |
 | 09:00 |  | Eröffnung des 2. Tages |  |  |
 |  |  | Ablauf vorstellen -Angemeldete Sessions -freie Sessions -Mittagessen -Gruppenfoto -Feedback 15.00 -Ende 16:00 | Publikum erhält Orientierung für den Ablauf dieses Tages |  |
 |  |  | BarCamp-Sessions -Regeln (Gesetz der Füße etc.) -Conceptboard reinschauen, welche Vorschläge schon reinkamen  -nochmal 3 Minuten, um ggf. noch eine Session vorzuschlagen  -Session-Vorstellung der Vorschläge Bühne und online -Timer für die Abstimmung starten (3 Minuten), jeder hat 4 Stimmen  -Verkündung der final gewählten Sessions | Publikum wird integriert in Entscheidungsfindung für Sessions –„Von der Community für die Community“ | Laptop & Beamer  Conceptboard mit Session-Vorschlägen zeigen   Wer zeigt das? @Simon? |
