@@ -32,6 +32,7 @@
   - Conceptboard zeigen für Session-Vorschläge Tag 2
 - Regeln & Methoden:
   - Foto-Rechte? Gruppenbild?
+  - Future Backwards
   - Assembly, Podcast, Perfectly Hybrid, Code of Conduct
   - Learning Circle während des Events
   - Networking anders als bisher
