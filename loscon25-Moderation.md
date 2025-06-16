@@ -1,4 +1,5 @@
-Link zur [https://github.com/cogneon/loscon25/wiki/Moderationsablauf-Tabelle](Moderationsablauf-Tabelle)
+Link zur Tabelle: [Tebellenseite Moderationsplan](https://github.com/cogneon/loscon25/wiki/Moderationsablauf-Tabelle)
+Link zum Text: [Textseite-Moderationsplanung](https://github.com/cogneon/loscon25/wiki/Textseite-Moderation)
 
 An-, Zwischen-, Ab-Moderation: Harald, Victoria
 Online-Moderation: keine
