@@ -1,5 +1,7 @@
 # 16.06.2025 - Einladung Discord, Future Backwards
 
+**Betreff:** Einladung auf den Discord-Server & Future Backwards zum Schließen von Wissenslücken
+
 Liebe loscon Teilnehmer:innen,
 
 bis zur **lernOS Convention 2025** ([Programm](https://pretalx.com/loscon25/schedule/)) mit dem Motto **"Mind the Knowledge Gap"** sind es noch gut zwei Wochen. Wir möchten euch heute auf den **Discord-Server der Veranstaltung** einladen, um euch die Möglichkeit für Austausch und Chat zu bieten. Darüber hinaus möchtn wir euch die **Methode "Future Backwards"** zum systematischen Entdecken und Schließen von Wissenslücken vorstellen. Es lohnt es sich auch, in einer ruhigen Minute die [loscon Infoseiten](https://loscon.lernos.org) zu überfliegen. Dort findet ihr den Link zum vergünstigten loscon-Bahnticket und in Discord den Kanal *#suche-biete*, z.B. für Mitfahrgelegenheiten.
