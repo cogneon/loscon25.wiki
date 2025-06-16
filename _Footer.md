@@ -1,9 +1,0 @@
-### **Tag 2 – Moderationsplan**
-
-| Wann?  | Wer?    | Sagt/Macht was?                                                                                                        | Wozu?                                                                                           | Womit?                          |
-|--------|---------|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------|
-| 09:00  |         | Eröffnung des 2. Tages<br>Ablauf vorstellen: Sessions, Mittagessen, Feedback, Ende                                      | Publikum erhält Orientierung für den Tagesablauf                                                 |                                 |
-|        |         | BarCamp-Sessions:<br>- Regeln<br>- Conceptboard zeigen<br>- Session-Vorstellung<br>- Abstimmung (4 Stimmen, 3 Minuten) | Publikum wird in Session-Auswahl integriert – „Von der Community für die Community“             | Laptop & Beamer, Conceptboard   |
-| 09:45  |         | Abmoderation & viel Spaß in den Sessions                                                                                |                                                                                                  |                                 |
-| 15:15  |         | Abschluss & Feedback:<br>- Wrap-Up<br>- Satelliten<br>- Feedback live auswerten<br>- Flamme löschen<br>- Dank & Ausblick| Teilnehmende fühlen sich gehört und integriert<br>Aufbruchstimmung für 2026                     | Laptop & Beamer, Umfrage-Tool   |
-| 16:00  |         | Ende der Veranstaltung                                                                                                  |                                                                                                  |                                 |
