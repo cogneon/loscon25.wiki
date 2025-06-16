@@ -1,3 +1,5 @@
+Link zur [https://github.com/cogneon/loscon25/wiki/Moderationsablauf-Tabelle](Moderationsablauf-Tabelle)
+
 An-, Zwischen-, Ab-Moderation: Harald, Victoria
 Online-Moderation: keine
 
