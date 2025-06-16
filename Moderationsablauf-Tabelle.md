@@ -1,6 +1,6 @@
 # Moderationsplan – LosCon 2025
 
-### Tabelle 1
+### Tag 1
 
 | Wann? | Wer? | Sagt/ Macht was? | Wozu? | Womit? |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | ? |  | Zu den 3 Satelliten schalten, Frage stellen | Satelliten fühlen sich eingebunden | Teams, Laptop, Beamer |
 | 17:50 |  | Tagesabschluss, Wrap-Up -Zusammenfassen des Tages -nochmal Satelliten schalten? -Abendprogramm erklären (Conceptboard anschauen) -Ausblick für kommenden Tag -Conceptboard für Session-Vorschläge nutzen (zeigen) -Evtl. hier schon die festgelegten Sessions für kommenden Tag vorstellen lassen? Bühne und online | Publikum fühlt sich abgeholt und weiß was sie im Abendprogramm erwartet, wie sie es mitgestalten können | Laptop & Beamer  Coceptboard zeigen für Abend-Nutzung  Wer zeigt das? @Simon? |
 
-### Tabelle 2
+### Tag 2
 
 | Wann? | Wer? | Sagt/ Macht was? | Wozu? | Womit? |
 | --- | --- | --- | --- | --- |
