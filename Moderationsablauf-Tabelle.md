@@ -4,7 +4,7 @@
 
 | Wann? | Wer? | Sagt/ Macht was? | Wozu? | Womit? |
 | --- | --- | --- | --- | --- |
-| Vor-mittags | H & V | -„Generalprobe“ -Flamme testen | Bühne, Mikro, Sound kennenlernen, | Fernbedienung Flamme |
+| Vor-mittags | H & V | -„Generalprobe“ <br> -Flamme testen | Bühne, Mikro, Sound kennenlernen, | Fernbedienung Flamme |
 | 13:00 | V | Vorschlag: Gap beim Aufgang auf Bühne miemen, H hilft über die Lücke zu kommen | Visualisierung & Aufhänger des Themas, einander helfen, um Lücken zu schließen |  |
 |  |  | Thema vorstellen -Mind the Knowledge Gap  -Jedes Jahr anderes Motto, dieses Jahr Wissenslücken  -Wo begegnen sie uns? Was bedeutet das für uns? Was können wir tun? -Publikum einbinden Fragen ausdenken -Wer ist das erste/zweite usw. Mal bei der LosCon? | Das Publikum kommt im Thema „Wissenslücken“ |  |
 |  |  | Konzept LosCon vorstellen -Community-Event  -Wohnzimmer-Atmosphäre -Un-konferenz -Flamme entzünden (Ellen), Lernen = Olympische Disziplin -Anteasern, an Tag 2 Flamme löschen | Publikum erhält Feeling für LernOS Mindset |  |
