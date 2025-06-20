@@ -6,13 +6,13 @@
    - WHY? "Back to the roots" (Peer Learning, Gemeinsam Lernen, NICHT KI); Wie "OUT" ist Barcamp (Format noch mehr zurückfahren?)
 - Klebepunkte für Noobs/Pros (aus dem letzten Meeting)
 - [Issues](https://github.com/cogneon/loscon25/issues) durchsprechen
-- Wird es noch interaktives Programm VOR dem Promptathon geben?
+- Wird es noch interaktives Programm VOR dem Promptathon geben? -> Simon fragt Ellen, Anke, Sabrina
 - Status Remo Map?
-- loscon Pat:innen - wo einbauen? Infoseiten? Vorab-Webkonferenz?
-- #16 Ab wann soll Andja an Tag 1 da sein (Frank)?
+- loscon Pat:innen - wo einbauen? Infoseiten? Vorab-Webkonferenz? Kärtchen für Packliste
+- #16 Ab wann soll Andja an Tag 1 da sein (Simon fragt Frank)?
 - #19 Vorab-Webkonferenz und Test Discord/Remo - Rollenverteilung?
 - #21 Shirts Orga-Team - wer braucht es geschickt? (Brigitte, Doris, ...)
 - Online-Buddy Raumverteilung, generell Rollenverteilung (Nicole)? Separtes Treffen?
 - Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian)
-- Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (NN)
+- Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (Simon)
 - Offene Rolle Fotograf Gruppenbild: NN (Rainer ist nicht da), Tag 2 vor der Mittagspause
