@@ -21,6 +21,6 @@ Die Orga-Calls findet ab dem 21.02. wöchentlich von 09:00-10:00 per MS Teams st
 - [15.05.](https://github.com/cogneon/loscon25/wiki/loscon25-Orga%E2%80%90Call-am-15.05.2025)
 - [23.05.](https://github.com/cogneon/loscon25/wiki/loscon25-Orga%E2%80%90Call-am-23.05.2025)
 - [13.06.](https://github.com/cogneon/loscon25/wiki/Orga%E2%80%90Call-am-13.06.2025)
-- ...
+- [20.06.](https://github.com/cogneon/loscon25/wiki/loscon25-Orga%E2%80%90Call-am-20.06.2025)
 - 27.06. (Last Call)
 - 11.07. (Retro)
