@@ -11,7 +11,7 @@
 - loscon Pat:innen - wo einbauen? Infoseiten? Vorab-Webkonferenz?
 - #16 Ab wann soll Andja an Tag 1 da sein (Frank)?
 - #19 Vorab-Webkonferenz und Test Discord/Remo - Rollenverteilung?
-- #21 Shirts Orga-Team - wer braucht es geschickt?
+- #21 Shirts Orga-Team - wer braucht es geschickt? (Brigitte, Doris, ...)
 - Online-Buddy Raumverteilung, generell Rollenverteilung (Nicole)? Separtes Treffen?
 - Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian)
 - Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (NN)
