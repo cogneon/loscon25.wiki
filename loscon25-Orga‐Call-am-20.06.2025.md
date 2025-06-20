@@ -1,0 +1,12 @@
+# Themen
+- Status Anmeldungen
+   - Vor Ort: 75 (Essensbestellung Tag 1 Mittag 30? Sonst 80?)
+   - Online: 37
+- Klebepunkte für Noobs/Pros (aus dem letzten Meeting)
+- [Issues](https://github.com/cogneon/loscon25/issues) durchsprechen
+- Wird es noch interaktives Programm VOR dem Promptathon geben?
+- Status Remo Map?
+- loscon Pat:innen - wo einbauen? Infoseiten? Vorab-Webkonferenz?
+- #16 Ab wann soll Andja an Tag 1 da sein (Frank)?
+- #19 Vorab-Webkonferenz und Test Discord/Remo - Rollenverteilung?
+- #21 Shirts Orga-Team - wer braucht es geschickt?
