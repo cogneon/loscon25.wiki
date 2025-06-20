@@ -15,3 +15,4 @@
 - Online-Buddy Raumverteilung, generell Rollenverteilung (Nicole)? Separtes Treffen?
 - Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian)
 - Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (NN)
+- Offene Rolle Fotograf Gruppenbild: NN (Rainer ist nicht da), Tag 2 vor der Mittagspause
