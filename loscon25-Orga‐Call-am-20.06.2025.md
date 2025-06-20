@@ -1,5 +1,5 @@
 # Themen
-- Status Anmeldungen
+- Status Anmeldungen (2024: 123/61: -39%)
    - Vor Ort: 75 (Essensbestellung Tag 1 Mittag 30? Sonst 80?)
    - Online: 37
 - Klebepunkte für Noobs/Pros (aus dem letzten Meeting)
