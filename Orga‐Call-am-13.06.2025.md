@@ -21,4 +21,4 @@
    - Freiwillige werfen Zettel in eine Box -> Packliste
    - Noobs können Zettel ziehen (und müssen sich dann im Event den Paten finden)
 - Sonstiges
-   - Idee: Klebepunkt "Ich bin neu hier, holt mich aus meinem Noob-Dasein raus" :) -> Packliste für Infodesk (Simon)
+   - ✅ Idee: Klebepunkt "Ich bin neu hier, holt mich aus meinem Noob-Dasein raus" :) -> Packliste für Infodesk (Simon)
