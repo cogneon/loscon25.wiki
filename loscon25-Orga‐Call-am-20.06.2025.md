@@ -13,6 +13,6 @@
 - #19 Vorab-Webkonferenz und Test Discord/Remo - Rollenverteilung?
 - #21 Shirts Orga-Team - wer braucht es geschickt? (Brigitte, Doris, ...)
 - Online-Buddy Raumverteilung, generell Rollenverteilung (Nicole)? Separtes Treffen?
-- Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian)
+- Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian) -> Freitag Nachmittag
 - Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (Simon, Nicole)
 - Offene Rolle Fotograf Gruppenbild: NN (Rainer ist nicht da), Tag 2 vor der Mittagspause
