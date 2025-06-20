@@ -14,5 +14,5 @@
 - #21 Shirts Orga-Team - wer braucht es geschickt? (Brigitte, Doris, ...)
 - Online-Buddy Raumverteilung, generell Rollenverteilung (Nicole)? Separtes Treffen?
 - Treffen Online-Team (Benedikt, Simon, Marcel, Magnus, Florian)
-- Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (Simon)
+- Rolle Session Pitch Support vor Ort (Übertrag Conceptboard auf Pretalx) (Simon, Nicole)
 - Offene Rolle Fotograf Gruppenbild: NN (Rainer ist nicht da), Tag 2 vor der Mittagspause
