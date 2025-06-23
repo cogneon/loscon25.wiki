@@ -1,3 +1,24 @@
+# 23.06.2025 - Vorab-Webkonferenz
+**Betreff:** Vorab-Webkonferenz und Testmöglichkeit Discord & Remo am Donnerstag
+
+Liebe loscon Teilnehmer:innen,
+
+am **Donnerstag 26.06. von 13:00-14:00 Uhr** findet die traditionelle [loscon Vorab-Webkonferenz](https://loscon.lernos.org/de/pre-call/) statt, bei der wir den Ablauf erklären und offene Fragen beantworten. Über [diesen Link](https://events.teams.microsoft.com/event/2ffc24f0-de2c-4478-86d5-713677863bd1@93e1683c-5df4-46ff-8c5a-de6f62e19d5d) könnt ihr euch zu der Teams-Konferenz anmelden und erhaltet den Termin in den Kalender.
+
+Danach gibt es von **14:00-15:00 Uhr** die Möglichkeit unsere **Plattformen für den Austausch** [Discord](https://loscon.lernos.org/de/discord/) (nutzen wir ab jetzt) und [Remo](https://loscon.lernos.org/de/remo/) (nutzen wir am 1.7. Abends) auszuprobieren. Wir wollen sicherstellen, dass bei euch alles für einen reibungslosen Ablauf nächste Woche funktioniert.
+
+Falls ihr das noch nicht gemacht habt, nutzt [die Grafik für die Future Backwards Methode](https://loscon.lernos.org/de/gap-closer/), um Wissenslücken zu ermitteln, die ihr mit der loscon schließen wollt. Nutzt den **Kanal *#circle-marktplatz* in Discord**, um euch zu **loscon Circles** zusammenzufinden, den gemeinsam lernt man weniger allein! Ihr könnt auch das loscon Social Network Diagram nutzen (Link im Kanal *#programm* in Discord), um Wissensgefährtys zu finden. Wenn ihr eure Hashtags nochmal aktualisieren wollt, geht das über den Link *"Bestelldetails anzeigen"* unten. Am Donnerstag Mittag generieren wir nochmal eine neue Version des Diagramms.
+
+**WICHTIG:** wer am 1.7. schon Vormittags zum [Coworking](https://loscon.lernos.org/de/coworking/) in die Kaiserburg nach Nürnberg kommt, füllt bitte dieses Formular aus. Ihr erhaltet dann am loscon Einlass einen Essensgutschein für das Restaurant in der Burg.
+
+Unsere drei **loscon Satelliten** haben gemeldet, dass es noch Plätze für die Teilnahme in München, Hamburg oder Berlin gibt. Falls ihr Lust habt, statt alleine online lieber dort teilzunehmen, [schaut euch die Angebote mal an](https://loscon.lernos.org/de/loscon-everywhere/).
+
+Grüße vom Orga-Team
+
+P.S.: wenn ihr noch Fragen habt, wir lesen jetzt schon den Kanal *#infodesk* in Discord mit. Alternativ könnt ihr eine E-Mail an [mailto:loscon@lernos.org](loscon@lernos.org) schreiben.
+
+---
+
 # 16.06.2025 - Einladung Discord, Future Backwards
 
 **Betreff:** Einladung auf den Discord-Server & Future Backwards zum Schließen von Wissenslücken
