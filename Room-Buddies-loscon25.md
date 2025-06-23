@@ -4,6 +4,8 @@
 
 Room Buddys (Koordination: Hans)
 
+Treffen der Room Buddies für Vor-Ort Besichtigung der Räume und Technik: Dienstag, 01.07. 2025, 11:00 Uhr Treffen am Empfang
+
 ## Räume in Nürnberg:
 ### Baker Street
 ### Euston Square
@@ -12,7 +14,7 @@ Room Buddys (Koordination: Hans)
 
 ## Aufteilung der Room Buddies auf die Räume:
 Room Buddy 1:
-#### Kerstin Müller (Raum Farringdo)
+#### Kerstin Müller (Raum Farringdon)
 Room Buddy 2:
 #### Julia Wegener (Raum Great Portland Street)
 Room Buddy 3:
