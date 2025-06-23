@@ -20,11 +20,10 @@ Room Buddy 3:
 Room Buddy 4:
 #### Felix Harling (Raum Euston Square)
 
-Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihre Räume.
 
 ## Aufgabe der Room Buddies:
 
-ZEIT: Sei rechtzeitig in Deinem Raum (mindestens 15 Minuten vor Sessionbeginn).
+ZEIT: Sei rechtzeitig in Deinem Raum (mindestens 15 Minuten vor Sessionbeginn). Die Room Buddies bleiben während der ganzen Barcamp Session zuständig für ihre Räume.
 
 VIDEOKONFERENZ: Stelle sicher, dass der Raum PC in die richtige Videokonferenz eingewählt ist und dass die Kamera und das Mikrofon funktionieren.
 
