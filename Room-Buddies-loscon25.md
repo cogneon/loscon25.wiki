@@ -46,5 +46,7 @@ REMOTLER: Achte während der Session darauf, dass die Remote-Tln. berücksichtig
 
 STREAM-KONTROLLE: Wähle Dich mit Deinem eigenen PC in die Videokonferenz ein, damit Du diese aus Sicht der Remote-Tln. erleben kannst. Verwende ein Headset, damit Du auch den Ton hörst und Probleme damit mitbekommst.
 
+CHAT In MS TEAMS: ist ausgeschaltet, als Chat wird der Discord Kanal des jeweiligen Raumes genutzt. Am besten über Zweitgerät (Handy...) nutzen.
+
 NACH DER SESSION: Mikrofone an Ladestation (in der Mittagspause)
 Dokumentationslauf für KI Zusammenfassung wir zentral gestartet
