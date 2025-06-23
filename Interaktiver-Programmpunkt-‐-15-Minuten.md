@@ -21,6 +21,8 @@ ggf. Schaffnermützen (A) - alternativ Zylinder (einen hab ich noch E), Trillerp
 ![image](https://github.com/user-attachments/assets/925ece3a-8633-42a1-ac06-0bca7a02f406)
 
 
+Begleitet wird die Aktivierung durch Soundeffekte, Visualisierungen auf dem Conceptboard und ein verbindendes Mentimeter-Board.
 
+Ein aktiver, motivierender Start, bei dem Begegnung, Austausch und Selbstverortung im Mittelpunkt stehen – hybrid, gleichwertig und lebendig.
 
 
