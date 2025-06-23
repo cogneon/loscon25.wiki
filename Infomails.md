@@ -9,7 +9,7 @@ Danach gibt es von **14:00-15:00 Uhr** die Möglichkeit unsere **Plattformen fü
 
 Falls ihr das noch nicht gemacht habt, nutzt [die Grafik für die Future Backwards Methode](https://loscon.lernos.org/de/gap-closer/), um Wissenslücken zu ermitteln, die ihr mit der loscon schließen wollt. Nutzt den **Kanal *#circle-marktplatz* in Discord**, um euch zu **loscon Circles** zusammenzufinden, den gemeinsam lernt man weniger allein! Ihr könnt auch das loscon Social Network Diagram nutzen (Link im Kanal *#programm* in Discord), um Wissensgefährtys zu finden. Wenn ihr eure Hashtags nochmal aktualisieren wollt, geht das über den Link *"Bestelldetails anzeigen"* unten. Am Donnerstag Mittag generieren wir nochmal eine neue Version des Diagramms.
 
-**WICHTIG:** wer am 1.7. schon Vormittags zum [Coworking](https://loscon.lernos.org/de/coworking/) in die Kaiserburg nach Nürnberg kommt, füllt bitte dieses Formular aus. Ihr erhaltet dann am loscon Einlass einen Essensgutschein für das Restaurant in der Burg.
+**WICHTIG:** wer am 1.7. schon Vormittags zum [Coworking](https://loscon.lernos.org/de/coworking/) in die Kaiserburg nach Nürnberg kommt, füllt bitte bis **Freitag 27.06. um 12:00 Uhr** [dieses Formular](https://cloud.cogneon.de/apps/forms/s/jTLJtsWdyDCofmdKgiKZDRKT) aus. Ihr erhaltet dann am loscon Einlass einen Essensgutschein für das Restaurant in der Burg.
 
 Unsere drei **loscon Satelliten** haben gemeldet, dass es noch Plätze für die Teilnahme in München, Hamburg oder Berlin gibt. Falls ihr Lust habt, statt alleine online lieber dort teilzunehmen, [schaut euch die Angebote mal an](https://loscon.lernos.org/de/loscon-everywhere/).
 
