@@ -30,7 +30,7 @@ VIDEOKONFERENZ: Stelle sicher, dass der Raum PC in die richtige Videokonferenz e
 TEAMS: Stelle sicher, dass die Darstellung von Teams korrekt konfiguriert ist:
 Vollbild: Ansicht -> Weitere Optionen -> Vollbild (damit der Inhalt so groß wie möglich dargestellt wird)
 Speaker-Ansicht: Ansicht -> Sprecher*in (damit redende Personen automatisch groß und in besserer Qualität dargestellt werden)
-Chat: Chat -> Ein
+Chat: Chat -> Aus (Für Chat den entsprechneden Kanal auf Discord verwenden)
 
 Kamera: Poly Studio P15 (Totale Kamera für den Raum)
 
@@ -46,4 +46,5 @@ REMOTLER: Achte während der Session darauf, dass die Remote-Tln. berücksichtig
 
 STREAM-KONTROLLE: Wähle Dich mit Deinem eigenen PC in die Videokonferenz ein, damit Du diese aus Sicht der Remote-Tln. erleben kannst. Verwende ein Headset, damit Du auch den Ton hörst und Probleme damit mitbekommst.
 
-NACH DER SESSION: Dokumentationslauf für KI Zusammenfassung starten und Mikrofone an Ladestation (in der Mittagspause)
+NACH DER SESSION: Mikrofone an Ladestation (in der Mittagspause)
+Dokumentationslauf für KI Zusammenfassung wir zentral gestartet
