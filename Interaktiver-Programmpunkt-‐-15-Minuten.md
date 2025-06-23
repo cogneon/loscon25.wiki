@@ -4,7 +4,7 @@
 
 Willkommen an unserem Lernbahnhof! Mit einem symbolischen Zugpfiff beginnt unsere gemeinsame Lernreise. In dieser 15-minütigen Aktivierungsphase steigen wir ein, nehmen Platz und kommen ins Gespräch. 
 
-Zwei kurze Halte gestalten den Auftakt:
+Ein kurzer Slot um miteinander in Kontakt zu kommen:
 
 * Zielort bestimmen – Per Mentimeter teilen alle Teilnehmenden ihr persönliches Lernziel („Wofür bist du heute hier?“) – sichtbar in einer gemeinsamen Wordcloud.
 
