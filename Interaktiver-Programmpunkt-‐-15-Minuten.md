@@ -1,4 +1,4 @@
-# Aktivierung: „Bitte einsteigen – Gemeinsam auf Lernreise“ (15 Min)
+# Aktivierung: „Bitte einsteigen – Gemeinsam Wissenslücken entdecken“ (15 Min)
 
 ## Ziel: Selbstverortung, Orientierung & soziale Verbindung – vor Ort und online
 
