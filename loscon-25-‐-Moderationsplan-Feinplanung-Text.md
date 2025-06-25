@@ -14,7 +14,7 @@
 
 **Womit?:** Fernbedienung Flamme
 
-### Eintrag
+### Intro
 **Wann?:** 13:00
 
 **Wer?:** V, H
@@ -25,7 +25,7 @@
 
 **Womit?:** 
 
-### Eintrag
+### Themenvorstellung
 **Wann?:** 
 
 **Wer?:** 
@@ -44,7 +44,7 @@ Was können wir tun? (H)
 
 **Womit?:** Hinweis: Simon fragen, wie er auf „Mind the Knowledge Gap“ gekommen ist
 
-### Eintrag
+### Konzept LosCon vorstellen
 **Wann?:** 
 
 **Wer?:** 
@@ -63,7 +63,7 @@ Was können wir tun? (H)
 
 **Womit?:** 
 
-### Eintrag
+### Ablauf vorstellen
 **Wann?:** 
 
 **Wer?:** 
@@ -86,7 +86,7 @@ Im Hintergrund das Programm einblenden?
   
 Hinweis: Learning Circle nochmal genauer klären
 
-### Eintrag
+### Regeln und Methoden
 **Wann?:** 
 
 **Wer?:** 
@@ -114,7 +114,7 @@ Conceptboard zeigen für Session-Vorschläge Tag 2
   
 Wer zeigt das? @Simon?
 
-### Eintrag
+### Anmoderation Simon
 **Wann?:** 13:15
 
 **Wer?:** 
@@ -125,7 +125,7 @@ Wer zeigt das? @Simon?
 
 **Womit?:** 
 
-### Eintrag
+### Satelliten-Schalte
 **Wann?:** 14:00?  
 16:30?
 
@@ -137,7 +137,7 @@ Wer zeigt das? @Simon?
 
 **Womit?:** Teams, Laptop, Beamer
 
-### Eintrag
+### Wrap-Up
 **Wann?:** 18:00
 
 **Wer?:** 
@@ -161,18 +161,11 @@ Wer zeigt das? @Simon?
 
 ## Tag 2
 
-### Eintrag
-**Wann?:** Tag 2
 
-**Wer?:** Tag 2
+** Tag 2
 
-**Sagt/ Macht was?:** Tag 2
 
-**Wozu?:** Tag 2
-
-**Womit?:** Tag 2
-
-### Eintrag
+### Check-In
 **Wann?:** 09:00
 
 **Wer?:** 
@@ -183,7 +176,7 @@ Wer zeigt das? @Simon?
 
 **Womit?:** 
 
-### Eintrag
+### Ablauf vorstellen
 **Wann?:** 
 
 **Wer?:** 
@@ -200,7 +193,7 @@ Wer zeigt das? @Simon?
 
 **Womit?:** 
 
-### Eintrag
+### BarCamp Sessions
 **Wann?:** 
 
 **Wer?:** 
@@ -222,7 +215,7 @@ Conceptboard mit Session-Vorschlägen zeigen
   
 Wer zeigt das? @Simon?
 
-### Eintrag
+### Abmoderation
 **Wann?:** 09:45
 
 **Wer?:** 
@@ -234,7 +227,7 @@ Wer zeigt das? @Simon?
 
 **Womit?:** 
 
-### Eintrag
+### Wrap-Up
 **Wann?:** 15:15
 
 **Wer?:** 
@@ -263,14 +256,7 @@ Umfrage-Ergebnisse live zusammen anschauen, welches Tool?
   
 Wer zeigt das? @Simon?
 
-### Eintrag
+### Ende
 **Wann?:** 16:00
 
-**Wer?:** 
-
-**Sagt/ Macht was?:** Ende der Veranstaltung
-
-**Wozu?:** 
-
-**Womit?:** 
 
