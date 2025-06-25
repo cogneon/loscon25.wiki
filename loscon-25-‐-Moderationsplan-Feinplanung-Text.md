@@ -1,19 +1,8 @@
-# Moderationsplan – LosCon 2025 (Listenformat für Wiki)
+# Moderationsplan – LosCon 2025 
 
-## Tabelle 1
+**Tag 1**
 
-### Eintrag
-**Wann?:** Tag 1
 
-**Wer?:** Tag 1
-
-**Sagt/ Macht was?:** Tag 1
-
-**Wozu?:** Tag 1
-
-**Womit?:** Tag 1
-
-### Eintrag
 **Wann?:** Vor-mittags
 
 **Wer?:** H & V
