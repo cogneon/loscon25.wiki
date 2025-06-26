@@ -1,3 +1,22 @@
+# 26.06.2025 - Vorab-Webkonferenz
+**Betreff:** Einwahldaten Vorab-Webkonferenz und Test von Remo/Discord
+
+Liebe loscon Teilnehmer:innen,
+
+heute um 13:00 Uhr ist die loscon Vorab-Webkonferenz. Danach habt ihr ab 14:00 Uhr die Gelegenheit, unsere Plattformen für Interaktion [Discord](https://loscon.lernos.org/de/discord/) und [Remo](https://loscon.lernos.org/de/remo/) zu testen. Hier die wichtigsten Infos dafür:
+
+- **Vorab-Webkonferenz:** Anmeldung per Teams-Webinar oder ihr verwendet den direkten Einwahllink
+- **Discord:** mit diesem Einladungslink könnt ihr dem loscon Discord-Server beitreten. Im Kanal *#programm* dort findet ihr NÄCHSTE WOCHE Einwahllinks (Tipp: wenn Discord auf dienstlichem Gerät nicht zulässig ist, einfach privates Gerät oder Browser verwenden)
+- **Remo:** verwenden wir für den lockeren Online-Austausch am Abend. Mit diesem Link könnt ihr heute Nachmittag testen, wie das geht, erklären wir in der Vorab-Webkonferenz. WICHTIG: den Remo-Link für den 1.7. Abends ist ein anderer. Den werdet ihr im Kanal *#programm* auf Discord finden.
+
+Noch zwei Hinweise: wer am Vorabend-Treffen auf dem Nürnberg Digital Festival am 30.06. teilnehmen mag, braucht dafür ein kostenloses Ticket für das Opening Event. Wer am 1.7. Vormittag zum Coworking auf die Kaiserburg kommt und ein Essensgutschein haben mag, muss bis **Freitag 27.06. um 12:00 Uhr** [dieses Formular](https://cloud.cogneon.de/apps/forms/s/jTLJtsWdyDCofmdKgiKZDRKT) ausfüllen.
+
+Grüße vom Orga-Team
+
+P.S.: wenn ihr noch Fragen habt, wir lesen jetzt schon den Kanal *#infodesk* in Discord mit. Alternativ könnt ihr eine E-Mail an [mailto:loscon@lernos.org](loscon@lernos.org) schreiben.
+
+---
+
 # 23.06.2025 - Vorab-Webkonferenz
 **Betreff:** Vorab-Webkonferenz und Testmöglichkeit Discord & Remo am Donnerstag
 
