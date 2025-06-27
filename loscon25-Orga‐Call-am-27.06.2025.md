@@ -13,3 +13,4 @@
 - Moderation Aktivierung: Ellen & Co starten direkt, Harald und Victoria müssen hier nichts tun
 - "loscon Patys" -> Bereich auf dem Whiteboard; Infoseite anlegen (Simon auf Basis [Text im Wiki](https://github.com/cogneon/loscon25/wiki/Check%E2%80%90In-&-Pat:innen))
 - [Lessons Learned](https://github.com/cogneon/loscon25/wiki/Lessons-Learned)
+- Aktivierung Bitte einsteigen: Handmikrofone, Megafon mitnehmen (Simon)
