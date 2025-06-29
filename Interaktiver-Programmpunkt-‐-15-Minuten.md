@@ -22,6 +22,9 @@ ggf. Schaffnermützen (A) - alternativ Zylinder (einen hab ich noch E), Trillerp
 
 
 Begleitet wird die Aktivierung durch Soundeffekte, Visualisierungen auf dem Conceptboard und ein verbindendes Mentimeter-Board.
+Update 29.06.25: 
+Menti funktioniert nur mit 50 TN in der kostenlosen Version. [View](https://www.mentimeter.com/app/presentation/f0626d5c2fdce2cc1c929868b5fe07d2/edit?source=share-invite-modal) - Simon D. ist als kollaborativ mit der cogneon-email angedockt.
+
 
 Ein aktiver, motivierender Start, bei dem Begegnung, Austausch und Selbstverortung im Mittelpunkt stehen – hybrid, gleichwertig und lebendig.
 
