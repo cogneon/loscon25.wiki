@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Christian | vor Ort | ❌ | ✅ | ✅ | Tag 1 früh ab hh:mm |
 | Anke | vor Ort | ✅ | ✅ | ✅ | ca. 1500-1530h an der Burg |
-| Doris | online |||||
+| Doris | online |❌ | ✅ | ✅||
 | Frank | vor Ort | ✅ | ✅ | ✅ | ca. 14:00h an der Burg |
 | Marcel | vor Ort | ✅ | ✅ | ✅ | ca. 13:00h an der Burg |
 | Nicole | online ||||| ab 12:00 online erreichbar
