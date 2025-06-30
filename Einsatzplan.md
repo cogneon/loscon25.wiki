@@ -9,7 +9,11 @@
    - Room Buddy 2: Julia Wegener
    - Room Buddy 3: Brigitte (hat angeboten am 6. Juni)
    - Room Buddy 4: Hans Gärtner
-- Room Buddys Online (alle vorbelegen) -> vorab festlegen oder adhoc? -> Über Abstimmung Online-Care-Team
+- Room Buddys Online 
+   - Room Baker Street & Farringdon: Nicole
+   - Room Euston & Great Portland: Doris
+- Online Mod Promptathon - Arbeiten auf dem Concepboard betreuen Nicole & Doris
+- Online Mod Barcamp Session Pitches: Doris moderiert und schiebt auf dem Conceptboard (falls Simon/Technik das nicht macht), Nicole startet das Voting" auf Ansage und überträgt in Pretalx
 - Podcast-Tisch: Silvia
 - Technik Bühne: Benedikt, Marcel, Florian (Videoregie->Menschen in den Fokus bringen); Kamera auf Gimble (Christian, Video, Ortsbegehung, Satelliten auch (muss geplant))
 
