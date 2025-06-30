@@ -3,7 +3,7 @@
 - Infodesk (virtuell): NN -> Tisch vorne rechts wie bisher, Empfang schaut nicht auf online
 - Moderation vor Ort: Harald & Viktoria
 - Moderation Online (durchgängig): nein
-- Moderation Promptathon: Gerd & Marina (online-Teil: NN)
+- Moderation Promptathon: Gerd & Marina (Online bei Bedarf: Nicole)
 - Room Buddys (Koordination: Hans)
    - Room Buddy 1: Kerstin Müller
    - Room Buddy 2: Julia Wegener
