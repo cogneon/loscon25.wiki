@@ -3,7 +3,7 @@ Liebe loscon Teilnehmys,
 
 morgen ist es so weit, wir treffen uns zur [lernOS Convention 2025](https://loscon.lernos.org), um 13:00 Uhr geht das offizielle Programm los. Sucht luftige Kleidung raus und trinkt über die zwei Tage genug - die loscon wird HOT! 🔥😎
 
-Für Ungeduldige: kommt vor Ort in Nürnberg bitte bis ca. 12:30 Uhr an, damit es am Einlass nicht zu Gedränge kommt. Onliner wählen sich bitte fünf Minuten vor 13:00 Uhr mit [diesem Teams-Link]() ein, damit wir pünktlich starten können.
+**tldr; Für Ungeduldige:** kommt vor Ort in Nürnberg bitte bis ca. 12:30 Uhr an, damit es am Einlass nicht zu Gedränge kommt. Onliner wählen sich bitte fünf Minuten vor 13:00 Uhr mit [diesem Teams-Link]() ein, damit wir pünktlich starten können.
 
 **Und noch ein paar zusätzliche Infos:**
 
