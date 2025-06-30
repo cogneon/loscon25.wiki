@@ -1,3 +1,25 @@
+# 30.06.2025 - Alles, was ihr für eure Teilnahme wissen müsst!
+Liebe loscon Teilnehmys,
+
+morgen ist es so weit, wir treffen uns zur [lernOS Convention 2025](https://loscon.lernos.org), um 13:00 Uhr geht das offizielle Programm los. Sucht luftige Kleidung raus und trinkt über die zwei Tage genug - die loscon wird HOT! 🔥😎
+
+Für Ungeduldige: kommt vor Ort in Nürnberg bitte bis ca. 12:30 Uhr an, damit es am Einlass nicht zu Gedränge kommt. Onliner wählen sich bitte fünf Minuten vor 13:00 Uhr mit [diesem Teams-Link]() ein, damit wir pünktlich starten können.
+
+**Und noch ein paar zusätzliche Infos:**
+
+- Wer noch nicht im loscon [Discord](https://loscon.lernos.org/de/discord/)-Server ist, kann mit [diesem Einladungslink]() beitreten.
+- Schaut euch für Nürnberg unsere [Mitbring-Checkliste](https://loscon.lernos.org/de/to-bring/). Bringt Lanyard und Namensschild/Smart Card aus dem letzten Jahr mit, damit wir Ressourcen schonen können.
+- Wer bei der Vorab-Webkonferenz nicht dabei war, kann sich [hier die Aufzeichnung ansehen](https://loscon.lernos.org/de/pre-call/).
+- Falls noch nicht geschehen, macht die [Future Backwards Methode](https://loscon.lernos.org/de/gap-closer/) und nutzt den Discord-Kanal #circle-marktplatz um mit anderen Lerngruppen zu euren Themen zu bilden. Dabei kann euch auch unser [loscon25 Social Network Diagramm]() helfen (Tipp: die Namenskreise sind zur einfachen Kontaktaufnahme mit E-Mails verlinkt, bitte nur im Rahmen der loscon verwenden).
+- Falls ihr heute Abend schon zum [Opening-Event des Nürnberg Digital Festivals](https://nuernberg.digital/de/events/2025/nuernberg-digital-festival-2025-opening) anreist (kostenloses Ticket notwendig): es gibt auf Discord den Kanal #nuedigital-opening, wo wir wieder einen Treffpunkt koordinieren werden.
+
+
+Das [Orga-Team](https://loscon.lernos.org/de/orga-team/) freut sich schon auf Euch!
+
+P.S.: wir haben dieses Jahr keinen Fotografen. Bitte macht alle ein paar schöne Bilder und postet die in den Kanal #impressionen auf Discord :-)
+
+---
+
 # 26.06.2025 - Vorab-Webkonferenz
 **Betreff:** Einwahldaten Vorab-Webkonferenz und Test von Remo/Discord
 
