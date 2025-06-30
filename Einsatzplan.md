@@ -17,19 +17,18 @@
 
 | Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Bemerkung |
 | --- | --- | --- | --- | --- | --- |
-| Christian | Vor Ort | - | x | x | Tag 1 früh ab hh:mm |
-
-- Anke: vor Ort, Montag (kommt ca. 1500-1530h zur Burg)
-- Doris: online
-- Frank:  vor Ort, Montag (ca. 14:00h an der Burg)
-- Marcel: vor Ort, Montag (ca. 13:00h an der Burg)
-- Nicole: online
-- Thomas: vor Ort, Montag (11:00-12:00h in der Akadmie)
-- Felix: vor Ort, Montag (ab 13:00h an der Burg) bis Mittwoch (16:00)
-- Hans: vor Ort, Montag (11:00-12:00h an der Akademie) bis Mittwoch (18.00)
-- Ellen: vor Ort, Montag (12.00 an der Akademie) bis Mittwoch (18.00)
-- Sabrina: online (Tag 1)
-
-Noch nicht gefragt:
-- Florian: vor Ort, Montag (12:00)
+| Christian | vor Ort | ❌ | ✅ | ✅ | Tag 1 früh ab hh:mm |
+| Anke | vor Ort | ✅ | ✅ | ✅ | ca. 1500-1530h an der Burg |
+| Doris | online |||||
+| Frank | vor Ort | ✅ | ✅ | ✅ | ca. 14:00h an der Burg |
+| Marcel | vor Ort | ✅ | ✅ | ✅ | ca. 13:00h an der Burg |
+| Nicole | online |||||
+| Thomas | vor Ort | ✅ | ✅ | ✅ | 11:00-12:00h in der Akadmie |
+| Felix | vor Ort | ✅ | ✅ | ✅ | ab 13:00h an der Burg bis Mittwoch 16:00 |
+| Hans | vor Ort | ✅ | ✅ | ✅ | Montag (11:00-12:00h an der Akademie) bis Mittwoch (18.00) |
+| Ellen | vor Ort | ✅ | ✅ | ✅ | Montag (12.00 an der Akademie) bis Mittwoch (18.00) |
+| Sabrina | online | ❌ | ✅ | ❌ ||
+| Bendikt | vor Ort | ✅ | ✅ | ✅ ||
+| Simon | vor Ort | ✅ | ✅ | ✅ ||
+| Florian | vor Ort | ? | ? | ? ||
 
