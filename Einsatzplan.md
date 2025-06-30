@@ -22,7 +22,7 @@
 | Doris | online |||||
 | Frank | vor Ort | ✅ | ✅ | ✅ | ca. 14:00h an der Burg |
 | Marcel | vor Ort | ✅ | ✅ | ✅ | ca. 13:00h an der Burg |
-| Nicole | online |||||
+| Nicole | online ||||| ab 12:00 online erreichbar
 | Thomas | vor Ort | ✅ | ✅ | ✅ | 11:00-12:00h in der Akadmie |
 | Felix | vor Ort | ✅ | ✅ | ✅ | ab 13:00h an der Burg bis Mittwoch 16:00 |
 | Hans | vor Ort | ✅ | ✅ | ✅ | Montag (11:00-12:00h an der Akademie) bis Mittwoch (18.00) |
