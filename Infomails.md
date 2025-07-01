@@ -1,5 +1,5 @@
 # 01.07.2025 - Um 13:00 Uhr geht's los
-# 30.06.2025 - Alles, was ihr für eure Teilnahme wissen müsst!
+
 Liebe loscon Teilnehmer:innen,
 
 um 13:00 Uhr gehts mit dem Programm der loscon25 los. Kleiner Service für Euch: mit diesem Teams-Einwahllink landet ihr direkt in der Eröffnung (bitte 5 Minuten vorher da sein). Alle Einwahllinks findet ihr in Discord im Kanal #programm (Discord-Einladungslink). Wer sich alle Einwahldaten in den Kalender eintragen möchte, dann sich dafür diese ICS-Datei herunterladen.
@@ -7,6 +7,8 @@ um 13:00 Uhr gehts mit dem Programm der loscon25 los. Kleiner Service für Euch:
 Das [Orga-Team](https://loscon.lernos.org/de/orga-team/) freut sich schon auf Euch!
 
 ---
+
+# 30.06.2025 - Alles, was ihr für eure Teilnahme wissen müsst!
 
 Liebe loscon Teilnehmys,
 
