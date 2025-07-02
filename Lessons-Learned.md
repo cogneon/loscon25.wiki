@@ -14,7 +14,10 @@
 * Banner auf Eppeleinsaal waren „nicht zu hören“ war super
 * Kanal mit den Links nicht nur „Programm“ nennen
 * Kanal Eppeleinsaal nicht umbenennen => führt zu vielen verirrten Newbies
-* 
+* Übertragung der Sessionvorschläge in Pretalx hat gut geklappt
+* Abstimmung in Conceptboard hat gar nicht geklappt
+* Online wurden keine Fragen beim #Promptathon gestellt => wie war es offline?
+
 
 
 
