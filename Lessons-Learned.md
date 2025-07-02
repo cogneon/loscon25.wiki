@@ -17,8 +17,7 @@
 * Übertragung der Sessionvorschläge in Pretalx hat gut geklappt
 * Abstimmung in Conceptboard hat gar nicht geklappt
 * Online wurden keine Fragen beim #Promptathon gestellt => wie war es offline?
-
-
+* Ventilatoren in die Packliste einfügen ;)
 
 
 
