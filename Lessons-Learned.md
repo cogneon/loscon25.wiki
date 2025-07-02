@@ -26,6 +26,11 @@
 
 
 
+## Pre-Conference Orga
+* Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
+
+
+
 
 
 
