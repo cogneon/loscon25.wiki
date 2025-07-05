@@ -26,6 +26,7 @@
 * Remo wurde kaum genutzt, parallele Welt in Teams irgendwie komisch
 * Hybrid Abend next step: vielleicht eine Ecke in Nürnberg mit videolink für den ungezwungenen Austausch einplanen
 * auf Medienbruch aufpassen - teilweise haben die Sessiongeber vorab bereits Datein in pretalx hochgeladen, teilweise auf conceptboard, teilweise dann in discord => einheitlicher wäre besser
+* Idee: am Anfang der loscon eine Newbie-Session anbieten, damit Fragen gestellt werden können, Kontakte geknüpft werden können
 
 ## Pre-Conference Orga
 * Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
