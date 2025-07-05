@@ -24,17 +24,8 @@
 * Raumbuddys haben auch gut auf Onliner geachtet
 * Remo wurde kaum genutzt, parallele Welt in Teams irgendwie komisch, vielleicht den Eppeleinsaal-Videolink in eine Ecke unter der Empore für den ungezwungenen Austausch versetzen für Abends?
 
-
-
 ## Pre-Conference Orga
 * Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
-
-
-
-
-
-
-
 
 ## O-Ton aus der Abschlussrunde Raum mitgeschrieben:
 * Gruppenzuordnung vor Ort etwas chaotischer als Online
@@ -51,3 +42,130 @@
 
 ## Rückmeldung discord: 
 * „Bei einigen Talks würde ich mir wünschen, das der vorbereitete Teil auf 30 Minuten begrenzt wird ( als harte Regel), bei 45 Minuten Vortrag plus eine Frage könnte ich mir auch ein Video anschauen“
+
+## KI-basierte Feedback-Auswertung
+
+**Hinweis:** bitte ab hier nichts editieren, weil sich der Inhalt mit neuen Auswertungen ändern kann. Ihr könnt euch [die Markdown-Datei](https://cloud.cogneon.de/s/Kdyz6XxjH2fMAtN) mit Feedback-Orga-Team, Feedback Abschlussrunde und Antworten aus dem Feedback-Formular herunterladen und damit eigene Auswertungen machen.
+
+## Gesamtbewertung der Veranstaltung
+
+**Positive Kennzahlen:**
+- Net Promoter Score: 72 (sehr gut)
+- KI-Dokumentation: 4,46/5 Sternen
+- Mischung Input/Interaktion: 4,55/5 Sternen
+- Patenkonzept: 4,35/5 Sternen
+
+**Kernerkenntnis:** Die hybride Veranstaltung war ein großer Erfolg mit spürbaren Verbesserungen zum Vorjahr. Die Teilnehmenden schätzen besonders das innovative Format, die Technik und die Interaktivität.
+
+## Handlungsempfehlungen für loscon26
+
+### 1. Hybrides Format weiterentwickeln
+
+**Beibehalten:**
+- Hybrides Setup mit Satelliten
+- Mischung aus Präsenz- und Online-Teilnahme
+- Discord als zentrale Kommunikationsplattform
+
+**Optimieren:**
+- **Online-Moderation professionalisieren**: Eigenen MC für Online-Teilnehmende einsetzen, wenn Saal nicht eingebunden ist
+- **Breakout-Timing verbessern**: Online-Breakouts früher ankündigen und separat moderieren
+- **Satelliten-Integration**: Satelliten nicht an digitalen Breakouts teilnehmen lassen
+- **Remo-Nutzung überdenken**: Alternative für ungezwungenen Austausch entwickeln
+
+### 2. Technik und Ausstattung
+
+**Prioritäre Maßnahmen:**
+- **Mobile Kamera** für Situationen mit stehenden Teilnehmenden
+- **Gimbal oder KI-Bewegungsausgleich** für Tourguides/Hans-Formate
+- **Erste Session um 5-10 Minuten verlängern** für entspannten Technik-Start
+- **Beamer-Situation auf Bühne** verbessern (Gesichter nicht abgeschnitten/halb beleuchtet)
+- **Audio-Probleme** systematisch angehen (regelmäßige Tests, Backup-Lösungen)
+
+**Raumausstattung:**
+- **Ventilatoren** in alle Räume (in Packliste aufnehmen)
+- **Klimatisierung** prüfen - häufige Beschwerden über Hitze
+- **Permanente Technik-Besetzung** am Podcast-Tisch (war erfolgreich)
+
+### 3. Programm und Formate
+
+**Bewährte Formate beibehalten:**
+- Barcamp-Mix aus vorgeplanten und spontanen Sessions
+- Lightning Talks (aber: nicht alle auf einmal, sondern über Tag verteilt)
+- Promptathon oder ähnliche interaktive Formate
+- Mischung aus Input und Interaktion
+
+**Verbesserungen:**
+- **Qualitätskontrolle bei Sessions**: Präventive Prüfung auf zu marketing-lastige Inhalte
+- **Sessiongeber:innen-Briefing**: Fokus auf Dialog statt Monolog
+- **Mehr Networking-Zeit** explizit einplanen
+- **Learning Circles** fester im Programm verankern oder Konzept überarbeiten
+
+### 4. Dokumentation und Tools
+
+**Tool-Optimierung:**
+- **Conceptboard-Performance** verbessern (langsamer Zugriff, Vote-Funktion)
+- **Dokumentationsstrategie** zwischen Discord und Conceptboard abstimmen
+- **Videoaufzeichnungen** in pretalx integrieren
+- **Teams-Chat** eventuell aktivieren für schnelle Notizen
+
+**Orientierungshilfen:**
+- **Klarere Kommunikation** über Tool-Landschaft für Newbies
+- **Wegbeschreibung** für Vor-Ort-Teilnehmende verbessern
+- **Hinweisschilder** oder Pfeile vor Ort
+- **Kanal-Bezeichnungen** nicht während Event ändern
+
+### 5. Teilnehmendenbetreuung
+
+**Onboarding verbessern:**
+- **Newbie-Unterstützung** ausbauen (Discord-Zugang, Conceptboard-Berechtigung)
+- **Patenkonzept** für Online-Teilnehmende erweitern
+- **Vorab-Vorbereitung** stärker kommunizieren (Discord-Setup, Futur-Back-Forward)
+
+**Netzwerk-Features:**
+- **Social Network Diagramm** überarbeiten: 
+  - Einheitliche Hashtag-Schreibweise
+  - Klickbare Knoten mit Profilinfos
+  - Suchfunktion für Tags
+  - Editierbare Profile
+- **Keine klassische Vorstellungsrunde** (73% dagegen)
+
+### 6. Organisatorische Aspekte
+
+**Terminplanung:**
+- **Frühjahrstermin prüfen** statt heißer Sommer
+- **Keine Sessions nach 19 Uhr** für mehr Networking-Zeit
+- **Freies Abendprogramm** beibehalten
+
+**Catering:**
+- **Mehr vegane Optionen**
+- **Frische Milch** statt Milchpulver/Kondensmilch
+- **Kühlere Getränke** kontinuierlich anbieten
+
+**Gruppendynamik:**
+- **Gruppenfindung** vor Ort strukturierter gestalten (online funktionierte besser)
+- **Aktivierung zwischen Teilnehmenden** länger gestalten
+- **Mehr Open Space** für Austausch
+
+### 7. Kommunikation und Information
+
+**Vorab-Kommunikation:**
+- **Explizite Erklärung** wo welche Links zu finden sind
+- **Tool-Übersicht** für verschiedene Endgeräte
+- **Patenkonzept** besser erklären
+
+**Während der Veranstaltung:**
+- **Pausenmusik online** leiser für bessere Unterhaltungen
+- **Programm-Kanal** nicht nur "Programm" nennen
+- **Direktere Kommunikation** für Newbies
+
+## Strategische Empfehlungen
+
+1. **Hybrid-First-Strategie** weiter ausbauen - das Format ist ein Alleinstellungsmerkmal
+2. **Qualitätssicherung** bei Inhalten verschärfen - Balance zwischen Offenheit und Professionalität
+3. **Teilnehmendenzentrierung** stärken - weniger Struktur, mehr Raum für Austausch
+4. **Technische Exzellenz** als Grundlage - die gute Technik ist ein Erfolgsfaktor
+5. **Community-Building** fokussieren - Netzwerk-Aspekt ist zentraler Mehrwert
+
+## Fazit
+
+Die loscon25 war ein großer Erfolg mit kontinuierlicher Verbesserung. Die Teilnehmenden schätzen die Innovation und Professionalität. Für 2026 liegt der Fokus auf der Optimierung des bewährten Formats, der Verbesserung der Teilnehmendenbetreuung und der weiteren Professionalisierung der hybriden Durchführung.
