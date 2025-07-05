@@ -4,25 +4,27 @@
 * wenn alle TN stehen, braucht es eine mobile Kamera
 * zur Aktivierung: Breakouts am besten ein klein wenig vor dem Saal enden lassen und online die Breakouts separat vom Saal mit ein par mehr Worten ankündigen, während der Saal schon für online stumm ist. 
 * Online Moderation optimieren => vielleicht heißt hybrid, dass es einen MC Online gibt wenn der Saal nicht eingebunden ist? (evtl. früher aufteilen?)
-* Online Betreuung in discord gut geklappt (>200 Posts am 01.+02.07. abgesetzt durch Nicole, Doris, Sabrina & Susann)
-* Satelliten nicht an digitalen Breakouts teilnehmen lassen
+* Betreuung in discord gut geklappt (>200 Posts am 01.+02.07. abgesetzt durch Nicole, Doris, Sabrina & Susann)
+* eingewählte Satelliten-Standorte nicht an digitalen Breakouts bei Gruppenarbeiten teilnehmen lassen 
 * Musik für die Pausen online leiser stellen, um Unterhaltungen besser zu ermöglichen.
 * Hans oder Tourguides sind super für die Onlinys, Optimierung: Gimbal nutzen oder KI-Bewegungsausgleich
 * Erste Session um 5-10 Minuten nach vorne verlängern um die Technik entspannt zum Laufen zu bekommen?
 * Dokumentation zwischen Discord und Conceptboard abstimmen => wo kommt was hin, führen wir das zusammen, soll das irgendwann in die KI Doku?
 * Kamera-Setting in den Räumen ok, die Menschen stellen sich aber nicht vor, daher machmal eher Radio schauen als Kollaboration
-* Loscon Circles wurden auf dem Board nur 5x genutzt => Konzept entweder im Programm verankern oder nochmal überlegen - hilfreich vs. viel Infos im Vorfeld
-* Nach wie die Beamer Situation auf der Bühne / Gesichter halb beleuchtet / abgeschnitten
-* Banner auf Eppeleinsaal waren „nicht zu hören“ war super
+* Loscon Circles wurden auf dem Board nur 5x genutzt => Konzept entweder im Programm verankern oder optimieren
+* wäre sinnvoll alle Punkte, die im Vorfeld passieren wie loscon Circles, Future Backwards Methode auch als Teil ins Programm integrieren?
+* Nach vor wie die Beamer Situation auf der Bühne => Gesichter halb beleuchtet / abgeschnitten
+* Banner auf Eppeleinsaal „ihr seid nicht zu hören“ war super
 * Kanal mit den Links nicht nur „Programm“ nennen
 * Kanal Eppeleinsaal nicht umbenennen => führt zu vielen verirrten Newbies
 * Übertragung der Sessionvorschläge in Pretalx hat gut geklappt
 * Abstimmung in Conceptboard hat gar nicht geklappt
 * Online wurden keine Fragen beim #Promptathon gestellt => wie war es offline?
-* Ventilatoren in die Packliste einfügen ;)
+* Ventilatoren, Trinkflaschen in die Packliste einfügen
 * Technik hat super geklappt
 * Raumbuddys haben auch gut auf Onliner geachtet
-* Remo wurde kaum genutzt, parallele Welt in Teams irgendwie komisch, vielleicht den Eppeleinsaal-Videolink in eine Ecke unter der Empore für den ungezwungenen Austausch versetzen für Abends?
+* Remo wurde kaum genutzt, parallele Welt in Teams irgendwie komisch
+* Hybrid Abend next step: vielleicht eine Ecke in Nürnberg mit videolink für den ungezwungenen Austausch einplanen
 
 ## Pre-Conference Orga
 * Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
