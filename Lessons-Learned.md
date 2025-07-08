@@ -27,6 +27,9 @@
 * Hybrid Abend next step: vielleicht eine Ecke in Nürnberg mit videolink für den ungezwungenen Austausch einplanen
 * auf Medienbruch aufpassen - teilweise haben die Sessiongeber vorab bereits Datein in pretalx hochgeladen, teilweise auf conceptboard, teilweise dann in discord => einheitlicher wäre besser
 * Idee: am Anfang der loscon eine Newbie-Session anbieten, damit Fragen gestellt werden können, Kontakte geknüpft werden können
+* Simon: Vereinfachung Tool-Landschaft 1: auch wenn das Conceptboard super-schön war, wurde es nicht sehr viel zur Dokumentation genutzt, kommen wir ohne aus (oder nur punktuell, wenn es zB für Promptathon gebraucht wird)? Auch auf meinem Macbook hat das Ding wahrscheinlich wegen der vielen Details sehr lange zum Laden gebraucht und war insgesamt träge.
+* Simon: Vereinfachung Tool-Landschaft 2: statt Remo könnten wir auch Teams-Breakout-Räume mit freier Raumwahl verwenden. Ist nicht so schön, aber ein Tool und ein Anmeldeprozess weniger (habe bei Oli mal die Nutzungsstatistik angefragt). Oder doch wieder einen Audio-/Video-Chatbereich in Discord?
+* Simon: das Programmraster in den vier Breakout-Räumen in den Abendlaufen lassen. Meine Abendsession war überraschend gut besucht. Die Teams-Räume können wir einfach offen lassen. Belegung ohne Pitch/Voting, einfach Postit ins Programm hängen.
 
 ## Pre-Conference Orga
 * Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
@@ -43,9 +46,6 @@
 * Urwald der Tools zwischen Handy, Laptop & Co. ist erlernbar, ab dem 2ten Mal ist es einfacher
 * Gut: Offenheit und Orientierungslosigkeit aushalten, Fragen ist ok
 * Kein Suppenkoma-Gefühl gehabt
-* Simon: Vereinfachung Tool-Landschaft 1: auch wenn das Conceptboard super-schön war, wurde es nicht sehr viel zur Dokumentation genutzt, kommen wir ohne aus (oder nur punktuell, wenn es zB für Promptathon gebraucht wird)? Auch auf meinem Macbook hat das Ding wahrscheinlich wegen der vielen Details sehr lange zum Laden gebraucht und war insgesamt träge.
-* Simon: Vereinfachung Tool-Landschaft 2: statt Remo könnten wir auch Teams-Breakout-Räume mit freier Raumwahl verwenden. Ist nicht so schön, aber ein Tool und ein Anmeldeprozess weniger (habe bei Oli mal die Nutzungsstatistik angefragt). Oder doch wieder einen Audio-/Video-Chatbereich in Discord?
-* Simon: das Programmraster in den vier Breakout-Räumen in den Abendlaufen lassen. Meine Abendsession war überraschend gut besucht. Die Teams-Räume können wir einfach offen lassen. Belegung ohne Pitch/Voting, einfach Postit ins Programm hängen.
 
 ## Rückmeldung discord: 
 * „Bei einigen Talks würde ich mir wünschen, das der vorbereitete Teil auf 30 Minuten begrenzt wird ( als harte Regel), bei 45 Minuten Vortrag plus eine Frage könnte ich mir auch ein Video anschauen“
