@@ -30,6 +30,7 @@
 * Simon: Vereinfachung Tool-Landschaft 1: auch wenn das Conceptboard super-schön war, wurde es nicht sehr viel zur Dokumentation genutzt, kommen wir ohne aus (oder nur punktuell, wenn es zB für Promptathon gebraucht wird)? Auch auf meinem Macbook hat das Ding wahrscheinlich wegen der vielen Details sehr lange zum Laden gebraucht und war insgesamt träge.
 * Simon: Vereinfachung Tool-Landschaft 2: statt Remo könnten wir auch Teams-Breakout-Räume mit freier Raumwahl verwenden. Ist nicht so schön, aber ein Tool und ein Anmeldeprozess weniger (habe bei Oli mal die Nutzungsstatistik angefragt). Oder doch wieder einen Audio-/Video-Chatbereich in Discord?
 * Simon: das Programmraster in den vier Breakout-Räumen in den Abendlaufen lassen. Meine Abendsession war überraschend gut besucht. Die Teams-Räume können wir einfach offen lassen. Belegung ohne Pitch/Voting, einfach Postit ins Programm hängen.
+* Simon: nicht mehr 2 Orte für Chat aufmachen (Discord + CONNECT)
 
 ## Pre-Conference Orga
 * Call Notes in _einem_ fortlaufenden Dokument für leichteres Durchsuchen nach Informationen, wenn mal nicht teilgenommen werden konnte.
