@@ -1,3 +1,18 @@
+# 17.07.2025 - Letzte Nachricht von der loscon25 Orga
+
+Liebe loscon Teilnehmer:innen,
+
+die lernOS Convention 2025 ist jetzt einige Tage her und wir hoffen, dass ihr immer noch fleißig am gemeinsamen Schließen von Wissenslücken seid. Wir wollen euch auf diesem Weg nochmal Danke sagen und noch einige Infos auf den Weg geben:
+
+1. Die [KI-basierte Dokumentation der loscon25](https://cogneon.github.io/loscon25doku/de/) ist jetzt bis auf die Podcasts vollständig. Wir werden im Sommerloch bei allen Beiträgen noch die rohen Transkripte verlinken, damit ihr auch in euren KI-Tools damit herumspielen könnt.
+2. Unser [loscon25 Crowd-Fotoalbum](https://cloud.cogneon.de/s/zenwTpwLD6d8zqf) ist auch fertig, vielen Dank an alle, die im Discord-Kanal #impressionen Bilder beigetragen haben (wir haben eine Auswahl getroffen, wenn ihr wollt, könnt ihr euch im Kanal weitere Bilder herunterladen).
+3. Damit wir für Wissensaustausch und Vernetzung jetzt nicht ein Jahr warten müssen, wollen wir **ab Herbst 2025 das monatliche CONNECT Meetup** zu Themen rund um lernOS, Wissensmanagement und Corporate Learning reaktivieren. Auf CONNECT könnt ihr euch kostenlos ein Konto anlegen und [hier über gewünschte Tag und Uhrzeit abstimmen](https://community.cogneon.de/t/connect-meetup-wiederbelebung-ab-herbst-2025/4216?u=simon.dueckert). Den ersten Termin im September machen wir zum Thema Peer Learning/Learning Circles mit Autor:innen des Buchs [Learning Circles - Die Kraft der Learning Circles: Umsetzung, Wirkung und Einsatzmöglichkeiten](https://amzn.to/3TGQ7bV).
+4. Ein Vögelchen hat uns gezwitschert, dass in 2026 das Nürnberg Digital Festival evtl. mit dem [Bayerischen Digital Gipfel](https://www.veranstaltungen-stmd.bayern/digitalgipfel2024/) stattfinden wird. Das könnte dazu führen, dass der Termin doch nicht der im Abspann angekündigte 30.06.-01.07. werden wird. Im o.g. Kalender und auf unseren Kanälen auf [Linkedin](https://www.linkedin.com/showcase/lern-os) (abonniert euch da auch gerne [den lernOS Newsletter](https://www.linkedin.com/newsletters/lernos-news-7305595387040456705/)) und [Mastodon](https://colearn.social/@lernos) werden wir informieren, sobald der Termin fix ist.
+
+Das [Orga-Team](https://loscon.lernos.org/de/orga-team/) freut sich schon auf Euch!
+
+P.S.: wer im loscon26 Orga-Team dabei sein will, schickt einfach eine kurze Nachricht an [Simon](mailto:simon.dueckert@cogneon.de?subject=loscon26orga)
+
 # 01.07.2025 - Um 13:00 Uhr geht's los
 
 Liebe loscon Teilnehmer:innen,
